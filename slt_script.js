@@ -1,5 +1,10 @@
 import { verbs } from './slt_verbs.js';
 
+// --- Inline SVG icons (crisp at any size, themeable via currentColor) ---
+const ICON_SPEAKER = '<svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>';
+const ICON_INFO = '<svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>';
+const ICON_NEXT = '<svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>';
+
 // --- Needed definitions from oldsltscript.js ---
 const pronouns = ["I", "You", "He", "We", "You all", "They"];
 const spanishPronouns = ["Yo", "Tú", "Él/Ella/Usted", "Nosotros", "Vosotros", "Ellos/Ellas/Ustedes"];
@@ -28,83 +33,6 @@ const tenseDefinitions = {
   "Past Perfect Subjunctive": "Subjunctive for events prior to a past point (that I had spoken)."
 };
 
-const englishNotePrompts = [
-  "Translate: What's your favorite food?",
-  "Translate: I like apples!",
-  "Translate: Where do you live?",
-  "Translate: My name is Ana.",
-  "Translate: I am learning Spanish.",
-  "Translate: Do you have any pets?",
-  "Translate: It's raining today.",
-  "Translate: I want to travel to Spain.",
-  "Translate: How old are you?",
-  "Translate: I don't understand.",
-  // --- Added prompts ---
-  "Translate: What time is it?",
-  "Translate: I am going to the store.",
-  "Translate: She is my friend.",
-  "Translate: We are studying Spanish.",
-  "Translate: Can you help me?",
-  "Translate: I don't know the answer.",
-  "Translate: Where is the bathroom?",
-  "Translate: I am tired.",
-  "Translate: I need water.",
-  "Translate: How much does it cost?",
-  "Translate: I like to read books.",
-  "Translate: He is very funny.",
-  "Translate: I want to eat something.",
-  "Translate: The weather is nice today.",
-  "Translate: I have a question.",
-  // --- Newest prompts ---
-  "Translate: I am learning new words.",
-  "Translate: What is your name?",
-  "Translate: I have two brothers.",
-  "Translate: Where are you from?",
-  "Translate: I like to play soccer.",
-  "Translate: The book is on the table.",
-  "Translate: I am going to bed.",
-  "Translate: She is a teacher.",
-  "Translate: We are friends.",
-  "Translate: I don't speak much Spanish.",
-  "Translate: Can you repeat that, please?",
-  "Translate: I am hungry.",
-  "Translate: The cat is black.",
-  "Translate: I live in a big city.",
-  "Translate: What do you want to do today?"
-];
-
-const englishToSpanishPrompts = {
-  "Translate: What's your favorite food?": "¿Cuál es tu comida favorita?",
-  "Translate: I like apples!": "¡Me gustan las manzanas!",
-  "Translate: Where do you live?": "¿Dónde vives?",
-  "Translate: My name is Ana.": "Me llamo Ana.",
-  "Translate: I am learning Spanish.": "Estoy aprendiendo español.",
-  "Translate: Do you have any pets?": "¿Tienes mascotas?",
-  "Translate: It's raining today.": "Hoy está lloviendo.",
-  "Translate: I want to travel to Spain.": "Quiero viajar a España.",
-  "Translate: How old are you?": "¿Cuántos años tienes?",
-  "Translate: I don't understand.": "No entiendo.",
-  // --- Added translations ---
-  "Translate: What time is it?": "¿Qué hora es?",
-  "Translate: I am going to the store.": "Voy a la tienda.",
-  "Translate: She is my friend.": "Ella es mi amiga.",
-  "Translate: We are studying Spanish.": "Estamos estudiando español.",
-  "Translate: Can you help me?": "¿Puedes ayudarme?",
-  "Translate: I don't know the answer.": "No sé la respuesta.",
-  "Translate: Where is the bathroom?": "¿Dónde está el baño?",
-  "Translate: I am tired.": "Estoy cansado.",
-  "Translate: I need water.": "Necesito agua.",
-  "Translate: How much does it cost?": "¿Cuánto cuesta?",
-  "Translate: I like to read books.": "Me gusta leer libros.",
-  "Translate: He is very funny.": "Él es muy gracioso.",
-  "Translate: I want to eat something.": "Quiero comer algo.",
-  "Translate: The weather is nice today.": "Hace buen tiempo hoy.",
-  "Translate: I have a question.": "Tengo una pregunta."
-};
-// --- Newest translations ---
-// The rest of the translations should be outside this object or added with proper commas if continuing the object.
-// (Table rows should be built as strings inside a function, not as JSX.)
-
 // --- Accent-insensitive normalization helper ---
 function normalizeSpanish(str) {
   return str
@@ -114,11 +42,10 @@ function normalizeSpanish(str) {
     .replace(/Ñ/g, "N");
 }
 
-// --- Practice Mode: Spanish → English ---
-practiceFormEs.onsubmit = function(e) {
-  e.preventDefault();
-  const input = practiceInputEs.value.trim().toLowerCase();
-  if (!input) return;
+// --- Practice lookup: Spanish → English ---
+function lookupSpanish(rawInput) {
+  const input = rawInput.trim().toLowerCase();
+  if (!input) return false;
 
   let found = null;
   // 1. Try to match full conjugated forms (now accent-insensitive)
@@ -153,16 +80,7 @@ practiceFormEs.onsubmit = function(e) {
     }
   }
 
-  const englishBox = document.getElementById('practiceInputEsEnglish');
-  if (!found) {
-    englishBox.value = '';
-    practiceResults.innerHTML = `<div style="color:red; padding: 10px; background-color: #fee; border: 1px solid #fcc; border-radius: 4px;">
-      <strong>Could not find a matching verb.</strong><br>
-      <small style="color: #666;">This tool is specifically designed for Spanish verbs (e.g., "ser", "estar", "hacer"). 
-      For translating other words or phrases, please use the general translation tool below.</small>
-    </div>`;
-    return;
-  }
+  if (!found) return false;
 
   // 3. If infinitive, show all tenses for all pronouns
   if (found.isInfinitive) {
@@ -176,10 +94,9 @@ practiceFormEs.onsubmit = function(e) {
       ).join('') +
       `</div>`;
 
-    englishBox.value = meanings[meaningIdx];
     let html = tabHtml;
-    html += `<h3>English equivalents for <b>${found.verb.spanish}</b> (all pronouns)</h3>`;
-    html += `<table border="1" style="width:100%;text-align:center;">
+    html += `<h3 class="result-title">English equivalents for <b>${found.verb.spanish}</b> (all pronouns)</h3>`;
+    html += `<table class="conj-table">
       <tr>
         <th>Pronoun</th>
         <th>Tense</th>
@@ -195,15 +112,15 @@ practiceFormEs.onsubmit = function(e) {
           <td>${spanishPronouns[i]}</td>
           <td>
             ${t}
-            <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">ℹ️</button>
+            <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">${ICON_INFO}</button>
           </td>
             <td>
             ${sp}
-            <button type="button" class="speak-btn" data-text="${sp}" title="Hear pronunciation">🔊</button>
+            <button type="button" class="speak-btn" data-text="${sp}" title="Hear pronunciation">${ICON_SPEAKER}</button>
           </td>
           <td>
             ${eng}
-            <button type="button" class="speak-btn-en" data-text="${eng}" title="Hear English pronunciation">🔊</button>
+            <button type="button" class="speak-btn-en" data-text="${eng}" title="Hear English pronunciation">${ICON_SPEAKER}</button>
           </td>
         </tr>`;
       }
@@ -216,15 +133,14 @@ practiceFormEs.onsubmit = function(e) {
       document.querySelectorAll('.meaning-tab-es').forEach(btn => {
         btn.onclick = () => {
           let idx = parseInt(btn.getAttribute('data-meaning-idx'));
-          englishBox.value = meanings[idx];
           // Re-render table for selected meaning
           let html = `<div id="meaningTabsEs" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px;">` +
             meanings.map((m, j) =>
               `<button class="meaning-tab-es${j === idx ? ' active' : ''}" data-meaning-idx="${j}">${m}</button>`
             ).join('') +
             `</div>`;
-          html += `<h3>English equivalents for <b>${found.verb.spanish}</b> (all pronouns)</h3>`;
-          html += `<table border="1" style="width:100%;text-align:center;">
+          html += `<h3 class="result-title">English equivalents for <b>${found.verb.spanish}</b> (all pronouns)</h3>`;
+          html += `<table class="conj-table">
             <tr>
               <th>Pronoun</th>
               <th>Tense</th>
@@ -240,15 +156,15 @@ practiceFormEs.onsubmit = function(e) {
                 <td>${spanishPronouns[i]}</td>
                 <td>
                   ${t}
-                  <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">ℹ️</button>
+                  <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">${ICON_INFO}</button>
                 </td>
                 <td>
                   ${sp}
-                  <button type="button" class="speak-btn" data-text="${sp}" title="Hear pronunciation">🔊</button>
+                  <button type="button" class="speak-btn" data-text="${sp}" title="Hear pronunciation">${ICON_SPEAKER}</button>
                 </td>
                 <td>
                   ${eng}
-                  <button type="button" class="speak-btn-en" data-text="${eng}" title="Hear English pronunciation">🔊</button>
+                  <button type="button" class="speak-btn-en" data-text="${eng}" title="Hear English pronunciation">${ICON_SPEAKER}</button>
                 </td>
               </tr>`;
             }
@@ -258,13 +174,12 @@ practiceFormEs.onsubmit = function(e) {
         };
       });
     }
-    return;
+    return true;
   }
 
-  // Set the English translation in the output field
+  // Conjugated form: show all tenses for the matched pronoun
   let meanings = Array.isArray(found.verb.english) ? found.verb.english : [found.verb.english];
   let meaningIdx = 0;
-  englishBox.value = `${pronouns[found.pronounIdx]} ${buildEnglishPhrase(found.verb, found.tense, found.pronounIdx, meaningIdx).replace(pronouns[found.pronounIdx] + ' ', '')}`;
 
   // Tab UI for multiple meanings
   let tabHtml = '';
@@ -277,8 +192,8 @@ practiceFormEs.onsubmit = function(e) {
   }
 
   let html = tabHtml;
-  html += `<h3>English equivalents for <b>${found.verb.spanish}</b> (${spanishPronouns[found.pronounIdx]})</h3>`;
-  html += `<table border="1" style="width:100%;text-align:center;">
+  html += `<h3 class="result-title">English equivalents for <b>${found.verb.spanish}</b> (${spanishPronouns[found.pronounIdx]})</h3>`;
+  html += `<table class="conj-table">
     <tr>
       <th>Tense</th>
       <th>English</th>
@@ -291,43 +206,31 @@ practiceFormEs.onsubmit = function(e) {
     html += `<tr>
       <td>
         ${t}
-        <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">ℹ️</button>
+        <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">${ICON_INFO}</button>
       </td>
       <td>
         ${eng}
-        <button type="button" class="speak-btn-en" data-text="${eng}" title="Hear English pronunciation">🔊</button>
+        <button type="button" class="speak-btn-en" data-text="${eng}" title="Hear English pronunciation">${ICON_SPEAKER}</button>
       </td>
       <td>
         ${sp}
-        <button type="button" class="speak-btn" data-text="${sp}" title="Hear pronunciation">🔊</button>
+        <button type="button" class="speak-btn" data-text="${sp}" title="Hear pronunciation">${ICON_SPEAKER}</button>
       </td>
     </tr>`;
   });
   html += `</table>`;
   practiceResults.innerHTML = html;
-};
+  return true;
+}
 
-// --- Practice Mode: English → Spanish ---
-practiceFormEn.onsubmit = function(e) {
-  e.preventDefault();
-  const input = practiceInputEn.value.trim();
-  if (!input) return;
-
-  // If this is a tab click, meaningIdx is passed in the event
-  let meaningIdx = (e && typeof e.meaningIdx === "number") ? e.meaningIdx : 0;
+// --- Practice lookup: English → Spanish ---
+function lookupEnglish(rawInput, meaningIdx = 0) {
+  const input = rawInput.trim();
+  if (!input) return false;
 
   // Always use parseEnglishPhrase to get the correct meaningIdx for the input
   const result = parseEnglishPhrase(input, meaningIdx);
-  const spanishBox = document.getElementById('practiceInputEnSpanish');
-  if (!result) {
-    spanishBox.value = '';
-    practiceResults.innerHTML = `<div style="color:red; padding: 10px; background-color: #fee; border: 1px solid #fcc; border-radius: 4px;">
-      <strong>Could not find a matching verb.</strong><br>
-      <small style="color: #666;">This tool is specifically designed for Spanish verbs (e.g., "to be", "to have", "to do"). 
-      For translating other words or phrases, please use the general translation tool below.</small>
-    </div>`;
-    return;
-  }
+  if (!result) return false;
 
   // Use allCandidates if present, otherwise just the single result
   let allCandidates = result.allCandidates || [result];
@@ -379,15 +282,11 @@ practiceFormEn.onsubmit = function(e) {
       `</div>`;
   }
 
-  let tenseToShow = detectedTense || "Present";
-  let spanish = verb.conjugations[tenseToShow] ? verb.conjugations[tenseToShow][pronounIdx] : "(not available)";
-  spanishBox.value = `${spanishPronouns[pronounIdx]} ${spanish}`;
-
   let html = tabHtml;
-  html += `<h3>Spanish conjugations for <b>${englishMeaning}</b> (${pronouns[pronounIdx]})`;
-  if (detectedTense) html += ` <span style="font-size:0.9em;color:#666;">[${detectedTense}]</span>`;
+  html += `<h3 class="result-title">Spanish conjugations for <b>${englishMeaning}</b> (${pronouns[pronounIdx]})`;
+  if (detectedTense) html += ` <span class="tense-tag">[${detectedTense}]</span>`;
   html += `</h3>`;
-  html += `<table border="1" style="width:100%;text-align:center;">
+  html += `<table class="conj-table">
     <tr>
       <th>Tense</th>
       <th>Spanish</th>
@@ -407,19 +306,19 @@ practiceFormEn.onsubmit = function(e) {
     }
     if (conjugation === "(not available)") return; // <-- Only render if available
     let english = buildEnglishPhrase(verb, t, pronounIdx, meaningIdx);
-    let highlight = (detectedTense && t === detectedTense) ? ' style="background:#e0e7ff;font-weight:bold;"' : '';
+    let highlight = (detectedTense && t === detectedTense) ? ' class="row-highlight"' : '';
     html += `<tr${highlight}>
       <td>
         ${t}
-        <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">ℹ️</button>
+        <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">${ICON_INFO}</button>
       </td>
       <td>
         ${conjugation}
-        <button type="button" class="speak-btn" data-text="${spanishPronouns[pronounIdx]} ${conjugation}" title="Hear pronunciation">🔊</button>
+        <button type="button" class="speak-btn" data-text="${spanishPronouns[pronounIdx]} ${conjugation}" title="Hear pronunciation">${ICON_SPEAKER}</button>
       </td>
       <td>
         ${english}
-        <button type="button" class="speak-btn-en" data-text="${english}" title="Hear English pronunciation">🔊</button>
+        <button type="button" class="speak-btn-en" data-text="${english}" title="Hear English pronunciation">${ICON_SPEAKER}</button>
       </td>
     </tr>`;
   });
@@ -429,18 +328,52 @@ practiceFormEn.onsubmit = function(e) {
   // Tab click handler
   if (allCandidates.length > 1) {
     document.querySelectorAll('.meaning-tab').forEach(btn => {
-      btn.onclick = () => {
-        practiceFormEn.onsubmit({
-          preventDefault: () => {},
-          target: practiceFormEn,
-          meaningIdx: parseInt(btn.getAttribute('data-meaning-idx'))
-        });
-      };
+      btn.onclick = () => lookupEnglish(lastPracticeInput, parseInt(btn.getAttribute('data-meaning-idx')));
     });
   }
-};
+  return true;
+}
 
 // --- Quiz Mode: Spanish → English ---
+let quizState = null;
+let quizScore = { correct: 0, total: 0 };
+
+function updateQuizScore() {
+  const el = document.getElementById('quizScore');
+  if (el) el.textContent = `Score: ${quizScore.correct}/${quizScore.total}`;
+}
+
+function quizConjugationTable() {
+  let html = `<h4 class="result-title">All tenses for <b>${quizState.verb.english}</b> (${pronouns[quizState.pronounIdx]})</h4>`;
+  html += `<table class="conj-table">
+    <tr>
+      <th>Tense</th>
+      <th>Spanish</th>
+      <th>English</th>
+    </tr>`;
+  tenses.forEach(t => {
+    const sp = quizState.verb.conjugations[t] ? quizState.verb.conjugations[t][quizState.pronounIdx] : "(not available)";
+    if (sp === "(not available)") return;
+    const en = buildEnglishPhrase(quizState.verb, t, quizState.pronounIdx);
+    html += `<tr>
+      <td>
+        ${t}
+        <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">${ICON_INFO}</button>
+      </td>
+      <td>
+        ${sp}
+        <button type="button" class="speak-btn" data-text="${spanishPronouns[quizState.pronounIdx]} ${sp}" title="Hear pronunciation">${ICON_SPEAKER}</button>
+      </td>
+      <td>
+        ${en}
+        <button type="button" class="speak-btn-en" data-text="${en}" title="Hear English pronunciation">${ICON_SPEAKER}</button>
+      </td>
+    </tr>`;
+  });
+  html += `</table>`;
+  return html;
+}
+
 function startQuiz() {
   // Pick a random verb, tense, and pronoun
   const verb = verbs[Math.floor(Math.random() * verbs.length)];
@@ -453,18 +386,29 @@ function startQuiz() {
   quizState = { verb, tense, pronounIdx, spanish, english };
 
   quizPrompt.innerHTML = `
-    <div>
-      <b>Translate this Spanish phrase to English:</b>
-      <div style="font-size:1.5em;margin:1em 0;">
-        <span style="color:#4f46e5;font-weight:bold">${spanishPronouns[pronounIdx]} ${spanish}</span>
-      </div>
-      <div style="font-size:0.9em;color:#888;">Verb: <b>${verb.spanish}</b> (${verb.english})<br>Tense: <b>${tense}</b></div>
+    <div class="quiz-card">
+      <div class="quiz-instruction">Translate this Spanish phrase to English:</div>
+      <div class="quiz-phrase">${spanishPronouns[pronounIdx]} ${spanish}</div>
+      <div class="quiz-meta">Verb: <b>${verb.spanish}</b> (${verb.english}) · Tense: <b>${tense}</b></div>
+      <div class="quiz-score" id="quizScore"></div>
     </div>
   `;
+  updateQuizScore();
   quizInput.style.display = '';
   quizInput.value = '';
   quizForm.querySelector('button[type="submit"]').style.display = '';
   quizFeedback.innerHTML = '';
+  quizInput.focus();
+}
+
+function showQuizAnswer() {
+  if (!quizState) return;
+  quizFeedback.innerHTML = `
+    <div class="quiz-feedback incorrect">Answer: <b>${quizState.english}</b></div>
+    ${quizConjugationTable()}
+    <div class="quiz-actions"><button type="button" class="btn-secondary quiz-next-btn">Next question ${ICON_NEXT}</button></div>`;
+  quizInput.style.display = 'none';
+  quizForm.querySelector('button[type="submit"]').style.display = 'none';
 }
 
 quizForm.onsubmit = e => {
@@ -472,73 +416,35 @@ quizForm.onsubmit = e => {
   if (!quizState) return;
   const userAnswer = quizInput.value.trim().toLowerCase();
   const correctAnswer = quizState.english.toLowerCase();
+  quizScore.total++;
+  updateQuizScore();
 
   if (userAnswer === correctAnswer) {
-    // Show all tenses for this verb and pronoun
-    let html = `<div style="color:green;font-weight:bold;">Correct!</div>`;
-    html += `<h4>All tenses for <b>${quizState.verb.english}</b> (${pronouns[quizState.pronounIdx]})</h4>`;
-    html += `<table border="1" style="width:100%;text-align:center;">
-      <tr>
-        <th>Tense</th>
-        <th>Spanish</th>
-        <th>English</th>
-      </tr>`;
-    tenses.forEach(t => {
-      const sp = quizState.verb.conjugations[t] ? quizState.verb.conjugations[t][quizState.pronounIdx] : "(not available)";
-      if (sp === "(not available)") return; // <-- Only render if available
-      const en = buildEnglishPhrase(quizState.verb, t, quizState.pronounIdx);
-      html += `<tr>
-        <td>
-          ${t}
-          <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">ℹ️</button>
-        </td>
-        <td>${sp}</td>
-        <td>${en}</td>
-      </tr>`;
-    });
-    html += `</table>`;
-    html += `<button onclick="startQuiz()" style="margin-top:1em;">Next</button>`;
-    quizFeedback.innerHTML = html;
+    quizScore.correct++;
+    updateQuizScore();
+    quizFeedback.innerHTML = `
+      <div class="quiz-feedback correct">Correct! Well done.</div>
+      ${quizConjugationTable()}
+      <div class="quiz-actions"><button type="button" class="btn-secondary quiz-next-btn">Next question ${ICON_NEXT}</button></div>`;
     quizInput.style.display = 'none';
     quizForm.querySelector('button[type="submit"]').style.display = 'none';
   } else {
-    quizFeedback.innerHTML = `<span style="color:red;">Incorrect. Try again!</span>
-      <br>
-      <button id="showAnswerBtn" style="margin-top:0.7em;">Show Answer</button>`;
-    // Add event listener for Show Answer button
-    document.getElementById('showAnswerBtn').onclick = function() {
-      let html = `<div style="color:#2563eb;font-weight:bold;">Answer: ${quizState.english}</div>`;
-      html += `<h4>All tenses for <b>${quizState.verb.english}</b> (${pronouns[quizState.pronounIdx]})</h4>`;
-      html += `<table border="1" style="width:100%;text-align:center;">
-        <tr>
-          <th>Tense</th>
-          <th>Spanish</th>
-          <th>English</th>
-        </tr>`;
-      tenses.forEach(t => {
-        const sp = quizState.verb.conjugations[t] ? quizState.verb.conjugations[t][quizState.pronounIdx] : "(not available)";
-        if (sp === "(not available)") return; // <-- Only render if available
-        const en = buildEnglishPhrase(quizState.verb, t, quizState.pronounIdx);
-        html += `<tr>
-          <td>
-            ${t}
-            <button type="button" class="tense-info-btn" data-tense="${t}" title="What is ${t}?">ℹ️</button>
-          </td>
-          <td>${sp}</td>
-          <td>${en}</td>
-        </tr>`;
-      });
-      html += `</table>`;
-      html += `<button onclick="startQuiz()" style="margin-top:1em;">Next</button>`;
-      quizFeedback.innerHTML = html;
-      quizInput.style.display = 'none';
-      quizForm.querySelector('button[type="submit"]').style.display = 'none';
-    };
+    quizFeedback.innerHTML = `
+      <div class="quiz-feedback incorrect">Incorrect — try again, or reveal the answer.</div>
+      <div class="quiz-actions"><button type="button" class="btn-secondary show-answer-btn">Show answer</button></div>`;
   }
 };
 
 // --- Tense Info Popup Logic ---
 document.addEventListener('click', function(e) {
+  if (e.target.classList.contains('quiz-next-btn')) {
+    startQuiz();
+    return;
+  }
+  if (e.target.classList.contains('show-answer-btn')) {
+    showQuizAnswer();
+    return;
+  }
   if (e.target.classList.contains('tense-info-btn')) {
     const tense = e.target.getAttribute('data-tense');
     const def = (typeof tenseDefinitions !== 'undefined' && tenseDefinitions[tense]) ? tenseDefinitions[tense] : "No definition available.";
@@ -946,12 +852,56 @@ const irregulars = {
   }
 }
 
-// --- Practice/Quiz Mode Toggle ---
-document.getElementById('practiceModeBtn').addEventListener('click', function() {
-  document.getElementById('practiceSection').style.display = '';
-  document.getElementById('quizSection').style.display = 'none';
-});
-document.getElementById('quizModeBtn').addEventListener('click', function() {
-  document.getElementById('practiceSection').style.display = 'none';
-  document.getElementById('quizSection').style.display = '';
+// --- Tab switching ---
+const practiceForm = document.getElementById('practiceForm');
+const practiceInput = document.getElementById('practiceInput');
+let lastPracticeInput = "";
+let quizLoaded = false;
+
+function looksEnglishInfinitive(s) {
+  return /^to\s/i.test(s);
+}
+
+// --- Smart practice lookup: one box accepts English or Spanish ---
+if (practiceForm) {
+  practiceForm.onsubmit = function(e) {
+    e.preventDefault();
+    const raw = practiceInput.value.trim();
+    if (!raw) return;
+    lastPracticeInput = raw;
+    practiceResults.innerHTML = '<div class="lookup-loading">Looking up…</div>';
+
+    // Spanish lookup wins for bare words ("comer", "como"); inputs starting
+    // with "to " are clearly English infinitives, so try English first there.
+    let found;
+    if (looksEnglishInfinitive(raw)) {
+      found = lookupEnglish(raw) || lookupSpanish(raw);
+    } else {
+      found = lookupSpanish(raw) || lookupEnglish(raw);
+    }
+
+    if (!found) {
+      practiceResults.innerHTML = `<div class="lookup-error"><strong>Could not find a matching verb.</strong><br>
+        <small>This tool covers Spanish verbs only — try an infinitive like "comer", a conjugated form like "como", or an English phrase like "I eat". For other words, use the Translator tab.</small>
+      </div>`;
+    }
+  };
+}
+
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const tab = btn.dataset.tab;
+    document.querySelectorAll('.tab').forEach(b => {
+      const active = b === btn;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    document.querySelectorAll('.tab-panel').forEach(p => {
+      p.hidden = p.id !== 'tab-' + tab;
+    });
+    if (tab === 'quiz' && !quizLoaded) {
+      quizLoaded = true;
+      startQuiz();
+    }
+  });
 });
