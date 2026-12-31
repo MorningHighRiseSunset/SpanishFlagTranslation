@@ -81,6 +81,11 @@ body {
     margin: 6px 0 0;
     color: var(--muted);
     font-size: 0.95rem;
+    line-height: 1.5;
+}
+.tagline-es {
+    color: var(--red);
+    font-weight: 600;
 }
 
 /* ---------- Tabs ---------- */

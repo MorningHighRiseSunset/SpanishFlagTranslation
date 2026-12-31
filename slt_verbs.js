@@ -5126,5 +5126,5547 @@ export const verbs = [
       "Future Perfect": ["habré besado", "habrás besado", "habrá besado", "habremos besado", "habéis besado", "habrán besado"],
       "Conditional Perfect": ["habría besado", "habrías besado", "habría besado", "habríamos besado", "habríais besado", "habrían besado"]
     }
+  },
+  {
+    english: ["to begin", "to start"],
+    spanish: "comenzar",
+    type: "irregular",
+    memoryTip: "e→ie stem change; z→c before e (comienzo, comencé).",
+    conjugations: {
+      "Present": ["comienzo", "comienzas", "comienza", "comenzamos", "comenzáis", "comienzan"],
+      "Preterite": ["comencé", "comenzaste", "comenzó", "comenzamos", "comenzasteis", "comenzaron"],
+      "Imperfect": ["comenzaba", "comenzabas", "comenzaba", "comenzábamos", "comenzabais", "comenzaban"],
+      "Future": ["comenzaré", "comenzarás", "comenzará", "comenzaremos", "comenzaréis", "comenzarán"],
+      "Conditional": ["comenzaría", "comenzarías", "comenzaría", "comenzaríamos", "comenzaríais", "comenzarían"],
+      "Present Perfect": ["he comenzado", "has comenzado", "ha comenzado", "hemos comenzado", "habéis comenzado", "han comenzado"],
+      "Past Perfect": ["había comenzado", "habías comenzado", "había comenzado", "habíamos comenzado", "habíais comenzado", "habían comenzado"],
+      "Future Perfect": ["habré comenzado", "habrás comenzado", "habrá comenzado", "habremos comenzado", "habréis comenzado", "habrán comenzado"],
+      "Conditional Perfect": ["habría comenzado", "habrías comenzado", "habría comenzado", "habríamos comenzado", "habríais comenzado", "habrían comenzado"]
+    }
+  },
+  {
+    english: ["to get right", "to hit the target"],
+    spanish: "acertar",
+    type: "irregular",
+    memoryTip: "e→ie stem change (acierto).",
+    conjugations: {
+      "Present": ["acierto", "aciertas", "acierta", "acertamos", "acertáis", "aciertan"],
+      "Preterite": ["acerté", "acertaste", "acertó", "acertamos", "acertasteis", "acertaron"],
+      "Imperfect": ["acertaba", "acertabas", "acertaba", "acertábamos", "acertabais", "acertaban"],
+      "Future": ["acertaré", "acertarás", "acertará", "acertaremos", "acertaréis", "acertarán"],
+      "Conditional": ["acertaría", "acertarías", "acertaría", "acertaríamos", "acertaríais", "acertarían"],
+      "Present Perfect": ["he acertado", "has acertado", "ha acertado", "hemos acertado", "habéis acertado", "han acertado"],
+      "Past Perfect": ["había acertado", "habías acertado", "había acertado", "habíamos acertado", "habíais acertado", "habían acertado"],
+      "Future Perfect": ["habré acertado", "habrás acertado", "habrá acertado", "habremos acertado", "habréis acertado", "habrán acertado"],
+      "Conditional Perfect": ["habría acertado", "habrías acertado", "habría acertado", "habríamos acertado", "habríais acertado", "habrían acertado"]
+    }
+  },
+  {
+    english: ["to squeeze", "to tighten"],
+    spanish: "apretar",
+    type: "irregular",
+    memoryTip: "e→ie stem change (aprieto).",
+    conjugations: {
+      "Present": ["aprieto", "aprietas", "aprieta", "apretamos", "apretáis", "aprietan"],
+      "Preterite": ["apreté", "apretaste", "apretó", "apretamos", "apretasteis", "apretaron"],
+      "Imperfect": ["apretaba", "apretabas", "apretaba", "apretábamos", "apretabais", "apretaban"],
+      "Future": ["apretaré", "apretarás", "apretará", "apretaremos", "apretaréis", "apretarán"],
+      "Conditional": ["apretaría", "apretarías", "apretaría", "apretaríamos", "apretaríais", "apretarían"],
+      "Present Perfect": ["he apretado", "has apretado", "ha apretado", "hemos apretado", "habéis apretado", "han apretado"],
+      "Past Perfect": ["había apretado", "habías apretado", "había apretado", "habíamos apretado", "habíais apretado", "habían apretado"],
+      "Future Perfect": ["habré apretado", "habrás apretado", "habrá apretado", "habremos apretado", "habréis apretado", "habrán apretado"],
+      "Conditional Perfect": ["habría apretado", "habrías apretado", "habría apretado", "habríamos apretado", "habríais apretado", "habrían apretado"]
+    }
+  },
+  {
+    english: ["to shut in", "to enclose"],
+    spanish: "encerrar",
+    type: "irregular",
+    memoryTip: "e→ie stem change (encierro).",
+    conjugations: {
+      "Present": ["encierro", "encierras", "encierra", "encerramos", "encerráis", "encierran"],
+      "Preterite": ["encerré", "encerraste", "encerró", "encerramos", "encerrasteis", "encerraron"],
+      "Imperfect": ["encerraba", "encerrabas", "encerraba", "encerrábamos", "encerrabais", "encerraban"],
+      "Future": ["encerraré", "encerrarás", "encerrará", "encerraremos", "encerraréis", "encerrarán"],
+      "Conditional": ["encerraría", "encerrarías", "encerraría", "encerraríamos", "encerraríais", "encerrarían"],
+      "Present Perfect": ["he encerrado", "has encerrado", "ha encerrado", "hemos encerrado", "habéis encerrado", "han encerrado"],
+      "Past Perfect": ["había encerrado", "habías encerrado", "había encerrado", "habíamos encerrado", "habíais encerrado", "habían encerrado"],
+      "Future Perfect": ["habré encerrado", "habrás encerrado", "habrá encerrado", "habremos encerrado", "habréis encerrado", "habrán encerrado"],
+      "Conditional Perfect": ["habría encerrado", "habrías encerrado", "habría encerrado", "habríamos encerrado", "habríais encerrado", "habrían encerrado"]
+    }
+  },
+  {
+    english: ["to scrub", "to wash dishes"],
+    spanish: "fregar",
+    type: "irregular",
+    memoryTip: "e→ie stem change; g→gu before e (friego, fregué).",
+    conjugations: {
+      "Present": ["friego", "friegas", "friega", "fregamos", "fregáis", "friegan"],
+      "Preterite": ["fregué", "fregaste", "fregó", "fregamos", "fregasteis", "fregaron"],
+      "Imperfect": ["fregaba", "fregabas", "fregaba", "fregábamos", "fregabais", "fregaban"],
+      "Future": ["fregaré", "fregarás", "fregará", "fregaremos", "fregaréis", "fregarán"],
+      "Conditional": ["fregaría", "fregarías", "fregaría", "fregaríamos", "fregaríais", "fregarían"],
+      "Present Perfect": ["he fregado", "has fregado", "ha fregado", "hemos fregado", "habéis fregado", "han fregado"],
+      "Past Perfect": ["había fregado", "habías fregado", "había fregado", "habíamos fregado", "habíais fregado", "habían fregado"],
+      "Future Perfect": ["habré fregado", "habrás fregado", "habrá fregado", "habremos fregado", "habréis fregado", "habrán fregado"],
+      "Conditional Perfect": ["habría fregado", "habrías fregado", "habría fregado", "habríamos fregado", "habríais fregado", "habrían fregado"]
+    }
+  },
+  {
+    english: ["to deny"],
+    spanish: "negar",
+    type: "irregular",
+    memoryTip: "e→ie stem change; g→gu before e (niego, negué).",
+    conjugations: {
+      "Present": ["niego", "niegas", "niega", "negamos", "negáis", "niegan"],
+      "Preterite": ["negué", "negaste", "negó", "negamos", "negasteis", "negaron"],
+      "Imperfect": ["negaba", "negabas", "negaba", "negábamos", "negabais", "negaban"],
+      "Future": ["negaré", "negarás", "negará", "negaremos", "negaréis", "negarán"],
+      "Conditional": ["negaría", "negarías", "negaría", "negaríamos", "negaríais", "negarían"],
+      "Present Perfect": ["he negado", "has negado", "ha negado", "hemos negado", "habéis negado", "han negado"],
+      "Past Perfect": ["había negado", "habías negado", "había negado", "habíamos negado", "habíais negado", "habían negado"],
+      "Future Perfect": ["habré negado", "habrás negado", "habrá negado", "habremos negado", "habréis negado", "habrán negado"],
+      "Conditional Perfect": ["habría negado", "habrías negado", "habría negado", "habríamos negado", "habríais negado", "habrían negado"]
+    }
+  },
+  {
+    english: ["to refuse"],
+    spanish: "negarse",
+    type: "irregular",
+    memoryTip: "Reflexive of negar: me niego, negué.",
+    conjugations: {
+      "Present": ["me niego", "te niegas", "se niega", "nos negamos", "os negáis", "se niegan"],
+      "Preterite": ["me negué", "te negaste", "se negó", "nos negamos", "os negasteis", "se negaron"],
+      "Imperfect": ["me negaba", "te negabas", "se negaba", "nos negábamos", "os negabais", "se negaban"],
+      "Future": ["me negaré", "te negarás", "se negará", "nos negaremos", "os negaréis", "se negarán"],
+      "Conditional": ["me negaría", "te negarías", "se negaría", "nos negaríamos", "os negaríais", "se negarían"],
+      "Present Perfect": ["me he negado", "te has negado", "se ha negado", "nos hemos negado", "os habéis negado", "se han negado"],
+      "Past Perfect": ["me había negado", "te habías negado", "se había negado", "nos habíamos negado", "os habíais negado", "se habían negado"],
+      "Future Perfect": ["me habré negado", "te habrás negado", "se habrá negado", "nos habremos negado", "os habréis negado", "se habrán negado"],
+      "Conditional Perfect": ["me habría negado", "te habrías negado", "se habría negado", "nos habríamos negado", "os habríais negado", "se habrían negado"]
+    }
+  },
+  {
+    english: ["to water", "to irrigate"],
+    spanish: "regar",
+    type: "irregular",
+    memoryTip: "e→ie stem change; g→gu before e (riego, regué).",
+    conjugations: {
+      "Present": ["riego", "riegas", "riega", "regamos", "regáis", "riegan"],
+      "Preterite": ["regué", "regaste", "regó", "regamos", "regasteis", "regaron"],
+      "Imperfect": ["regaba", "regabas", "regaba", "regábamos", "regabais", "regaban"],
+      "Future": ["regaré", "regarás", "regará", "regaremos", "regaréis", "regarán"],
+      "Conditional": ["regaría", "regarías", "regaría", "regaríamos", "regaríais", "regarían"],
+      "Present Perfect": ["he regado", "has regado", "ha regado", "hemos regado", "habéis regado", "han regado"],
+      "Past Perfect": ["había regado", "habías regado", "había regado", "habíamos regado", "habíais regado", "habían regado"],
+      "Future Perfect": ["habré regado", "habrás regado", "habrá regado", "habremos regado", "habréis regado", "habrán regado"],
+      "Conditional Perfect": ["habría regado", "habrías regado", "habría regado", "habríamos regado", "habríais regado", "habrían regado"]
+    }
+  },
+  {
+    english: ["to confess"],
+    spanish: "confesar",
+    type: "irregular",
+    memoryTip: "e→ie stem change (confieso).",
+    conjugations: {
+      "Present": ["confieso", "confiesas", "confiesa", "confesamos", "confesáis", "confiesan"],
+      "Preterite": ["confesé", "confesaste", "confesó", "confesamos", "confesasteis", "confesaron"],
+      "Imperfect": ["confesaba", "confesabas", "confesaba", "confesábamos", "confesabais", "confesaban"],
+      "Future": ["confesaré", "confesarás", "confesará", "confesaremos", "confesaréis", "confesarán"],
+      "Conditional": ["confesaría", "confesarías", "confesaría", "confesaríamos", "confesaríais", "confesarían"],
+      "Present Perfect": ["he confesado", "has confesado", "ha confesado", "hemos confesado", "habéis confesado", "han confesado"],
+      "Past Perfect": ["había confesado", "habías confesado", "había confesado", "habíamos confesado", "habíais confesado", "habían confesado"],
+      "Future Perfect": ["habré confesado", "habrás confesado", "habrá confesado", "habremos confesado", "habréis confesado", "habrán confesado"],
+      "Conditional Perfect": ["habría confesado", "habrías confesado", "habría confesado", "habríamos confesado", "habríais confesado", "habrían confesado"]
+    }
+  },
+  {
+    english: ["to wake up"],
+    spanish: "despertar",
+    type: "irregular",
+    memoryTip: "e→ie stem change (despiero).",
+    conjugations: {
+      "Present": ["despierto", "despiertas", "despierta", "despertamos", "despertáis", "despiertan"],
+      "Preterite": ["desperté", "despertaste", "despertó", "despertamos", "despertasteis", "despertaron"],
+      "Imperfect": ["despertaba", "despertabas", "despertaba", "despertábamos", "despertabais", "despertaban"],
+      "Future": ["despertaré", "despertarás", "despertará", "despertaremos", "despertaréis", "despertarán"],
+      "Conditional": ["despertaría", "despertarías", "despertaría", "despertaríamos", "despertaríais", "despertarían"],
+      "Present Perfect": ["he despertado", "has despertado", "ha despertado", "hemos despertado", "habéis despertado", "han despertado"],
+      "Past Perfect": ["había despertado", "habías despertado", "había despertado", "habíamos despertado", "habíais despertado", "habían despertado"],
+      "Future Perfect": ["habré despertado", "habrás despertado", "habrá despertado", "habremos despertado", "habréis despertado", "habrán despertado"],
+      "Conditional Perfect": ["habría despertado", "habrías despertado", "habría despertado", "habríamos despertado", "habríais despertado", "habrían despertado"]
+    }
+  },
+  {
+    english: ["to fold"],
+    spanish: "plegar",
+    type: "irregular",
+    memoryTip: "e→ie stem change; g→gu before e (pliego, plegué).",
+    conjugations: {
+      "Present": ["pliego", "pliegas", "pliega", "plegamos", "plegáis", "pliegan"],
+      "Preterite": ["plegué", "plegaste", "plegó", "plegamos", "plegasteis", "plegaron"],
+      "Imperfect": ["plegaba", "plegabas", "plegaba", "plegábamos", "plegabais", "plegaban"],
+      "Future": ["plegaré", "plegarás", "plegará", "plegaremos", "plegaréis", "plegarán"],
+      "Conditional": ["plegaría", "plegarías", "plegaría", "plegaríamos", "plegaríais", "plegarían"],
+      "Present Perfect": ["he plegado", "has plegado", "ha plegado", "hemos plegado", "habéis plegado", "han plegado"],
+      "Past Perfect": ["había plegado", "habías plegado", "había plegado", "habíamos plegado", "habíais plegado", "habían plegado"],
+      "Future Perfect": ["habré plegado", "habrás plegado", "habrá plegado", "habremos plegado", "habréis plegado", "habrán plegado"],
+      "Conditional Perfect": ["habría plegado", "habrías plegado", "habría plegado", "habríamos plegado", "habríais plegado", "habrían plegado"]
+    }
+  },
+  {
+    english: ["to sow", "to plant"],
+    spanish: "sembrar",
+    type: "irregular",
+    memoryTip: "e→ie stem change (siembro).",
+    conjugations: {
+      "Present": ["siembro", "siembras", "siembra", "sembramos", "sembráis", "siembran"],
+      "Preterite": ["sembré", "sembraste", "sembró", "sembramos", "sembrasteis", "sembraron"],
+      "Imperfect": ["sembraba", "sembrabas", "sembraba", "sembrábamos", "sembrabais", "sembraban"],
+      "Future": ["sembraré", "sembrarás", "sembrará", "sembraremos", "sembraréis", "sembrarán"],
+      "Conditional": ["sembraría", "sembrarías", "sembraría", "sembraríamos", "sembraríais", "sembrarían"],
+      "Present Perfect": ["he sembrado", "has sembrado", "ha sembrado", "hemos sembrado", "habéis sembrado", "han sembrado"],
+      "Past Perfect": ["había sembrado", "habías sembrado", "había sembrado", "habíamos sembrado", "habíais sembrado", "habían sembrado"],
+      "Future Perfect": ["habré sembrado", "habrás sembrado", "habrá sembrado", "habremos sembrado", "habréis sembrado", "habrán sembrado"],
+      "Conditional Perfect": ["habría sembrado", "habrías sembrado", "habría sembrado", "habríamos sembrado", "habríais sembrado", "habrían sembrado"]
+    }
+  },
+  {
+    english: ["to show"],
+    spanish: "mostrar",
+    type: "irregular",
+    memoryTip: "o→ue stem change (muestro).",
+    conjugations: {
+      "Present": ["muestro", "muestras", "muestra", "mostramos", "mostráis", "muestran"],
+      "Preterite": ["mostré", "mostraste", "mostró", "mostramos", "mostrasteis", "mostraron"],
+      "Imperfect": ["mostraba", "mostrabas", "mostraba", "mostrábamos", "mostrabais", "mostraban"],
+      "Future": ["mostraré", "mostrarás", "mostrará", "mostraremos", "mostraréis", "mostrarán"],
+      "Conditional": ["mostraría", "mostrarías", "mostraría", "mostraríamos", "mostraríais", "mostrarían"],
+      "Present Perfect": ["he mostrado", "has mostrado", "ha mostrado", "hemos mostrado", "habéis mostrado", "han mostrado"],
+      "Past Perfect": ["había mostrado", "habías mostrado", "había mostrado", "habíamos mostrado", "habíais mostrado", "habían mostrado"],
+      "Future Perfect": ["habré mostrado", "habrás mostrado", "habrá mostrado", "habremos mostrado", "habréis mostrado", "habrán mostrado"],
+      "Conditional Perfect": ["habría mostrado", "habrías mostrado", "habría mostrado", "habríamos mostrado", "habríais mostrado", "habrían mostrado"]
+    }
+  },
+  {
+    english: ["to cost"],
+    spanish: "costar",
+    type: "irregular",
+    memoryTip: "o→ue stem change; mostly used in 3rd person (cuesta).",
+    conjugations: {
+      "Present": ["cuesto", "cuestas", "cuesta", "costamos", "costáis", "cuestan"],
+      "Preterite": ["costé", "costaste", "costó", "costamos", "costasteis", "costaron"],
+      "Imperfect": ["costaba", "costabas", "costaba", "costábamos", "costabais", "costaban"],
+      "Future": ["costaré", "costarás", "costará", "costaremos", "costaréis", "costarán"],
+      "Conditional": ["costaría", "costarías", "costaría", "costaríamos", "costaríais", "costarían"],
+      "Present Perfect": ["he costado", "has costado", "ha costado", "hemos costado", "habéis costado", "han costado"],
+      "Past Perfect": ["había costado", "habías costado", "había costado", "habíamos costado", "habíais costado", "habían costado"],
+      "Future Perfect": ["habré costado", "habrás costado", "habrá costado", "habremos costado", "habréis costado", "habrán costado"],
+      "Conditional Perfect": ["habría costado", "habrías costado", "habría costado", "habríamos costado", "habríais costado", "habrían costado"]
+    }
+  },
+  {
+    english: ["to count", "to tell"],
+    spanish: "contar",
+    type: "irregular",
+    memoryTip: "o→ue stem change (cuento).",
+    conjugations: {
+      "Present": ["cuento", "cuentas", "cuenta", "contamos", "contáis", "cuentan"],
+      "Preterite": ["conté", "contaste", "contó", "contamos", "contasteis", "contaron"],
+      "Imperfect": ["contaba", "contabas", "contaba", "contábamos", "contabais", "contaban"],
+      "Future": ["contaré", "contarás", "contará", "contaremos", "contaréis", "contarán"],
+      "Conditional": ["contaría", "contarías", "contaría", "contaríamos", "contaríais", "contarían"],
+      "Present Perfect": ["he contado", "has contado", "ha contado", "hemos contado", "habéis contado", "han contado"],
+      "Past Perfect": ["había contado", "habías contado", "había contado", "habíamos contado", "habíais contado", "habían contado"],
+      "Future Perfect": ["habré contado", "habrás contado", "habrá contado", "habremos contado", "habréis contado", "habrán contado"],
+      "Conditional Perfect": ["habría contado", "habrías contado", "habría contado", "habríamos contado", "habríais contado", "habrían contado"]
+    }
+  },
+  {
+    english: ["to agree", "to remember"],
+    spanish: "acordar",
+    type: "irregular",
+    memoryTip: "o→ue stem change (acuerdo).",
+    conjugations: {
+      "Present": ["acuerdo", "acuerdas", "acuerda", "acordamos", "acordáis", "acuerdan"],
+      "Preterite": ["acordé", "acordaste", "acordó", "acordamos", "acordasteis", "acordaron"],
+      "Imperfect": ["acordaba", "acordabas", "acordaba", "acordábamos", "acordabais", "acordaban"],
+      "Future": ["acordaré", "acordarás", "acordará", "acordaremos", "acordaréis", "acordarán"],
+      "Conditional": ["acordaría", "acordarías", "acordaría", "acordaríamos", "acordaríais", "acordarían"],
+      "Present Perfect": ["he acordado", "has acordado", "ha acordado", "hemos acordado", "habéis acordado", "han acordado"],
+      "Past Perfect": ["había acordado", "habías acordado", "había acordado", "habíamos acordado", "habíais acordado", "habían acordado"],
+      "Future Perfect": ["habré acordado", "habrás acordado", "habrá acordado", "habremos acordado", "habréis acordado", "habrán acordado"],
+      "Conditional Perfect": ["habría acordado", "habrías acordado", "habría acordado", "habríamos acordado", "habríais acordado", "habrían acordado"]
+    }
+  },
+  {
+    english: ["to remember", "to agree"],
+    spanish: "acordarse",
+    type: "irregular",
+    memoryTip: "Reflexive of acordar: me acuerdo.",
+    conjugations: {
+      "Present": ["me acuerdo", "te acuerdas", "se acuerda", "nos acordamos", "os acordáis", "se acuerdan"],
+      "Preterite": ["me acordé", "te acordaste", "se acordó", "nos acordamos", "os acordasteis", "se acordaron"],
+      "Imperfect": ["me acordaba", "te acordabas", "se acordaba", "nos acordábamos", "os acordabais", "se acordaban"],
+      "Future": ["me acordaré", "te acordarás", "se acordará", "nos acordaremos", "os acordaréis", "se acordarán"],
+      "Conditional": ["me acordaría", "te acordarías", "se acordaría", "nos acordaríamos", "os acordaríais", "se acordarían"],
+      "Present Perfect": ["me he acordado", "te has acordado", "se ha acordado", "nos hemos acordado", "os habéis acordado", "se han acordado"],
+      "Past Perfect": ["me había acordado", "te habías acordado", "se había acordado", "nos habíamos acordado", "os habíais acordado", "se habían acordado"],
+      "Future Perfect": ["me habré acordado", "te habrás acordado", "se habrá acordado", "nos habremos acordado", "os habréis acordado", "se habrán acordado"],
+      "Conditional Perfect": ["me habría acordado", "te habrías acordado", "se habría acordado", "nos habríamos acordado", "os habríais acordado", "se habrían acordado"]
+    }
+  },
+  {
+    english: ["to dream"],
+    spanish: "soñar",
+    type: "irregular",
+    memoryTip: "o→ue stem change (sueño).",
+    conjugations: {
+      "Present": ["sueño", "sueñas", "sueña", "soñamos", "soñáis", "sueñan"],
+      "Preterite": ["soñé", "soñaste", "soñó", "soñamos", "soñasteis", "soñaron"],
+      "Imperfect": ["soñaba", "soñabas", "soñaba", "soñábamos", "soñabais", "soñaban"],
+      "Future": ["soñaré", "soñarás", "soñará", "soñaremos", "soñaréis", "soñarán"],
+      "Conditional": ["soñaría", "soñarías", "soñaría", "soñaríamos", "soñaríais", "soñarían"],
+      "Present Perfect": ["he soñado", "has soñado", "ha soñado", "hemos soñado", "habéis soñado", "han soñado"],
+      "Past Perfect": ["había soñado", "habías soñado", "había soñado", "habíamos soñado", "habíais soñado", "habían soñado"],
+      "Future Perfect": ["habré soñado", "habrás soñado", "habrá soñado", "habremos soñado", "habréis soñado", "habrán soñado"],
+      "Conditional Perfect": ["habría soñado", "habrías soñado", "habría soñado", "habríamos soñado", "habríais soñado", "habrían soñado"]
+    }
+  },
+  {
+    english: ["to bet"],
+    spanish: "apostar",
+    type: "irregular",
+    memoryTip: "o→ue stem change (apuesto).",
+    conjugations: {
+      "Present": ["apuesto", "apuestas", "apuesta", "apostamos", "apostáis", "apuestan"],
+      "Preterite": ["aposté", "apostaste", "apostó", "apostamos", "apostasteis", "apostaron"],
+      "Imperfect": ["apostaba", "apostabas", "apostaba", "apostábamos", "apostabais", "apostaban"],
+      "Future": ["apostaré", "apostarás", "apostará", "apostaremos", "apostaréis", "apostarán"],
+      "Conditional": ["apostaría", "apostarías", "apostaría", "apostaríamos", "apostaríais", "apostarían"],
+      "Present Perfect": ["he apostado", "has apostado", "ha apostado", "hemos apostado", "habéis apostado", "han apostado"],
+      "Past Perfect": ["había apostado", "habías apostado", "había apostado", "habíamos apostado", "habíais apostado", "habían apostado"],
+      "Future Perfect": ["habré apostado", "habrás apostado", "habrá apostado", "habremos apostado", "habréis apostado", "habrán apostado"],
+      "Conditional Perfect": ["habría apostado", "habrías apostado", "habría apostado", "habríamos apostado", "habríais apostado", "habrían apostado"]
+    }
+  },
+  {
+    english: ["to have lunch"],
+    spanish: "almorzar",
+    type: "irregular",
+    memoryTip: "o→ue stem change; z→c before e (almuerzo, almorcé).",
+    conjugations: {
+      "Present": ["almuerzo", "almuerzas", "almuerza", "almorzamos", "almorzáis", "almuerzan"],
+      "Preterite": ["almorcé", "almorzaste", "almorzó", "almorzamos", "almorzasteis", "almorzaron"],
+      "Imperfect": ["almorzaba", "almorzabas", "almorzaba", "almorzábamos", "almorzabais", "almorzaban"],
+      "Future": ["almorzaré", "almorzarás", "almorzará", "almorzaremos", "almorzaréis", "almorzarán"],
+      "Conditional": ["almorzaría", "almorzarías", "almorzaría", "almorzaríamos", "almorzaríais", "almorzarían"],
+      "Present Perfect": ["he almorzado", "has almorzado", "ha almorzado", "hemos almorzado", "habéis almorzado", "han almorzado"],
+      "Past Perfect": ["había almorzado", "habías almorzado", "había almorzado", "habíamos almorzado", "habíais almorzado", "habían almorzado"],
+      "Future Perfect": ["habré almorzado", "habrás almorzado", "habrá almorzado", "habremos almorzado", "habréis almorzado", "habrán almorzado"],
+      "Conditional Perfect": ["habría almorzado", "habrías almorzado", "habría almorzado", "habríamos almorzado", "habríais almorzado", "habrían almorzado"]
+    }
+  },
+  {
+    english: ["to force"],
+    spanish: "forzar",
+    type: "irregular",
+    memoryTip: "o→ue stem change; z→c before e (fuerzo, forcé).",
+    conjugations: {
+      "Present": ["fuerzo", "fuerzas", "fuerza", "forzamos", "forzáis", "fuerzan"],
+      "Preterite": ["forcé", "forzaste", "forzó", "forzamos", "forzasteis", "forzaron"],
+      "Imperfect": ["forzaba", "forzabas", "forzaba", "forzábamos", "forzabais", "forzaban"],
+      "Future": ["forzaré", "forzarás", "forzará", "forzaremos", "forzaréis", "forzarán"],
+      "Conditional": ["forzaría", "forzarías", "forzaría", "forzaríamos", "forzaríais", "forzarían"],
+      "Present Perfect": ["he forzado", "has forzado", "ha forzado", "hemos forzado", "habéis forzado", "han forzado"],
+      "Past Perfect": ["había forzado", "habías forzado", "había forzado", "habíamos forzado", "habíais forzado", "habían forzado"],
+      "Future Perfect": ["habré forzado", "habrás forzado", "habrá forzado", "habremos forzado", "habréis forzado", "habrán forzado"],
+      "Conditional Perfect": ["habría forzado", "habrías forzado", "habría forzado", "habríamos forzado", "habríais forzado", "habrían forzado"]
+    }
+  },
+  {
+    english: ["to strive", "to make an effort"],
+    spanish: "esforzarse",
+    type: "irregular",
+    memoryTip: "Reflexive; o→ue stem change; z→c before e (me esfuerzo).",
+    conjugations: {
+      "Present": ["me esfuerzo", "te esfuerzas", "se esfuerza", "nos esforzamos", "os esforzáis", "se esfuerzan"],
+      "Preterite": ["me esforcé", "te esforzaste", "se esforzó", "nos esforzamos", "os esforzasteis", "se esforzaron"],
+      "Imperfect": ["me esforzaba", "te esforzabas", "se esforzaba", "nos esforzábamos", "os esforzabais", "se esforzaban"],
+      "Future": ["me esforzaré", "te esforzarás", "se esforzará", "nos esforzaremos", "os esforzaréis", "se esforzarán"],
+      "Conditional": ["me esforzaría", "te esforzarías", "se esforzaría", "nos esforzaríamos", "os esforzaríais", "se esforzarían"],
+      "Present Perfect": ["me he esforzado", "te has esforzado", "se ha esforzado", "nos hemos esforzado", "os habéis esforzado", "se han esforzado"],
+      "Past Perfect": ["me había esforzado", "te habías esforzado", "se había esforzado", "nos habíamos esforzado", "os habíais esforzado", "se habían esforzado"],
+      "Future Perfect": ["me habré esforzado", "te habrás esforzado", "se habrá esforzado", "nos habremos esforzado", "os habréis esforzado", "se habrán esforzado"],
+      "Conditional Perfect": ["me habría esforzado", "te habrías esforzado", "se habría esforzado", "nos habríamos esforzado", "os habríais esforzado", "se habrían esforzado"]
+    }
+  },
+  {
+    english: ["to encourage", "to animate"],
+    spanish: "animar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["animo", "animas", "anima", "animamos", "animáis", "animan"],
+      "Preterite": ["animé", "animaste", "animó", "animamos", "animasteis", "animaron"],
+      "Imperfect": ["animaba", "animabas", "animaba", "animábamos", "animabais", "animaban"],
+      "Future": ["animaré", "animarás", "animará", "animaremos", "animaréis", "animarán"],
+      "Conditional": ["animaría", "animarías", "animaría", "animaríamos", "animaríais", "animarían"],
+      "Present Perfect": ["he animado", "has animado", "ha animado", "hemos animado", "habéis animado", "han animado"],
+      "Past Perfect": ["había animado", "habías animado", "había animado", "habíamos animado", "habíais animado", "habían animado"],
+      "Future Perfect": ["habré animado", "habrás animado", "habrá animado", "habremos animado", "habréis animado", "habrán animado"],
+      "Conditional Perfect": ["habría animado", "habrías animado", "habría animado", "habríamos animado", "habríais animado", "habrían animado"]
+    }
+  },
+  {
+    english: ["to point", "to jot down", "to register"],
+    spanish: "apuntar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["apunto", "apuntas", "apunta", "apuntamos", "apuntáis", "apuntan"],
+      "Preterite": ["apunté", "apuntaste", "apuntó", "apuntamos", "apuntasteis", "apuntaron"],
+      "Imperfect": ["apuntaba", "apuntabas", "apuntaba", "apuntábamos", "apuntabais", "apuntaban"],
+      "Future": ["apuntaré", "apuntarás", "apuntará", "apuntaremos", "apuntaréis", "apuntarán"],
+      "Conditional": ["apuntaría", "apuntarías", "apuntaría", "apuntaríamos", "apuntaríais", "apuntarían"],
+      "Present Perfect": ["he apuntado", "has apuntado", "ha apuntado", "hemos apuntado", "habéis apuntado", "han apuntado"],
+      "Past Perfect": ["había apuntado", "habías apuntado", "había apuntado", "habíamos apuntado", "habíais apuntado", "habían apuntado"],
+      "Future Perfect": ["habré apuntado", "habrás apuntado", "habrá apuntado", "habremos apuntado", "habréis apuntado", "habrán apuntado"],
+      "Conditional Perfect": ["habría apuntado", "habrías apuntado", "habría apuntado", "habríamos apuntado", "habríais apuntado", "habrían apuntado"]
+    }
+  },
+  {
+    english: ["to increase"],
+    spanish: "aumentar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["aumento", "aumentas", "aumenta", "aumentamos", "aumentáis", "aumentan"],
+      "Preterite": ["aumenté", "aumentaste", "aumentó", "aumentamos", "aumentasteis", "aumentaron"],
+      "Imperfect": ["aumentaba", "aumentabas", "aumentaba", "aumentábamos", "aumentabais", "aumentaban"],
+      "Future": ["aumentaré", "aumentarás", "aumentará", "aumentaremos", "aumentaréis", "aumentarán"],
+      "Conditional": ["aumentaría", "aumentarías", "aumentaría", "aumentaríamos", "aumentaríais", "aumentarían"],
+      "Present Perfect": ["he aumentado", "has aumentado", "ha aumentado", "hemos aumentado", "habéis aumentado", "han aumentado"],
+      "Past Perfect": ["había aumentado", "habías aumentado", "había aumentado", "habíamos aumentado", "habíais aumentado", "habían aumentado"],
+      "Future Perfect": ["habré aumentado", "habrás aumentado", "habrá aumentado", "habremos aumentado", "habréis aumentado", "habrán aumentado"],
+      "Conditional Perfect": ["habría aumentado", "habrías aumentado", "habría aumentado", "habríamos aumentado", "habríais aumentado", "habrían aumentado"]
+    }
+  },
+  {
+    english: ["to cause"],
+    spanish: "causar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["causo", "causas", "causa", "causamos", "causáis", "causan"],
+      "Preterite": ["causé", "causaste", "causó", "causamos", "causasteis", "causaron"],
+      "Imperfect": ["causaba", "causabas", "causaba", "causábamos", "causabais", "causaban"],
+      "Future": ["causaré", "causarás", "causará", "causaremos", "causaréis", "causarán"],
+      "Conditional": ["causaría", "causarías", "causaría", "causaríamos", "causaríais", "causarían"],
+      "Present Perfect": ["he causado", "has causado", "ha causado", "hemos causado", "habéis causado", "han causado"],
+      "Past Perfect": ["había causado", "habías causado", "había causado", "habíamos causado", "habíais causado", "habían causado"],
+      "Future Perfect": ["habré causado", "habrás causado", "habrá causado", "habremos causado", "habréis causado", "habrán causado"],
+      "Conditional Perfect": ["habría causado", "habrías causado", "habría causado", "habríamos causado", "habríais causado", "habrían causado"]
+    }
+  },
+  {
+    english: ["to have dinner"],
+    spanish: "cenar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["ceno", "cenas", "cena", "cenamos", "cenáis", "cenan"],
+      "Preterite": ["cené", "cenaste", "cenó", "cenamos", "cenasteis", "cenaron"],
+      "Imperfect": ["cenaba", "cenabas", "cenaba", "cenábamos", "cenabais", "cenaban"],
+      "Future": ["cenaré", "cenarás", "cenará", "cenaremos", "cenaréis", "cenarán"],
+      "Conditional": ["cenaría", "cenarías", "cenaría", "cenaríamos", "cenaríais", "cenarían"],
+      "Present Perfect": ["he cenado", "has cenado", "ha cenado", "hemos cenado", "habéis cenado", "han cenado"],
+      "Past Perfect": ["había cenado", "habías cenado", "había cenado", "habíamos cenado", "habíais cenado", "habían cenado"],
+      "Future Perfect": ["habré cenado", "habrás cenado", "habrá cenado", "habremos cenado", "habréis cenado", "habrán cenado"],
+      "Conditional Perfect": ["habría cenado", "habrías cenado", "habría cenado", "habríamos cenado", "habríais cenado", "habrían cenado"]
+    }
+  },
+  {
+    english: ["to create"],
+    spanish: "crear",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["creo", "creas", "crea", "creamos", "creáis", "crean"],
+      "Preterite": ["creé", "creaste", "creó", "creamos", "creasteis", "crearon"],
+      "Imperfect": ["creaba", "creabas", "creaba", "creábamos", "creabais", "creaban"],
+      "Future": ["crearé", "crearás", "creará", "crearemos", "crearéis", "crearán"],
+      "Conditional": ["crearía", "crearías", "crearía", "crearíamos", "crearíais", "crearían"],
+      "Present Perfect": ["he creado", "has creado", "ha creado", "hemos creado", "habéis creado", "han creado"],
+      "Past Perfect": ["había creado", "habías creado", "había creado", "habíamos creado", "habíais creado", "habían creado"],
+      "Future Perfect": ["habré creado", "habrás creado", "habrá creado", "habremos creado", "habréis creado", "habrán creado"],
+      "Conditional Perfect": ["habría creado", "habrías creado", "habría creado", "habríamos creado", "habríais creado", "habrían creado"]
+    }
+  },
+  {
+    english: ["to cultivate", "to grow"],
+    spanish: "cultivar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["cultivo", "cultivas", "cultiva", "cultivamos", "cultiváis", "cultivan"],
+      "Preterite": ["cultivé", "cultivaste", "cultivó", "cultivamos", "cultivasteis", "cultivaron"],
+      "Imperfect": ["cultivaba", "cultivabas", "cultivaba", "cultivábamos", "cultivabais", "cultivaban"],
+      "Future": ["cultivaré", "cultivarás", "cultivará", "cultivaremos", "cultivaréis", "cultivarán"],
+      "Conditional": ["cultivaría", "cultivarías", "cultivaría", "cultivaríamos", "cultivaríais", "cultivarían"],
+      "Present Perfect": ["he cultivado", "has cultivado", "ha cultivado", "hemos cultivado", "habéis cultivado", "han cultivado"],
+      "Past Perfect": ["había cultivado", "habías cultivado", "había cultivado", "habíamos cultivado", "habíais cultivado", "habían cultivado"],
+      "Future Perfect": ["habré cultivado", "habrás cultivado", "habrá cultivado", "habremos cultivado", "habréis cultivado", "habrán cultivado"],
+      "Conditional Perfect": ["habría cultivado", "habrías cultivado", "habría cultivado", "habríamos cultivado", "habríais cultivado", "habrían cultivado"]
+    }
+  },
+  {
+    english: ["to take care of"],
+    spanish: "cuidar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["cuido", "cuidas", "cuida", "cuidamos", "cuidáis", "cuidan"],
+      "Preterite": ["cuidé", "cuidaste", "cuidó", "cuidamos", "cuidasteis", "cuidaron"],
+      "Imperfect": ["cuidaba", "cuidabas", "cuidaba", "cuidábamos", "cuidabais", "cuidaban"],
+      "Future": ["cuidaré", "cuidarás", "cuidará", "cuidaremos", "cuidaréis", "cuidarán"],
+      "Conditional": ["cuidaría", "cuidarías", "cuidaría", "cuidaríamos", "cuidaríais", "cuidarían"],
+      "Present Perfect": ["he cuidado", "has cuidado", "ha cuidado", "hemos cuidado", "habéis cuidado", "han cuidado"],
+      "Past Perfect": ["había cuidado", "habías cuidado", "había cuidado", "habíamos cuidado", "habíais cuidado", "habían cuidado"],
+      "Future Perfect": ["habré cuidado", "habrás cuidado", "habrá cuidado", "habremos cuidado", "habréis cuidado", "habrán cuidado"],
+      "Conditional Perfect": ["habría cuidado", "habrías cuidado", "habría cuidado", "habríamos cuidado", "habríais cuidado", "habrían cuidado"]
+    }
+  },
+  {
+    english: ["to damage", "to harm"],
+    spanish: "dañar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["daño", "dañas", "daña", "dañamos", "dañáis", "dañan"],
+      "Preterite": ["dañé", "dañaste", "dañó", "dañamos", "dañasteis", "dañaron"],
+      "Imperfect": ["dañaba", "dañabas", "dañaba", "dañábamos", "dañabais", "dañaban"],
+      "Future": ["dañaré", "dañarás", "dañará", "dañaremos", "dañaréis", "dañarán"],
+      "Conditional": ["dañaría", "dañarías", "dañaría", "dañaríamos", "dañaríais", "dañarían"],
+      "Present Perfect": ["he dañado", "has dañado", "ha dañado", "hemos dañado", "habéis dañado", "han dañado"],
+      "Past Perfect": ["había dañado", "habías dañado", "había dañado", "habíamos dañado", "habíais dañado", "habían dañado"],
+      "Future Perfect": ["habré dañado", "habrás dañado", "habrá dañado", "habremos dañado", "habréis dañado", "habrán dañado"],
+      "Conditional Perfect": ["habría dañado", "habrías dañado", "habría dañado", "habríamos dañado", "habríais dañado", "habrían dañado"]
+    }
+  },
+  {
+    english: ["to demonstrate", "to prove"],
+    spanish: "demostrar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["demostro", "demostras", "demostra", "demostramos", "demostráis", "demostran"],
+      "Preterite": ["demostré", "demostraste", "demostró", "demostramos", "demostrasteis", "demostraron"],
+      "Imperfect": ["demostraba", "demostrabas", "demostraba", "demostrábamos", "demostrabais", "demostraban"],
+      "Future": ["demostraré", "demostrarás", "demostrará", "demostraremos", "demostraréis", "demostrarán"],
+      "Conditional": ["demostraría", "demostrarías", "demostraría", "demostraríamos", "demostraríais", "demostrarían"],
+      "Present Perfect": ["he demostrado", "has demostrado", "ha demostrado", "hemos demostrado", "habéis demostrado", "han demostrado"],
+      "Past Perfect": ["había demostrado", "habías demostrado", "había demostrado", "habíamos demostrado", "habíais demostrado", "habían demostrado"],
+      "Future Perfect": ["habré demostrado", "habrás demostrado", "habrá demostrado", "habremos demostrado", "habréis demostrado", "habrán demostrado"],
+      "Conditional Perfect": ["habría demostrado", "habrías demostrado", "habría demostrado", "habríamos demostrado", "habríais demostrado", "habrían demostrado"]
+    }
+  },
+  {
+    english: ["to spill"],
+    spanish: "derramar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["derramo", "derramas", "derrama", "derramamos", "derramáis", "derraman"],
+      "Preterite": ["derramé", "derramaste", "derramó", "derramamos", "derramasteis", "derramaron"],
+      "Imperfect": ["derramaba", "derramabas", "derramaba", "derramábamos", "derramabais", "derramaban"],
+      "Future": ["derramaré", "derramarás", "derramará", "derramaremos", "derramaréis", "derramarán"],
+      "Conditional": ["derramaría", "derramarías", "derramaría", "derramaríamos", "derramaríais", "derramarían"],
+      "Present Perfect": ["he derramado", "has derramado", "ha derramado", "hemos derramado", "habéis derramado", "han derramado"],
+      "Past Perfect": ["había derramado", "habías derramado", "había derramado", "habíamos derramado", "habíais derramado", "habían derramado"],
+      "Future Perfect": ["habré derramado", "habrás derramado", "habrá derramado", "habremos derramado", "habréis derramado", "habrán derramado"],
+      "Conditional Perfect": ["habría derramado", "habrías derramado", "habría derramado", "habríamos derramado", "habríais derramado", "habrían derramado"]
+    }
+  },
+  {
+    english: ["to have breakfast"],
+    spanish: "desayunar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["desayuno", "desayunas", "desayuna", "desayunamos", "desayunáis", "desayunan"],
+      "Preterite": ["desayuné", "desayunaste", "desayunó", "desayunamos", "desayunasteis", "desayunaron"],
+      "Imperfect": ["desayunaba", "desayunabas", "desayunaba", "desayunábamos", "desayunabais", "desayunaban"],
+      "Future": ["desayunaré", "desayunarás", "desayunará", "desayunaremos", "desayunaréis", "desayunarán"],
+      "Conditional": ["desayunaría", "desayunarías", "desayunaría", "desayunaríamos", "desayunaríais", "desayunarían"],
+      "Present Perfect": ["he desayunado", "has desayunado", "ha desayunado", "hemos desayunado", "habéis desayunado", "han desayunado"],
+      "Past Perfect": ["había desayunado", "habías desayunado", "había desayunado", "habíamos desayunado", "habíais desayunado", "habían desayunado"],
+      "Future Perfect": ["habré desayunado", "habrás desayunado", "habrá desayunado", "habremos desayunado", "habréis desayunado", "habrán desayunado"],
+      "Conditional Perfect": ["habría desayunado", "habrías desayunado", "habría desayunado", "habríamos desayunado", "habríais desayunado", "habrían desayunado"]
+    }
+  },
+  {
+    english: ["to doubt"],
+    spanish: "dudar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["dudo", "dudas", "duda", "dudamos", "dudáis", "dudan"],
+      "Preterite": ["dudé", "dudaste", "dudó", "dudamos", "dudasteis", "dudaron"],
+      "Imperfect": ["dudaba", "dudabas", "dudaba", "dudábamos", "dudabais", "dudaban"],
+      "Future": ["dudaré", "dudarás", "dudará", "dudaremos", "dudaréis", "dudarán"],
+      "Conditional": ["dudaría", "dudarías", "dudaría", "dudaríamos", "dudaríais", "dudarían"],
+      "Present Perfect": ["he dudado", "has dudado", "ha dudado", "hemos dudado", "habéis dudado", "han dudado"],
+      "Past Perfect": ["había dudado", "habías dudado", "había dudado", "habíamos dudado", "habíais dudado", "habían dudado"],
+      "Future Perfect": ["habré dudado", "habrás dudado", "habrá dudado", "habremos dudado", "habréis dudado", "habrán dudado"],
+      "Conditional Perfect": ["habría dudado", "habrías dudado", "habría dudado", "habríamos dudado", "habríais dudado", "habrían dudado"]
+    }
+  },
+  {
+    english: ["to last"],
+    spanish: "durar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["duro", "duras", "dura", "duramos", "duráis", "duran"],
+      "Preterite": ["duré", "duraste", "duró", "duramos", "durasteis", "duraron"],
+      "Imperfect": ["duraba", "durabas", "duraba", "durábamos", "durabais", "duraban"],
+      "Future": ["duraré", "durarás", "durará", "duraremos", "duraréis", "durarán"],
+      "Conditional": ["duraría", "durarías", "duraría", "duraríamos", "duraríais", "durarían"],
+      "Present Perfect": ["he durado", "has durado", "ha durado", "hemos durado", "habéis durado", "han durado"],
+      "Past Perfect": ["había durado", "habías durado", "había durado", "habíamos durado", "habíais durado", "habían durado"],
+      "Future Perfect": ["habré durado", "habrás durado", "habrá durado", "habremos durado", "habréis durado", "habrán durado"],
+      "Conditional Perfect": ["habría durado", "habrías durado", "habría durado", "habríamos durado", "habríais durado", "habrían durado"]
+    }
+  },
+  {
+    english: ["to throw", "to put out"],
+    spanish: "echar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["echo", "echas", "echa", "echamos", "echáis", "echan"],
+      "Preterite": ["eché", "echaste", "echó", "echamos", "echasteis", "echaron"],
+      "Imperfect": ["echaba", "echabas", "echaba", "echábamos", "echabais", "echaban"],
+      "Future": ["echaré", "echarás", "echará", "echaremos", "echaréis", "echarán"],
+      "Conditional": ["echaría", "echarías", "echaría", "echaríamos", "echaríais", "echarían"],
+      "Present Perfect": ["he echado", "has echado", "ha echado", "hemos echado", "habéis echado", "han echado"],
+      "Past Perfect": ["había echado", "habías echado", "había echado", "habíamos echado", "habíais echado", "habían echado"],
+      "Future Perfect": ["habré echado", "habrás echado", "habrá echado", "habremos echado", "habréis echado", "habrán echado"],
+      "Conditional Perfect": ["habría echado", "habrías echado", "habría echado", "habríamos echado", "habríais echado", "habrían echado"]
+    }
+  },
+  {
+    english: ["to employ", "to use"],
+    spanish: "emplear",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["empleo", "empleas", "emplea", "empleamos", "empleáis", "emplean"],
+      "Preterite": ["empleé", "empleaste", "empleó", "empleamos", "empleasteis", "emplearon"],
+      "Imperfect": ["empleaba", "empleabas", "empleaba", "empleábamos", "empleabais", "empleaban"],
+      "Future": ["emplearé", "emplearás", "empleará", "emplearemos", "emplearéis", "emplearán"],
+      "Conditional": ["emplearía", "emplearías", "emplearía", "emplearíamos", "emplearíais", "emplearían"],
+      "Present Perfect": ["he empleado", "has empleado", "ha empleado", "hemos empleado", "habéis empleado", "han empleado"],
+      "Past Perfect": ["había empleado", "habías empleado", "había empleado", "habíamos empleado", "habíais empleado", "habían empleado"],
+      "Future Perfect": ["habré empleado", "habrás empleado", "habrá empleado", "habremos empleado", "habréis empleado", "habrán empleado"],
+      "Conditional Perfect": ["habría empleado", "habrías empleado", "habría empleado", "habríamos empleado", "habríais empleado", "habrían empleado"]
+    }
+  },
+  {
+    english: ["to make sick", "to fall ill"],
+    spanish: "enfermar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["enfermo", "enfermas", "enferma", "enfermamos", "enfermáis", "enferman"],
+      "Preterite": ["enfermé", "enfermaste", "enfermó", "enfermamos", "enfermasteis", "enfermaron"],
+      "Imperfect": ["enfermaba", "enfermabas", "enfermaba", "enfermábamos", "enfermabais", "enfermaban"],
+      "Future": ["enfermaré", "enfermarás", "enfermará", "enfermaremos", "enfermaréis", "enfermarán"],
+      "Conditional": ["enfermaría", "enfermarías", "enfermaría", "enfermaríamos", "enfermaríais", "enfermarían"],
+      "Present Perfect": ["he enfermado", "has enfermado", "ha enfermado", "hemos enfermado", "habéis enfermado", "han enfermado"],
+      "Past Perfect": ["había enfermado", "habías enfermado", "había enfermado", "habíamos enfermado", "habíais enfermado", "habían enfermado"],
+      "Future Perfect": ["habré enfermado", "habrás enfermado", "habrá enfermado", "habremos enfermado", "habréis enfermado", "habrán enfermado"],
+      "Conditional Perfect": ["habría enfermado", "habrías enfermado", "habría enfermado", "habríamos enfermado", "habríais enfermado", "habrían enfermado"]
+    }
+  },
+  {
+    english: ["to anger", "to annoy"],
+    spanish: "enfadar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["enfado", "enfadas", "enfada", "enfadamos", "enfadáis", "enfadan"],
+      "Preterite": ["enfadé", "enfadaste", "enfadó", "enfadamos", "enfadasteis", "enfadaron"],
+      "Imperfect": ["enfadaba", "enfadabas", "enfadaba", "enfadábamos", "enfadabais", "enfadaban"],
+      "Future": ["enfadaré", "enfadarás", "enfadará", "enfadaremos", "enfadaréis", "enfadarán"],
+      "Conditional": ["enfadaría", "enfadarías", "enfadaría", "enfadaríamos", "enfadaríais", "enfadarían"],
+      "Present Perfect": ["he enfadado", "has enfadado", "ha enfadado", "hemos enfadado", "habéis enfadado", "han enfadado"],
+      "Past Perfect": ["había enfadado", "habías enfadado", "había enfadado", "habíamos enfadado", "habíais enfadado", "habían enfadado"],
+      "Future Perfect": ["habré enfadado", "habrás enfadado", "habrá enfadado", "habremos enfadado", "habréis enfadado", "habrán enfadado"],
+      "Conditional Perfect": ["habría enfadado", "habrías enfadado", "habría enfadado", "habríamos enfadado", "habríais enfadado", "habrían enfadado"]
+    }
+  },
+  {
+    english: ["to hook", "to catch"],
+    spanish: "enganchar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["engancho", "enganchas", "engancha", "enganchamos", "engancháis", "enganchan"],
+      "Preterite": ["enganché", "enganchaste", "enganchó", "enganchamos", "enganchasteis", "engancharon"],
+      "Imperfect": ["enganchaba", "enganchabas", "enganchaba", "enganchábamos", "enganchabais", "enganchaban"],
+      "Future": ["engancharé", "engancharás", "enganchará", "engancharemos", "engancharéis", "engancharán"],
+      "Conditional": ["engancharía", "engancharías", "engancharía", "engancharíamos", "engancharíais", "engancharían"],
+      "Present Perfect": ["he enganchado", "has enganchado", "ha enganchado", "hemos enganchado", "habéis enganchado", "han enganchado"],
+      "Past Perfect": ["había enganchado", "habías enganchado", "había enganchado", "habíamos enganchado", "habíais enganchado", "habían enganchado"],
+      "Future Perfect": ["habré enganchado", "habrás enganchado", "habrá enganchado", "habremos enganchado", "habréis enganchado", "habrán enganchado"],
+      "Conditional Perfect": ["habría enganchado", "habrías enganchado", "habría enganchado", "habríamos enganchado", "habríais enganchado", "habrían enganchado"]
+    }
+  },
+  {
+    english: ["to enter", "to go in"],
+    spanish: "entrar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["entro", "entras", "entra", "entramos", "entráis", "entran"],
+      "Preterite": ["entré", "entraste", "entró", "entramos", "entrasteis", "entraron"],
+      "Imperfect": ["entraba", "entrabas", "entraba", "entrábamos", "entrabais", "entraban"],
+      "Future": ["entraré", "entrarás", "entrará", "entraremos", "entraréis", "entrarán"],
+      "Conditional": ["entraría", "entrarías", "entraría", "entraríamos", "entraríais", "entrarían"],
+      "Present Perfect": ["he entrado", "has entrado", "ha entrado", "hemos entrado", "habéis entrado", "han entrado"],
+      "Past Perfect": ["había entrado", "habías entrado", "había entrado", "habíamos entrado", "habíais entrado", "habían entrado"],
+      "Future Perfect": ["habré entrado", "habrás entrado", "habrá entrado", "habremos entrado", "habréis entrado", "habrán entrado"],
+      "Conditional Perfect": ["habría entrado", "habrías entrado", "habría entrado", "habríamos entrado", "habríais entrado", "habrían entrado"]
+    }
+  },
+  {
+    english: ["to escape"],
+    spanish: "escapar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["escapo", "escapas", "escapa", "escapamos", "escapáis", "escapan"],
+      "Preterite": ["escapé", "escapaste", "escapó", "escapamos", "escapasteis", "escaparon"],
+      "Imperfect": ["escapaba", "escapabas", "escapaba", "escapábamos", "escapabais", "escapaban"],
+      "Future": ["escaparé", "escaparás", "escapará", "escaparemos", "escaparéis", "escaparán"],
+      "Conditional": ["escaparía", "escaparías", "escaparía", "escaparíamos", "escaparíais", "escaparían"],
+      "Present Perfect": ["he escapado", "has escapado", "ha escapado", "hemos escapado", "habéis escapado", "han escapado"],
+      "Past Perfect": ["había escapado", "habías escapado", "había escapado", "habíamos escapado", "habíais escapado", "habían escapado"],
+      "Future Perfect": ["habré escapado", "habrás escapado", "habrá escapado", "habremos escapado", "habréis escapado", "habrán escapado"],
+      "Conditional Perfect": ["habría escapado", "habrías escapado", "habría escapado", "habríamos escapado", "habríais escapado", "habrían escapado"]
+    }
+  },
+  {
+    english: ["to experiment", "to experience"],
+    spanish: "experimentar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["experimento", "experimentas", "experimenta", "experimentamos", "experimentáis", "experimentan"],
+      "Preterite": ["experimenté", "experimentaste", "experimentó", "experimentamos", "experimentasteis", "experimentaron"],
+      "Imperfect": ["experimentaba", "experimentabas", "experimentaba", "experimentábamos", "experimentabais", "experimentaban"],
+      "Future": ["experimentaré", "experimentarás", "experimentará", "experimentaremos", "experimentaréis", "experimentarán"],
+      "Conditional": ["experimentaría", "experimentarías", "experimentaría", "experimentaríamos", "experimentaríais", "experimentarían"],
+      "Present Perfect": ["he experimentado", "has experimentado", "ha experimentado", "hemos experimentado", "habéis experimentado", "han experimentado"],
+      "Past Perfect": ["había experimentado", "habías experimentado", "había experimentado", "habíamos experimentado", "habíais experimentado", "habían experimentado"],
+      "Future Perfect": ["habré experimentado", "habrás experimentado", "habrá experimentado", "habremos experimentado", "habréis experimentado", "habrán experimentado"],
+      "Conditional Perfect": ["habría experimentado", "habrías experimentado", "habría experimentado", "habríamos experimentado", "habríais experimentado", "habrían experimentado"]
+    }
+  },
+  {
+    english: ["to fascinate"],
+    spanish: "fascinar",
+    type: "regular",
+    memoryTip: "Regular -ar verb used like gustar.",
+    conjugations: {
+      "Present": ["fascino", "fascinas", "fascina", "fascinamos", "fascináis", "fascinan"],
+      "Preterite": ["fasciné", "fascinaste", "fascinó", "fascinamos", "fascinasteis", "fascinaron"],
+      "Imperfect": ["fascinaba", "fascinabas", "fascinaba", "fascinábamos", "fascinabais", "fascinaban"],
+      "Future": ["fascinaré", "fascinarás", "fascinará", "fascinaremos", "fascinaréis", "fascinarán"],
+      "Conditional": ["fascinaría", "fascinarías", "fascinaría", "fascinaríamos", "fascinaríais", "fascinarían"],
+      "Present Perfect": ["he fascinado", "has fascinado", "ha fascinado", "hemos fascinado", "habéis fascinado", "han fascinado"],
+      "Past Perfect": ["había fascinado", "habías fascinado", "había fascinado", "habíamos fascinado", "habíais fascinado", "habían fascinado"],
+      "Future Perfect": ["habré fascinado", "habrás fascinado", "habrá fascinado", "habremos fascinado", "habréis fascinado", "habrán fascinado"],
+      "Conditional Perfect": ["habría fascinado", "habrías fascinado", "habría fascinado", "habríamos fascinado", "habríais fascinado", "habrían fascinado"]
+    }
+  },
+  {
+    english: ["to date"],
+    spanish: "fechar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["fecho", "fechas", "fecha", "fechamos", "fecháis", "fechan"],
+      "Preterite": ["feché", "fechaste", "fechó", "fechamos", "fechasteis", "fecharon"],
+      "Imperfect": ["fechaba", "fechabas", "fechaba", "fechábamos", "fechabais", "fechaban"],
+      "Future": ["fecharé", "fecharás", "fechará", "fecharemos", "fecharéis", "fecharán"],
+      "Conditional": ["fecharía", "fecharías", "fecharía", "fecharíamos", "fecharíais", "fecharían"],
+      "Present Perfect": ["he fechado", "has fechado", "ha fechado", "hemos fechado", "habéis fechado", "han fechado"],
+      "Past Perfect": ["había fechado", "habías fechado", "había fechado", "habíamos fechado", "habíais fechado", "habían fechado"],
+      "Future Perfect": ["habré fechado", "habrás fechado", "habrá fechado", "habremos fechado", "habréis fechado", "habrán fechado"],
+      "Conditional Perfect": ["habría fechado", "habrías fechado", "habría fechado", "habríamos fechado", "habríais fechado", "habrían fechado"]
+    }
+  },
+  {
+    english: ["to congratulate"],
+    spanish: "felicitar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["felicito", "felicitas", "felicita", "felicitamos", "felicitáis", "felicitan"],
+      "Preterite": ["felicité", "felicitaste", "felicitó", "felicitamos", "felicitasteis", "felicitaron"],
+      "Imperfect": ["felicitaba", "felicitabas", "felicitaba", "felicitábamos", "felicitabais", "felicitaban"],
+      "Future": ["felicitaré", "felicitarás", "felicitará", "felicitaremos", "felicitaréis", "felicitarán"],
+      "Conditional": ["felicitaría", "felicitarías", "felicitaría", "felicitaríamos", "felicitaríais", "felicitarían"],
+      "Present Perfect": ["he felicitado", "has felicitado", "ha felicitado", "hemos felicitado", "habéis felicitado", "han felicitado"],
+      "Past Perfect": ["había felicitado", "habías felicitado", "había felicitado", "habíamos felicitado", "habíais felicitado", "habían felicitado"],
+      "Future Perfect": ["habré felicitado", "habrás felicitado", "habrá felicitado", "habremos felicitado", "habréis felicitado", "habrán felicitado"],
+      "Conditional Perfect": ["habría felicitado", "habrías felicitado", "habría felicitado", "habríamos felicitado", "habríais felicitado", "habrían felicitado"]
+    }
+  },
+  {
+    english: ["to work", "to function"],
+    spanish: "funcionar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["funciono", "funcionas", "funciona", "funcionamos", "funcionáis", "funcionan"],
+      "Preterite": ["funcioné", "funcionaste", "funcionó", "funcionamos", "funcionasteis", "funcionaron"],
+      "Imperfect": ["funcionaba", "funcionabas", "funcionaba", "funcionábamos", "funcionabais", "funcionaban"],
+      "Future": ["funcionaré", "funcionarás", "funcionará", "funcionaremos", "funcionaréis", "funcionarán"],
+      "Conditional": ["funcionaría", "funcionarías", "funcionaría", "funcionaríamos", "funcionaríais", "funcionarían"],
+      "Present Perfect": ["he funcionado", "has funcionado", "ha funcionado", "hemos funcionado", "habéis funcionado", "han funcionado"],
+      "Past Perfect": ["había funcionado", "habías funcionado", "había funcionado", "habíamos funcionado", "habíais funcionado", "habían funcionado"],
+      "Future Perfect": ["habré funcionado", "habrás funcionado", "habrá funcionado", "habremos funcionado", "habréis funcionado", "habrán funcionado"],
+      "Conditional Perfect": ["habría funcionado", "habrías funcionado", "habría funcionado", "habríamos funcionado", "habríais funcionado", "habrían funcionado"]
+    }
+  },
+  {
+    english: ["to spend"],
+    spanish: "gastar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["gasto", "gastas", "gasta", "gastamos", "gastáis", "gastan"],
+      "Preterite": ["gasté", "gastaste", "gastó", "gastamos", "gastasteis", "gastaron"],
+      "Imperfect": ["gastaba", "gastabas", "gastaba", "gastábamos", "gastabais", "gastaban"],
+      "Future": ["gastaré", "gastarás", "gastará", "gastaremos", "gastaréis", "gastarán"],
+      "Conditional": ["gastaría", "gastarías", "gastaría", "gastaríamos", "gastaríais", "gastarían"],
+      "Present Perfect": ["he gastado", "has gastado", "ha gastado", "hemos gastado", "habéis gastado", "han gastado"],
+      "Past Perfect": ["había gastado", "habías gastado", "había gastado", "habíamos gastado", "habíais gastado", "habían gastado"],
+      "Future Perfect": ["habré gastado", "habrás gastado", "habrá gastado", "habremos gastado", "habréis gastado", "habrán gastado"],
+      "Conditional Perfect": ["habría gastado", "habrías gastado", "habría gastado", "habríamos gastado", "habríais gastado", "habrían gastado"]
+    }
+  },
+  {
+    english: ["to generate"],
+    spanish: "generar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["genero", "generas", "genera", "generamos", "generáis", "generan"],
+      "Preterite": ["generé", "generaste", "generó", "generamos", "generasteis", "generaron"],
+      "Imperfect": ["generaba", "generabas", "generaba", "generábamos", "generabais", "generaban"],
+      "Future": ["generaré", "generarás", "generará", "generaremos", "generaréis", "generarán"],
+      "Conditional": ["generaría", "generarías", "generaría", "generaríamos", "generaríais", "generarían"],
+      "Present Perfect": ["he generado", "has generado", "ha generado", "hemos generado", "habéis generado", "han generado"],
+      "Past Perfect": ["había generado", "habías generado", "había generado", "habíamos generado", "habíais generado", "habían generado"],
+      "Future Perfect": ["habré generado", "habrás generado", "habrá generado", "habremos generado", "habréis generado", "habrán generado"],
+      "Conditional Perfect": ["habría generado", "habrías generado", "habría generado", "habríamos generado", "habríais generado", "habrían generado"]
+    }
+  },
+  {
+    english: ["to govern"],
+    spanish: "gobernar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["goberno", "gobernas", "goberna", "gobernamos", "gobernáis", "gobernan"],
+      "Preterite": ["goberné", "gobernaste", "gobernó", "gobernamos", "gobernasteis", "gobernaron"],
+      "Imperfect": ["gobernaba", "gobernabas", "gobernaba", "gobernábamos", "gobernabais", "gobernaban"],
+      "Future": ["gobernaré", "gobernarás", "gobernará", "gobernaremos", "gobernaréis", "gobernarán"],
+      "Conditional": ["gobernaría", "gobernarías", "gobernaría", "gobernaríamos", "gobernaríais", "gobernarían"],
+      "Present Perfect": ["he gobernado", "has gobernado", "ha gobernado", "hemos gobernado", "habéis gobernado", "han gobernado"],
+      "Past Perfect": ["había gobernado", "habías gobernado", "había gobernado", "habíamos gobernado", "habíais gobernado", "habían gobernado"],
+      "Future Perfect": ["habré gobernado", "habrás gobernado", "habrá gobernado", "habremos gobernado", "habréis gobernado", "habrán gobernado"],
+      "Conditional Perfect": ["habría gobernado", "habrías gobernado", "habría gobernado", "habríamos gobernado", "habríais gobernado", "habrían gobernado"]
+    }
+  },
+  {
+    english: ["to keep", "to save"],
+    spanish: "guardar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["guardo", "guardas", "guarda", "guardamos", "guardáis", "guardan"],
+      "Preterite": ["guardé", "guardaste", "guardó", "guardamos", "guardasteis", "guardaron"],
+      "Imperfect": ["guardaba", "guardabas", "guardaba", "guardábamos", "guardabais", "guardaban"],
+      "Future": ["guardaré", "guardarás", "guardará", "guardaremos", "guardaréis", "guardarán"],
+      "Conditional": ["guardaría", "guardarías", "guardaría", "guardaríamos", "guardaríais", "guardarían"],
+      "Present Perfect": ["he guardado", "has guardado", "ha guardado", "hemos guardado", "habéis guardado", "han guardado"],
+      "Past Perfect": ["había guardado", "habías guardado", "había guardado", "habíamos guardado", "habíais guardado", "habían guardado"],
+      "Future Perfect": ["habré guardado", "habrás guardado", "habrá guardado", "habremos guardado", "habréis guardado", "habrán guardado"],
+      "Conditional Perfect": ["habría guardado", "habrías guardado", "habría guardado", "habríamos guardado", "habríais guardado", "habrían guardado"]
+    }
+  },
+  {
+    english: ["to please", "to like"],
+    spanish: "gustar",
+    type: "regular",
+    memoryTip: "Regular -ar verb used like gustar (me gusta).",
+    conjugations: {
+      "Present": ["gusto", "gustas", "gusta", "gustamos", "gustáis", "gustan"],
+      "Preterite": ["gusté", "gustaste", "gustó", "gustamos", "gustasteis", "gustaron"],
+      "Imperfect": ["gustaba", "gustabas", "gustaba", "gustábamos", "gustabais", "gustaban"],
+      "Future": ["gustaré", "gustarás", "gustará", "gustaremos", "gustaréis", "gustarán"],
+      "Conditional": ["gustaría", "gustarías", "gustaría", "gustaríamos", "gustaríais", "gustarían"],
+      "Present Perfect": ["he gustado", "has gustado", "ha gustado", "hemos gustado", "habéis gustado", "han gustado"],
+      "Past Perfect": ["había gustado", "habías gustado", "había gustado", "habíamos gustado", "habíais gustado", "habían gustado"],
+      "Future Perfect": ["habré gustado", "habrás gustado", "habrá gustado", "habremos gustado", "habréis gustado", "habrán gustado"],
+      "Conditional Perfect": ["habría gustado", "habrías gustado", "habría gustado", "habríamos gustado", "habríais gustado", "habrían gustado"]
+    }
+  },
+  {
+    english: ["to live in", "to inhabit"],
+    spanish: "habitar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["habito", "habitas", "habita", "habitamos", "habitáis", "habitan"],
+      "Preterite": ["habité", "habitaste", "habitó", "habitamos", "habitasteis", "habitaron"],
+      "Imperfect": ["habitaba", "habitabas", "habitaba", "habitábamos", "habitabais", "habitaban"],
+      "Future": ["habitaré", "habitarás", "habitará", "habitaremos", "habitaréis", "habitarán"],
+      "Conditional": ["habitaría", "habitarías", "habitaría", "habitaríamos", "habitaríais", "habitarían"],
+      "Present Perfect": ["he habitado", "has habitado", "ha habitado", "hemos habitado", "habéis habitado", "han habitado"],
+      "Past Perfect": ["había habitado", "habías habitado", "había habitado", "habíamos habitado", "habíais habitado", "habían habitado"],
+      "Future Perfect": ["habré habitado", "habrás habitado", "habrá habitado", "habremos habitado", "habréis habitado", "habrán habitado"],
+      "Conditional Perfect": ["habría habitado", "habrías habitado", "habría habitado", "habríamos habitado", "habríais habitado", "habrían habitado"]
+    }
+  },
+  {
+    english: ["to inherit"],
+    spanish: "heredar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["heredo", "heredas", "hereda", "heredamos", "heredáis", "heredan"],
+      "Preterite": ["heredé", "heredaste", "heredó", "heredamos", "heredasteis", "heredaron"],
+      "Imperfect": ["heredaba", "heredabas", "heredaba", "heredábamos", "heredabais", "heredaban"],
+      "Future": ["heredaré", "heredarás", "heredará", "heredaremos", "heredaréis", "heredarán"],
+      "Conditional": ["heredaría", "heredarías", "heredaría", "heredaríamos", "heredaríais", "heredarían"],
+      "Present Perfect": ["he heredado", "has heredado", "ha heredado", "hemos heredado", "habéis heredado", "han heredado"],
+      "Past Perfect": ["había heredado", "habías heredado", "había heredado", "habíamos heredado", "habíais heredado", "habían heredado"],
+      "Future Perfect": ["habré heredado", "habrás heredado", "habrá heredado", "habremos heredado", "habréis heredado", "habrán heredado"],
+      "Conditional Perfect": ["habría heredado", "habrías heredado", "habría heredado", "habríamos heredado", "habríais heredado", "habrían heredado"]
+    }
+  },
+  {
+    english: ["to ignore"],
+    spanish: "ignorar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["ignoro", "ignoras", "ignora", "ignoramos", "ignoráis", "ignoran"],
+      "Preterite": ["ignoré", "ignoraste", "ignoró", "ignoramos", "ignorasteis", "ignoraron"],
+      "Imperfect": ["ignoraba", "ignorabas", "ignoraba", "ignorábamos", "ignorabais", "ignoraban"],
+      "Future": ["ignoraré", "ignorarás", "ignorará", "ignoraremos", "ignoraréis", "ignorarán"],
+      "Conditional": ["ignoraría", "ignorarías", "ignoraría", "ignoraríamos", "ignoraríais", "ignorarían"],
+      "Present Perfect": ["he ignorado", "has ignorado", "ha ignorado", "hemos ignorado", "habéis ignorado", "han ignorado"],
+      "Past Perfect": ["había ignorado", "habías ignorado", "había ignorado", "habíamos ignorado", "habíais ignorado", "habían ignorado"],
+      "Future Perfect": ["habré ignorado", "habrás ignorado", "habrá ignorado", "habremos ignorado", "habréis ignorado", "habrán ignorado"],
+      "Conditional Perfect": ["habría ignorado", "habrías ignorado", "habría ignorado", "habríamos ignorado", "habríais ignorado", "habrían ignorado"]
+    }
+  },
+  {
+    english: ["to illuminate", "to light up"],
+    spanish: "iluminar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["ilumino", "iluminas", "ilumina", "iluminamos", "ilumináis", "iluminan"],
+      "Preterite": ["iluminé", "iluminaste", "iluminó", "iluminamos", "iluminasteis", "iluminaron"],
+      "Imperfect": ["iluminaba", "iluminabas", "iluminaba", "iluminábamos", "iluminabais", "iluminaban"],
+      "Future": ["iluminaré", "iluminarás", "iluminará", "iluminaremos", "iluminaréis", "iluminarán"],
+      "Conditional": ["iluminaría", "iluminarías", "iluminaría", "iluminaríamos", "iluminaríais", "iluminarían"],
+      "Present Perfect": ["he iluminado", "has iluminado", "ha iluminado", "hemos iluminado", "habéis iluminado", "han iluminado"],
+      "Past Perfect": ["había iluminado", "habías iluminado", "había iluminado", "habíamos iluminado", "habíais iluminado", "habían iluminado"],
+      "Future Perfect": ["habré iluminado", "habrás iluminado", "habrá iluminado", "habremos iluminado", "habréis iluminado", "habrán iluminado"],
+      "Conditional Perfect": ["habría iluminado", "habrías iluminado", "habría iluminado", "habríamos iluminado", "habríais iluminado", "habrían iluminado"]
+    }
+  },
+  {
+    english: ["to matter", "to import"],
+    spanish: "importar",
+    type: "regular",
+    memoryTip: "Regular -ar verb used like gustar.",
+    conjugations: {
+      "Present": ["importo", "importas", "importa", "importamos", "importáis", "importan"],
+      "Preterite": ["importé", "importaste", "importó", "importamos", "importasteis", "importaron"],
+      "Imperfect": ["importaba", "importabas", "importaba", "importábamos", "importabais", "importaban"],
+      "Future": ["importaré", "importarás", "importará", "importaremos", "importaréis", "importarán"],
+      "Conditional": ["importaría", "importarías", "importaría", "importaríamos", "importaríais", "importarían"],
+      "Present Perfect": ["he importado", "has importado", "ha importado", "hemos importado", "habéis importado", "han importado"],
+      "Past Perfect": ["había importado", "habías importado", "había importado", "habíamos importado", "habíais importado", "habían importado"],
+      "Future Perfect": ["habré importado", "habrás importado", "habrá importado", "habremos importado", "habréis importado", "habrán importado"],
+      "Conditional Perfect": ["habría importado", "habrías importado", "habría importado", "habríamos importado", "habríais importado", "habrían importado"]
+    }
+  },
+  {
+    english: ["to indicate"],
+    spanish: "indicar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["indico", "indicas", "indica", "indicamos", "indicáis", "indican"],
+      "Preterite": ["indicé", "indicaste", "indicó", "indicamos", "indicasteis", "indicaron"],
+      "Imperfect": ["indicaba", "indicabas", "indicaba", "indicábamos", "indicabais", "indicaban"],
+      "Future": ["indicaré", "indicarás", "indicará", "indicaremos", "indicaréis", "indicarán"],
+      "Conditional": ["indicaría", "indicarías", "indicaría", "indicaríamos", "indicaríais", "indicarían"],
+      "Present Perfect": ["he indicado", "has indicado", "ha indicado", "hemos indicado", "habéis indicado", "han indicado"],
+      "Past Perfect": ["había indicado", "habías indicado", "había indicado", "habíamos indicado", "habíais indicado", "habían indicado"],
+      "Future Perfect": ["habré indicado", "habrás indicado", "habrá indicado", "habremos indicado", "habréis indicado", "habrán indicado"],
+      "Conditional Perfect": ["habría indicado", "habrías indicado", "habría indicado", "habríamos indicado", "habríais indicado", "habrían indicado"]
+    }
+  },
+  {
+    english: ["to inform", "to report"],
+    spanish: "informar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["informo", "informas", "informa", "informamos", "informáis", "informan"],
+      "Preterite": ["informé", "informaste", "informó", "informamos", "informasteis", "informaron"],
+      "Imperfect": ["informaba", "informabas", "informaba", "informábamos", "informabais", "informaban"],
+      "Future": ["informaré", "informarás", "informará", "informaremos", "informaréis", "informarán"],
+      "Conditional": ["informaría", "informarías", "informaría", "informaríamos", "informaríais", "informarían"],
+      "Present Perfect": ["he informado", "has informado", "ha informado", "hemos informado", "habéis informado", "han informado"],
+      "Past Perfect": ["había informado", "habías informado", "había informado", "habíamos informado", "habíais informado", "habían informado"],
+      "Future Perfect": ["habré informado", "habrás informado", "habrá informado", "habremos informado", "habréis informado", "habrán informado"],
+      "Conditional Perfect": ["habría informado", "habrías informado", "habría informado", "habríamos informado", "habríais informado", "habrían informado"]
+    }
+  },
+  {
+    english: ["to install"],
+    spanish: "instalar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["instalo", "instalas", "instala", "instalamos", "instaláis", "instalan"],
+      "Preterite": ["instalé", "instalaste", "instaló", "instalamos", "instalasteis", "instalaron"],
+      "Imperfect": ["instalaba", "instalabas", "instalaba", "instalábamos", "instalabais", "instalaban"],
+      "Future": ["instalaré", "instalarás", "instalará", "instalaremos", "instalaréis", "instalarán"],
+      "Conditional": ["instalaría", "instalarías", "instalaría", "instalaríamos", "instalaríais", "instalarían"],
+      "Present Perfect": ["he instalado", "has instalado", "ha instalado", "hemos instalado", "habéis instalado", "han instalado"],
+      "Past Perfect": ["había instalado", "habías instalado", "había instalado", "habíamos instalado", "habíais instalado", "habían instalado"],
+      "Future Perfect": ["habré instalado", "habrás instalado", "habrá instalado", "habremos instalado", "habréis instalado", "habrán instalado"],
+      "Conditional Perfect": ["habría instalado", "habrías instalado", "habría instalado", "habríamos instalado", "habríais instalado", "habrían instalado"]
+    }
+  },
+  {
+    english: ["to interest"],
+    spanish: "interesar",
+    type: "regular",
+    memoryTip: "Regular -ar verb used like gustar.",
+    conjugations: {
+      "Present": ["intereso", "interesas", "interesa", "interesamos", "interesáis", "interesan"],
+      "Preterite": ["interesé", "interesaste", "interesó", "interesamos", "interesasteis", "interesaron"],
+      "Imperfect": ["interesaba", "interesabas", "interesaba", "interesábamos", "interesabais", "interesaban"],
+      "Future": ["interesaré", "interesarás", "interesará", "interesaremos", "interesaréis", "interesarán"],
+      "Conditional": ["interesaría", "interesarías", "interesaría", "interesaríamos", "interesaríais", "interesarían"],
+      "Present Perfect": ["he interesado", "has interesado", "ha interesado", "hemos interesado", "habéis interesado", "han interesado"],
+      "Past Perfect": ["había interesado", "habías interesado", "había interesado", "habíamos interesado", "habíais interesado", "habían interesado"],
+      "Future Perfect": ["habré interesado", "habrás interesado", "habrá interesado", "habremos interesado", "habréis interesado", "habrán interesado"],
+      "Conditional Perfect": ["habría interesado", "habrías interesado", "habría interesado", "habríamos interesado", "habríais interesado", "habrían interesado"]
+    }
+  },
+  {
+    english: ["to swear"],
+    spanish: "jurar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["juro", "juras", "jura", "juramos", "juráis", "juran"],
+      "Preterite": ["juré", "juraste", "juró", "juramos", "jurasteis", "juraron"],
+      "Imperfect": ["juraba", "jurabas", "juraba", "jurábamos", "jurabais", "juraban"],
+      "Future": ["juraré", "jurarás", "jurará", "juraremos", "juraréis", "jurarán"],
+      "Conditional": ["juraría", "jurarías", "juraría", "juraríamos", "juraríais", "jurarían"],
+      "Present Perfect": ["he jurado", "has jurado", "ha jurado", "hemos jurado", "habéis jurado", "han jurado"],
+      "Past Perfect": ["había jurado", "habías jurado", "había jurado", "habíamos jurado", "habíais jurado", "habían jurado"],
+      "Future Perfect": ["habré jurado", "habrás jurado", "habrá jurado", "habremos jurado", "habréis jurado", "habrán jurado"],
+      "Conditional Perfect": ["habría jurado", "habrías jurado", "habría jurado", "habríamos jurado", "habríais jurado", "habrían jurado"]
+    }
+  },
+  {
+    english: ["to hurt", "to injure"],
+    spanish: "lastimar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["lastimo", "lastimas", "lastima", "lastimamos", "lastimáis", "lastiman"],
+      "Preterite": ["lastimé", "lastimaste", "lastimó", "lastimamos", "lastimasteis", "lastimaron"],
+      "Imperfect": ["lastimaba", "lastimabas", "lastimaba", "lastimábamos", "lastimabais", "lastimaban"],
+      "Future": ["lastimaré", "lastimarás", "lastimará", "lastimaremos", "lastimaréis", "lastimarán"],
+      "Conditional": ["lastimaría", "lastimarías", "lastimaría", "lastimaríamos", "lastimaríais", "lastimarían"],
+      "Present Perfect": ["he lastimado", "has lastimado", "ha lastimado", "hemos lastimado", "habéis lastimado", "han lastimado"],
+      "Past Perfect": ["había lastimado", "habías lastimado", "había lastimado", "habíamos lastimado", "habíais lastimado", "habían lastimado"],
+      "Future Perfect": ["habré lastimado", "habrás lastimado", "habrá lastimado", "habremos lastimado", "habréis lastimado", "habrán lastimado"],
+      "Conditional Perfect": ["habría lastimado", "habrías lastimado", "habría lastimado", "habríamos lastimado", "habríais lastimado", "habrían lastimado"]
+    }
+  },
+  {
+    english: ["to ripen", "to mature"],
+    spanish: "madurar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["maduro", "maduras", "madura", "maduramos", "maduráis", "maduran"],
+      "Preterite": ["maduré", "maduraste", "maduró", "maduramos", "madurasteis", "maduraron"],
+      "Imperfect": ["maduraba", "madurabas", "maduraba", "madurábamos", "madurabais", "maduraban"],
+      "Future": ["maduraré", "madurarás", "madurará", "maduraremos", "maduraréis", "madurarán"],
+      "Conditional": ["maduraría", "madurarías", "maduraría", "maduraríamos", "maduraríais", "madurarían"],
+      "Present Perfect": ["he madurado", "has madurado", "ha madurado", "hemos madurado", "habéis madurado", "han madurado"],
+      "Past Perfect": ["había madurado", "habías madurado", "había madurado", "habíamos madurado", "habíais madurado", "habían madurado"],
+      "Future Perfect": ["habré madurado", "habrás madurado", "habrá madurado", "habremos madurado", "habréis madurado", "habrán madurado"],
+      "Conditional Perfect": ["habría madurado", "habrías madurado", "habría madurado", "habríamos madurado", "habríais madurado", "habrían madurado"]
+    }
+  },
+  {
+    english: ["to drive", "to handle"],
+    spanish: "manejar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["manejo", "manejas", "maneja", "manejamos", "manejáis", "manejan"],
+      "Preterite": ["manejé", "manejaste", "manejó", "manejamos", "manejasteis", "manejaron"],
+      "Imperfect": ["manejaba", "manejabas", "manejaba", "manejábamos", "manejabais", "manejaban"],
+      "Future": ["manejaré", "manejarás", "manejará", "manejaremos", "manejaréis", "manejarán"],
+      "Conditional": ["manejaría", "manejarías", "manejaría", "manejaríamos", "manejaríais", "manejarían"],
+      "Present Perfect": ["he manejado", "has manejado", "ha manejado", "hemos manejado", "habéis manejado", "han manejado"],
+      "Past Perfect": ["había manejado", "habías manejado", "había manejado", "habíamos manejado", "habíais manejado", "habían manejado"],
+      "Future Perfect": ["habré manejado", "habrás manejado", "habrá manejado", "habremos manejado", "habréis manejado", "habrán manejado"],
+      "Conditional Perfect": ["habría manejado", "habrías manejado", "habría manejado", "habríamos manejado", "habríais manejado", "habrían manejado"]
+    }
+  },
+  {
+    english: ["to meditate"],
+    spanish: "meditar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["medito", "meditas", "medita", "meditamos", "meditáis", "meditan"],
+      "Preterite": ["medité", "meditaste", "meditó", "meditamos", "meditasteis", "meditaron"],
+      "Imperfect": ["meditaba", "meditabas", "meditaba", "meditábamos", "meditabais", "meditaban"],
+      "Future": ["meditaré", "meditarás", "meditará", "meditaremos", "meditaréis", "meditarán"],
+      "Conditional": ["meditaría", "meditarías", "meditaría", "meditaríamos", "meditaríais", "meditarían"],
+      "Present Perfect": ["he meditado", "has meditado", "ha meditado", "hemos meditado", "habéis meditado", "han meditado"],
+      "Past Perfect": ["había meditado", "habías meditado", "había meditado", "habíamos meditado", "habíais meditado", "habían meditado"],
+      "Future Perfect": ["habré meditado", "habrás meditado", "habrá meditado", "habremos meditado", "habréis meditado", "habrán meditado"],
+      "Conditional Perfect": ["habría meditado", "habrías meditado", "habría meditado", "habríamos meditado", "habríais meditado", "habrían meditado"]
+    }
+  },
+  {
+    english: ["to improve"],
+    spanish: "mejorar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["mejoro", "mejoras", "mejora", "mejoramos", "mejoráis", "mejoran"],
+      "Preterite": ["mejoré", "mejoraste", "mejoró", "mejoramos", "mejorasteis", "mejoraron"],
+      "Imperfect": ["mejoraba", "mejorabas", "mejoraba", "mejorábamos", "mejorabais", "mejoraban"],
+      "Future": ["mejoraré", "mejorarás", "mejorará", "mejoraremos", "mejoraréis", "mejorarán"],
+      "Conditional": ["mejoraría", "mejorarías", "mejoraría", "mejoraríamos", "mejoraríais", "mejorarían"],
+      "Present Perfect": ["he mejorado", "has mejorado", "ha mejorado", "hemos mejorado", "habéis mejorado", "han mejorado"],
+      "Past Perfect": ["había mejorado", "habías mejorado", "había mejorado", "habíamos mejorado", "habíais mejorado", "habían mejorado"],
+      "Future Perfect": ["habré mejorado", "habrás mejorado", "habrá mejorado", "habremos mejorado", "habréis mejorado", "habrán mejorado"],
+      "Conditional Perfect": ["habría mejorado", "habrías mejorado", "habría mejorado", "habríamos mejorado", "habríais mejorado", "habrían mejorado"]
+    }
+  },
+  {
+    english: ["to mention"],
+    spanish: "mencionar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["menciono", "mencionas", "menciona", "mencionamos", "mencionáis", "mencionan"],
+      "Preterite": ["mencioné", "mencionaste", "mencionó", "mencionamos", "mencionasteis", "mencionaron"],
+      "Imperfect": ["mencionaba", "mencionabas", "mencionaba", "mencionábamos", "mencionabais", "mencionaban"],
+      "Future": ["mencionaré", "mencionarás", "mencionará", "mencionaremos", "mencionaréis", "mencionarán"],
+      "Conditional": ["mencionaría", "mencionarías", "mencionaría", "mencionaríamos", "mencionaríais", "mencionarían"],
+      "Present Perfect": ["he mencionado", "has mencionado", "ha mencionado", "hemos mencionado", "habéis mencionado", "han mencionado"],
+      "Past Perfect": ["había mencionado", "habías mencionado", "había mencionado", "habíamos mencionado", "habíais mencionado", "habían mencionado"],
+      "Future Perfect": ["habré mencionado", "habrás mencionado", "habrá mencionado", "habremos mencionado", "habréis mencionado", "habrán mencionado"],
+      "Conditional Perfect": ["habría mencionado", "habrías mencionado", "habría mencionado", "habríamos mencionado", "habríais mencionado", "habrían mencionado"]
+    }
+  },
+  {
+    english: ["to mount", "to assemble"],
+    spanish: "montar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["monto", "montas", "monta", "montamos", "montáis", "montan"],
+      "Preterite": ["monté", "montaste", "montó", "montamos", "montasteis", "montaron"],
+      "Imperfect": ["montaba", "montabas", "montaba", "montábamos", "montabais", "montaban"],
+      "Future": ["montaré", "montarás", "montará", "montaremos", "montaréis", "montarán"],
+      "Conditional": ["montaría", "montarías", "montaría", "montaríamos", "montaríais", "montarían"],
+      "Present Perfect": ["he montado", "has montado", "ha montado", "hemos montado", "habéis montado", "han montado"],
+      "Past Perfect": ["había montado", "habías montado", "había montado", "habíamos montado", "habíais montado", "habían montado"],
+      "Future Perfect": ["habré montado", "habrás montado", "habrá montado", "habremos montado", "habréis montado", "habrán montado"],
+      "Conditional Perfect": ["habría montado", "habrías montado", "habría montado", "habríamos montado", "habríais montado", "habrían montado"]
+    }
+  },
+  {
+    english: ["to opine", "to give an opinion"],
+    spanish: "opinar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["opino", "opinas", "opina", "opinamos", "opináis", "opinan"],
+      "Preterite": ["opiné", "opinaste", "opinó", "opinamos", "opinasteis", "opinaron"],
+      "Imperfect": ["opinaba", "opinabas", "opinaba", "opinábamos", "opinabais", "opinaban"],
+      "Future": ["opinaré", "opinarás", "opinará", "opinaremos", "opinaréis", "opinarán"],
+      "Conditional": ["opinaría", "opinarías", "opinaría", "opinaríamos", "opinaríais", "opinarían"],
+      "Present Perfect": ["he opinado", "has opinado", "ha opinado", "hemos opinado", "habéis opinado", "han opinado"],
+      "Past Perfect": ["había opinado", "habías opinado", "había opinado", "habíamos opinado", "habíais opinado", "habían opinado"],
+      "Future Perfect": ["habré opinado", "habrás opinado", "habrá opinado", "habremos opinado", "habréis opinado", "habrán opinado"],
+      "Conditional Perfect": ["habría opinado", "habrías opinado", "habría opinado", "habríamos opinado", "habríais opinado", "habrían opinado"]
+    }
+  },
+  {
+    english: ["to order", "to tidy"],
+    spanish: "ordenar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["ordeno", "ordenas", "ordena", "ordenamos", "ordenáis", "ordenan"],
+      "Preterite": ["ordené", "ordenaste", "ordenó", "ordenamos", "ordenasteis", "ordenaron"],
+      "Imperfect": ["ordenaba", "ordenabas", "ordenaba", "ordenábamos", "ordenabais", "ordenaban"],
+      "Future": ["ordenaré", "ordenarás", "ordenará", "ordenaremos", "ordenaréis", "ordenarán"],
+      "Conditional": ["ordenaría", "ordenarías", "ordenaría", "ordenaríamos", "ordenaríais", "ordenarían"],
+      "Present Perfect": ["he ordenado", "has ordenado", "ha ordenado", "hemos ordenado", "habéis ordenado", "han ordenado"],
+      "Past Perfect": ["había ordenado", "habías ordenado", "había ordenado", "habíamos ordenado", "habíais ordenado", "habían ordenado"],
+      "Future Perfect": ["habré ordenado", "habrás ordenado", "habrá ordenado", "habremos ordenado", "habréis ordenado", "habrán ordenado"],
+      "Conditional Perfect": ["habría ordenado", "habrías ordenado", "habría ordenado", "habríamos ordenado", "habríais ordenado", "habrían ordenado"]
+    }
+  },
+  {
+    english: ["to participate"],
+    spanish: "participar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["participo", "participas", "participa", "participamos", "participáis", "participan"],
+      "Preterite": ["participé", "participaste", "participó", "participamos", "participasteis", "participaron"],
+      "Imperfect": ["participaba", "participabas", "participaba", "participábamos", "participabais", "participaban"],
+      "Future": ["participaré", "participarás", "participará", "participaremos", "participaréis", "participarán"],
+      "Conditional": ["participaría", "participarías", "participaría", "participaríamos", "participaríais", "participarían"],
+      "Present Perfect": ["he participado", "has participado", "ha participado", "hemos participado", "habéis participado", "han participado"],
+      "Past Perfect": ["había participado", "habías participado", "había participado", "habíamos participado", "habíais participado", "habían participado"],
+      "Future Perfect": ["habré participado", "habrás participado", "habrá participado", "habremos participado", "habréis participado", "habrán participado"],
+      "Conditional Perfect": ["habría participado", "habrías participado", "habría participado", "habríamos participado", "habríais participado", "habrían participado"]
+    }
+  },
+  {
+    english: ["to skate"],
+    spanish: "patinar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["patino", "patinas", "patina", "patinamos", "patináis", "patinan"],
+      "Preterite": ["patiné", "patinaste", "patinó", "patinamos", "patinasteis", "patinaron"],
+      "Imperfect": ["patinaba", "patinabas", "patinaba", "patinábamos", "patinabais", "patinaban"],
+      "Future": ["patinaré", "patinarás", "patinará", "patinaremos", "patinaréis", "patinarán"],
+      "Conditional": ["patinaría", "patinarías", "patinaría", "patinaríamos", "patinaríais", "patinarían"],
+      "Present Perfect": ["he patinado", "has patinado", "ha patinado", "hemos patinado", "habéis patinado", "han patinado"],
+      "Past Perfect": ["había patinado", "habías patinado", "había patinado", "habíamos patinado", "habíais patinado", "habían patinado"],
+      "Future Perfect": ["habré patinado", "habrás patinado", "habrá patinado", "habremos patinado", "habréis patinado", "habrán patinado"],
+      "Conditional Perfect": ["habría patinado", "habrías patinado", "habría patinado", "habríamos patinado", "habríais patinado", "habrían patinado"]
+    }
+  },
+  {
+    english: ["to prepare"],
+    spanish: "preparar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["preparo", "preparas", "prepara", "preparamos", "preparáis", "preparan"],
+      "Preterite": ["preparé", "preparaste", "preparó", "preparamos", "preparasteis", "prepararon"],
+      "Imperfect": ["preparaba", "preparabas", "preparaba", "preparábamos", "preparabais", "preparaban"],
+      "Future": ["prepararé", "prepararás", "preparará", "prepararemos", "prepararéis", "prepararán"],
+      "Conditional": ["prepararía", "prepararías", "prepararía", "prepararíamos", "prepararíais", "prepararían"],
+      "Present Perfect": ["he preparado", "has preparado", "ha preparado", "hemos preparado", "habéis preparado", "han preparado"],
+      "Past Perfect": ["había preparado", "habías preparado", "había preparado", "habíamos preparado", "habíais preparado", "habían preparado"],
+      "Future Perfect": ["habré preparado", "habrás preparado", "habrá preparado", "habremos preparado", "habréis preparado", "habrán preparado"],
+      "Conditional Perfect": ["habría preparado", "habrías preparado", "habría preparado", "habríamos preparado", "habríais preparado", "habrían preparado"]
+    }
+  },
+  {
+    english: ["to present", "to introduce"],
+    spanish: "presentar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["presento", "presentas", "presenta", "presentamos", "presentáis", "presentan"],
+      "Preterite": ["presenté", "presentaste", "presentó", "presentamos", "presentasteis", "presentaron"],
+      "Imperfect": ["presentaba", "presentabas", "presentaba", "presentábamos", "presentabais", "presentaban"],
+      "Future": ["presentaré", "presentarás", "presentará", "presentaremos", "presentaréis", "presentarán"],
+      "Conditional": ["presentaría", "presentarías", "presentaría", "presentaríamos", "presentaríais", "presentarían"],
+      "Present Perfect": ["he presentado", "has presentado", "ha presentado", "hemos presentado", "habéis presentado", "han presentado"],
+      "Past Perfect": ["había presentado", "habías presentado", "había presentado", "habíamos presentado", "habíais presentado", "habían presentado"],
+      "Future Perfect": ["habré presentado", "habrás presentado", "habrá presentado", "habremos presentado", "habréis presentado", "habrán presentado"],
+      "Conditional Perfect": ["habría presentado", "habrías presentado", "habría presentado", "habríamos presentado", "habríais presentado", "habrían presentado"]
+    }
+  },
+  {
+    english: ["to program"],
+    spanish: "programar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["programo", "programas", "programa", "programamos", "programáis", "programan"],
+      "Preterite": ["programé", "programaste", "programó", "programamos", "programasteis", "programaron"],
+      "Imperfect": ["programaba", "programabas", "programaba", "programábamos", "programabais", "programaban"],
+      "Future": ["programaré", "programarás", "programará", "programaremos", "programaréis", "programarán"],
+      "Conditional": ["programaría", "programarías", "programaría", "programaríamos", "programaríais", "programarían"],
+      "Present Perfect": ["he programado", "has programado", "ha programado", "hemos programado", "habéis programado", "han programado"],
+      "Past Perfect": ["había programado", "habías programado", "había programado", "habíamos programado", "habíais programado", "habían programado"],
+      "Future Perfect": ["habré programado", "habrás programado", "habrá programado", "habremos programado", "habréis programado", "habrán programado"],
+      "Conditional Perfect": ["habría programado", "habrías programado", "habría programado", "habríamos programado", "habríais programado", "habrían programado"]
+    }
+  },
+  {
+    english: ["to progress", "to make progress"],
+    spanish: "progresar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["progreso", "progresas", "progresa", "progresamos", "progresáis", "progresan"],
+      "Preterite": ["progresé", "progresaste", "progresó", "progresamos", "progresasteis", "progresaron"],
+      "Imperfect": ["progresaba", "progresabas", "progresaba", "progresábamos", "progresabais", "progresaban"],
+      "Future": ["progresaré", "progresarás", "progresará", "progresaremos", "progresaréis", "progresarán"],
+      "Conditional": ["progresaría", "progresarías", "progresaría", "progresaríamos", "progresaríais", "progresarían"],
+      "Present Perfect": ["he progresado", "has progresado", "ha progresado", "hemos progresado", "habéis progresado", "han progresado"],
+      "Past Perfect": ["había progresado", "habías progresado", "había progresado", "habíamos progresado", "habíais progresado", "habían progresado"],
+      "Future Perfect": ["habré progresado", "habrás progresado", "habrá progresado", "habremos progresado", "habréis progresado", "habrán progresado"],
+      "Conditional Perfect": ["habría progresado", "habrías progresado", "habría progresado", "habríamos progresado", "habríais progresado", "habrían progresado"]
+    }
+  },
+  {
+    english: ["to protest"],
+    spanish: "protestar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["protesto", "protestas", "protesta", "protestamos", "protestáis", "protestan"],
+      "Preterite": ["protesté", "protestaste", "protestó", "protestamos", "protestasteis", "protestaron"],
+      "Imperfect": ["protestaba", "protestabas", "protestaba", "protestábamos", "protestabais", "protestaban"],
+      "Future": ["protestaré", "protestarás", "protestará", "protestaremos", "protestaréis", "protestarán"],
+      "Conditional": ["protestaría", "protestarías", "protestaría", "protestaríamos", "protestaríais", "protestarían"],
+      "Present Perfect": ["he protestado", "has protestado", "ha protestado", "hemos protestado", "habéis protestado", "han protestado"],
+      "Past Perfect": ["había protestado", "habías protestado", "había protestado", "habíamos protestado", "habíais protestado", "habían protestado"],
+      "Future Perfect": ["habré protestado", "habrás protestado", "habrá protestado", "habremos protestado", "habréis protestado", "habrán protestado"],
+      "Conditional Perfect": ["habría protestado", "habrías protestado", "habría protestado", "habríamos protestado", "habríais protestado", "habrían protestado"]
+    }
+  },
+  {
+    english: ["to publish"],
+    spanish: "publicar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["publico", "publicas", "publica", "publicamos", "publicáis", "publican"],
+      "Preterite": ["publicé", "publicaste", "publicó", "publicamos", "publicasteis", "publicaron"],
+      "Imperfect": ["publicaba", "publicabas", "publicaba", "publicábamos", "publicabais", "publicaban"],
+      "Future": ["publicaré", "publicarás", "publicará", "publicaremos", "publicaréis", "publicarán"],
+      "Conditional": ["publicaría", "publicarías", "publicaría", "publicaríamos", "publicaríais", "publicarían"],
+      "Present Perfect": ["he publicado", "has publicado", "ha publicado", "hemos publicado", "habéis publicado", "han publicado"],
+      "Past Perfect": ["había publicado", "habías publicado", "había publicado", "habíamos publicado", "habíais publicado", "habían publicado"],
+      "Future Perfect": ["habré publicado", "habrás publicado", "habrá publicado", "habremos publicado", "habréis publicado", "habrán publicado"],
+      "Conditional Perfect": ["habría publicado", "habrías publicado", "habría publicado", "habríamos publicado", "habríais publicado", "habrían publicado"]
+    }
+  },
+  {
+    english: ["to remove", "to take away"],
+    spanish: "quitar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["quito", "quitas", "quita", "quitamos", "quitáis", "quitan"],
+      "Preterite": ["quité", "quitaste", "quitó", "quitamos", "quitasteis", "quitaron"],
+      "Imperfect": ["quitaba", "quitabas", "quitaba", "quitábamos", "quitabais", "quitaban"],
+      "Future": ["quitaré", "quitarás", "quitará", "quitaremos", "quitaréis", "quitarán"],
+      "Conditional": ["quitaría", "quitarías", "quitaría", "quitaríamos", "quitaríais", "quitarían"],
+      "Present Perfect": ["he quitado", "has quitado", "ha quitado", "hemos quitado", "habéis quitado", "han quitado"],
+      "Past Perfect": ["había quitado", "habías quitado", "había quitado", "habíamos quitado", "habíais quitado", "habían quitado"],
+      "Future Perfect": ["habré quitado", "habrás quitado", "habrá quitado", "habremos quitado", "habréis quitado", "habrán quitado"],
+      "Conditional Perfect": ["habría quitado", "habrías quitado", "habría quitado", "habríamos quitado", "habríais quitado", "habrían quitado"]
+    }
+  },
+  {
+    english: ["to react"],
+    spanish: "reaccionar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["reacciono", "reaccionas", "reacciona", "reaccionamos", "reaccionáis", "reaccionan"],
+      "Preterite": ["reaccioné", "reaccionaste", "reaccionó", "reaccionamos", "reaccionasteis", "reaccionaron"],
+      "Imperfect": ["reaccionaba", "reaccionabas", "reaccionaba", "reaccionábamos", "reaccionabais", "reaccionaban"],
+      "Future": ["reaccionaré", "reaccionarás", "reaccionará", "reaccionaremos", "reaccionaréis", "reaccionarán"],
+      "Conditional": ["reaccionaría", "reaccionarías", "reaccionaría", "reaccionaríamos", "reaccionaríais", "reaccionarían"],
+      "Present Perfect": ["he reaccionado", "has reaccionado", "ha reaccionado", "hemos reaccionado", "habéis reaccionado", "han reaccionado"],
+      "Past Perfect": ["había reaccionado", "habías reaccionado", "había reaccionado", "habíamos reaccionado", "habíais reaccionado", "habían reaccionado"],
+      "Future Perfect": ["habré reaccionado", "habrás reaccionado", "habrá reaccionado", "habremos reaccionado", "habréis reaccionado", "habrán reaccionado"],
+      "Conditional Perfect": ["habría reaccionado", "habrías reaccionado", "habría reaccionado", "habríamos reaccionado", "habríais reaccionado", "habrían reaccionado"]
+    }
+  },
+  {
+    english: ["to recruit"],
+    spanish: "reclutar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["recluto", "reclutas", "recluta", "reclutamos", "reclutáis", "reclutan"],
+      "Preterite": ["recluté", "reclutaste", "reclutó", "reclutamos", "reclutasteis", "reclutaron"],
+      "Imperfect": ["reclutaba", "reclutabas", "reclutaba", "reclutábamos", "reclutabais", "reclutaban"],
+      "Future": ["reclutaré", "reclutarás", "reclutará", "reclutaremos", "reclutaréis", "reclutarán"],
+      "Conditional": ["reclutaría", "reclutarías", "reclutaría", "reclutaríamos", "reclutaríais", "reclutarían"],
+      "Present Perfect": ["he reclutado", "has reclutado", "ha reclutado", "hemos reclutado", "habéis reclutado", "han reclutado"],
+      "Past Perfect": ["había reclutado", "habías reclutado", "había reclutado", "habíamos reclutado", "habíais reclutado", "habían reclutado"],
+      "Future Perfect": ["habré reclutado", "habrás reclutado", "habrá reclutado", "habremos reclutado", "habréis reclutado", "habrán reclutado"],
+      "Conditional Perfect": ["habría reclutado", "habrías reclutado", "habría reclutado", "habríamos reclutado", "habríais reclutado", "habrían reclutado"]
+    }
+  },
+  {
+    english: ["to recover", "to get back"],
+    spanish: "recuperar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["recupero", "recuperas", "recupera", "recuperamos", "recuperáis", "recuperan"],
+      "Preterite": ["recuperé", "recuperaste", "recuperó", "recuperamos", "recuperasteis", "recuperaron"],
+      "Imperfect": ["recuperaba", "recuperabas", "recuperaba", "recuperábamos", "recuperabais", "recuperaban"],
+      "Future": ["recuperaré", "recuperarás", "recuperará", "recuperaremos", "recuperaréis", "recuperarán"],
+      "Conditional": ["recuperaría", "recuperarías", "recuperaría", "recuperaríamos", "recuperaríais", "recuperarían"],
+      "Present Perfect": ["he recuperado", "has recuperado", "ha recuperado", "hemos recuperado", "habéis recuperado", "han recuperado"],
+      "Past Perfect": ["había recuperado", "habías recuperado", "había recuperado", "habíamos recuperado", "habíais recuperado", "habían recuperado"],
+      "Future Perfect": ["habré recuperado", "habrás recuperado", "habrá recuperado", "habremos recuperado", "habréis recuperado", "habrán recuperado"],
+      "Conditional Perfect": ["habría recuperado", "habrías recuperado", "habría recuperado", "habríamos recuperado", "habríais recuperado", "habrían recuperado"]
+    }
+  },
+  {
+    english: ["to reflect"],
+    spanish: "reflejar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["reflejo", "reflejas", "refleja", "reflejamos", "reflejáis", "reflejan"],
+      "Preterite": ["reflejé", "reflejaste", "reflejó", "reflejamos", "reflejasteis", "reflejaron"],
+      "Imperfect": ["reflejaba", "reflejabas", "reflejaba", "reflejábamos", "reflejabais", "reflejaban"],
+      "Future": ["reflejaré", "reflejarás", "reflejará", "reflejaremos", "reflejaréis", "reflejarán"],
+      "Conditional": ["reflejaría", "reflejarías", "reflejaría", "reflejaríamos", "reflejaríais", "reflejarían"],
+      "Present Perfect": ["he reflejado", "has reflejado", "ha reflejado", "hemos reflejado", "habéis reflejado", "han reflejado"],
+      "Past Perfect": ["había reflejado", "habías reflejado", "había reflejado", "habíamos reflejado", "habíais reflejado", "habían reflejado"],
+      "Future Perfect": ["habré reflejado", "habrás reflejado", "habrá reflejado", "habremos reflejado", "habréis reflejado", "habrán reflejado"],
+      "Conditional Perfect": ["habría reflejado", "habrías reflejado", "habría reflejado", "habríamos reflejado", "habríais reflejado", "habrían reflejado"]
+    }
+  },
+  {
+    english: ["to reform"],
+    spanish: "reformar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["reformo", "reformas", "reforma", "reformamos", "reformáis", "reforman"],
+      "Preterite": ["reformé", "reformaste", "reformó", "reformamos", "reformasteis", "reformaron"],
+      "Imperfect": ["reformaba", "reformabas", "reformaba", "reformábamos", "reformabais", "reformaban"],
+      "Future": ["reformaré", "reformarás", "reformará", "reformaremos", "reformaréis", "reformarán"],
+      "Conditional": ["reformaría", "reformarías", "reformaría", "reformaríamos", "reformaríais", "reformarían"],
+      "Present Perfect": ["he reformado", "has reformado", "ha reformado", "hemos reformado", "habéis reformado", "han reformado"],
+      "Past Perfect": ["había reformado", "habías reformado", "había reformado", "habíamos reformado", "habíais reformado", "habían reformado"],
+      "Future Perfect": ["habré reformado", "habrás reformado", "habrá reformado", "habremos reformado", "habréis reformado", "habrán reformado"],
+      "Conditional Perfect": ["habría reformado", "habrías reformado", "habría reformado", "habríamos reformado", "habríais reformado", "habrían reformado"]
+    }
+  },
+  {
+    english: ["to regulate", "to be regular"],
+    spanish: "regular",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["regulo", "regulas", "regula", "regulamos", "reguláis", "regulan"],
+      "Preterite": ["regulé", "regulaste", "reguló", "regulamos", "regulasteis", "regularon"],
+      "Imperfect": ["regulaba", "regulabas", "regulaba", "regulábamos", "regulabais", "regulaban"],
+      "Future": ["regularé", "regularás", "regulará", "regularemos", "regularéis", "regularán"],
+      "Conditional": ["regularía", "regularías", "regularía", "regularíamos", "regularíais", "regularían"],
+      "Present Perfect": ["he regulado", "has regulado", "ha regulado", "hemos regulado", "habéis regulado", "han regulado"],
+      "Past Perfect": ["había regulado", "habías regulado", "había regulado", "habíamos regulado", "habíais regulado", "habían regulado"],
+      "Future Perfect": ["habré regulado", "habrás regulado", "habrá regulado", "habremos regulado", "habréis regulado", "habrán regulado"],
+      "Conditional Perfect": ["habría regulado", "habrías regulado", "habría regulado", "habríamos regulado", "habríais regulado", "habrían regulado"]
+    }
+  },
+  {
+    english: ["to relate", "to connect"],
+    spanish: "relacionar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["relaciono", "relacionas", "relaciona", "relacionamos", "relacionáis", "relacionan"],
+      "Preterite": ["relacioné", "relacionaste", "relacionó", "relacionamos", "relacionasteis", "relacionaron"],
+      "Imperfect": ["relacionaba", "relacionabas", "relacionaba", "relacionábamos", "relacionabais", "relacionaban"],
+      "Future": ["relacionaré", "relacionarás", "relacionará", "relacionaremos", "relacionaréis", "relacionarán"],
+      "Conditional": ["relacionaría", "relacionarías", "relacionaría", "relacionaríamos", "relacionaríais", "relacionarían"],
+      "Present Perfect": ["he relacionado", "has relacionado", "ha relacionado", "hemos relacionado", "habéis relacionado", "han relacionado"],
+      "Past Perfect": ["había relacionado", "habías relacionado", "había relacionado", "habíamos relacionado", "habíais relacionado", "habían relacionado"],
+      "Future Perfect": ["habré relacionado", "habrás relacionado", "habrá relacionado", "habremos relacionado", "habréis relacionado", "habrán relacionado"],
+      "Conditional Perfect": ["habría relacionado", "habrías relacionado", "habría relacionado", "habríamos relacionado", "habríais relacionado", "habrían relacionado"]
+    }
+  },
+  {
+    english: ["to relax"],
+    spanish: "relajar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["relajo", "relajas", "relaja", "relajamos", "relajáis", "relajan"],
+      "Preterite": ["relajé", "relajaste", "relajó", "relajamos", "relajasteis", "relajaron"],
+      "Imperfect": ["relajaba", "relajabas", "relajaba", "relajábamos", "relajabais", "relajaban"],
+      "Future": ["relajaré", "relajarás", "relajará", "relajaremos", "relajaréis", "relajarán"],
+      "Conditional": ["relajaría", "relajarías", "relajaría", "relajaríamos", "relajaríais", "relajarían"],
+      "Present Perfect": ["he relajado", "has relajado", "ha relajado", "hemos relajado", "habéis relajado", "han relajado"],
+      "Past Perfect": ["había relajado", "habías relajado", "había relajado", "habíamos relajado", "habíais relajado", "habían relajado"],
+      "Future Perfect": ["habré relajado", "habrás relajado", "habrá relajado", "habremos relajado", "habréis relajado", "habrán relajado"],
+      "Conditional Perfect": ["habría relajado", "habrías relajado", "habría relajado", "habríamos relajado", "habríais relajado", "habrían relajado"]
+    }
+  },
+  {
+    english: ["to row"],
+    spanish: "remar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["remo", "remas", "rema", "remamos", "remáis", "reman"],
+      "Preterite": ["remé", "remaste", "remó", "remamos", "remasteis", "remaron"],
+      "Imperfect": ["remaba", "remabas", "remaba", "remábamos", "remabais", "remaban"],
+      "Future": ["remaré", "remarás", "remará", "remaremos", "remaréis", "remarán"],
+      "Conditional": ["remaría", "remarías", "remaría", "remaríamos", "remaríais", "remarían"],
+      "Present Perfect": ["he remado", "has remado", "ha remado", "hemos remado", "habéis remado", "han remado"],
+      "Past Perfect": ["había remado", "habías remado", "había remado", "habíamos remado", "habíais remado", "habían remado"],
+      "Future Perfect": ["habré remado", "habrás remado", "habrá remado", "habremos remado", "habréis remado", "habrán remado"],
+      "Conditional Perfect": ["habría remado", "habrías remado", "habría remado", "habríamos remado", "habríais remado", "habrían remado"]
+    }
+  },
+  {
+    english: ["to rent"],
+    spanish: "rentar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["rento", "rentas", "renta", "rentamos", "rentáis", "rentan"],
+      "Preterite": ["renté", "rentaste", "rentó", "rentamos", "rentasteis", "rentaron"],
+      "Imperfect": ["rentaba", "rentabas", "rentaba", "rentábamos", "rentabais", "rentaban"],
+      "Future": ["rentaré", "rentarás", "rentará", "rentaremos", "rentaréis", "rentarán"],
+      "Conditional": ["rentaría", "rentarías", "rentaría", "rentaríamos", "rentaríais", "rentarían"],
+      "Present Perfect": ["he rentado", "has rentado", "ha rentado", "hemos rentado", "habéis rentado", "han rentado"],
+      "Past Perfect": ["había rentado", "habías rentado", "había rentado", "habíamos rentado", "habíais rentado", "habían rentado"],
+      "Future Perfect": ["habré rentado", "habrás rentado", "habrá rentado", "habremos rentado", "habréis rentado", "habrán rentado"],
+      "Conditional Perfect": ["habría rentado", "habrías rentado", "habría rentado", "habríamos rentado", "habríais rentado", "habrían rentado"]
+    }
+  },
+  {
+    english: ["to represent"],
+    spanish: "representar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["represento", "representas", "representa", "representamos", "representáis", "representan"],
+      "Preterite": ["representé", "representaste", "representó", "representamos", "representasteis", "representaron"],
+      "Imperfect": ["representaba", "representabas", "representaba", "representábamos", "representabais", "representaban"],
+      "Future": ["representaré", "representarás", "representará", "representaremos", "representaréis", "representarán"],
+      "Conditional": ["representaría", "representarías", "representaría", "representaríamos", "representaríais", "representarían"],
+      "Present Perfect": ["he representado", "has representado", "ha representado", "hemos representado", "habéis representado", "han representado"],
+      "Past Perfect": ["había representado", "habías representado", "había representado", "habíamos representado", "habíais representado", "habían representado"],
+      "Future Perfect": ["habré representado", "habrás representado", "habrá representado", "habremos representado", "habréis representado", "habrán representado"],
+      "Conditional Perfect": ["habría representado", "habrías representado", "habría representado", "habríamos representado", "habríais representado", "habrían representado"]
+    }
+  },
+  {
+    english: ["to support", "to back up"],
+    spanish: "respaldar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["respaldo", "respaldas", "respalda", "respaldamos", "respaldáis", "respaldan"],
+      "Preterite": ["respaldé", "respaldaste", "respaldó", "respaldamos", "respaldasteis", "respaldaron"],
+      "Imperfect": ["respaldaba", "respaldabas", "respaldaba", "respaldábamos", "respaldabais", "respaldaban"],
+      "Future": ["respaldaré", "respaldarás", "respaldará", "respaldaremos", "respaldaréis", "respaldarán"],
+      "Conditional": ["respaldaría", "respaldarías", "respaldaría", "respaldaríamos", "respaldaríais", "respaldarían"],
+      "Present Perfect": ["he respaldado", "has respaldado", "ha respaldado", "hemos respaldado", "habéis respaldado", "han respaldado"],
+      "Past Perfect": ["había respaldado", "habías respaldado", "había respaldado", "habíamos respaldado", "habíais respaldado", "habían respaldado"],
+      "Future Perfect": ["habré respaldado", "habrás respaldado", "habrá respaldado", "habremos respaldado", "habréis respaldado", "habrán respaldado"],
+      "Conditional Perfect": ["habría respaldado", "habrías respaldado", "habría respaldado", "habríamos respaldado", "habríais respaldado", "habrían respaldado"]
+    }
+  },
+  {
+    english: ["to respect"],
+    spanish: "respetar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["respeto", "respetas", "respeta", "respetamos", "respetáis", "respetan"],
+      "Preterite": ["respeté", "respetaste", "respetó", "respetamos", "respetasteis", "respetaron"],
+      "Imperfect": ["respetaba", "respetabas", "respetaba", "respetábamos", "respetabais", "respetaban"],
+      "Future": ["respetaré", "respetarás", "respetará", "respetaremos", "respetaréis", "respetarán"],
+      "Conditional": ["respetaría", "respetarías", "respetaría", "respetaríamos", "respetaríais", "respetarían"],
+      "Present Perfect": ["he respetado", "has respetado", "ha respetado", "hemos respetado", "habéis respetado", "han respetado"],
+      "Past Perfect": ["había respetado", "habías respetado", "había respetado", "habíamos respetado", "habíais respetado", "habían respetado"],
+      "Future Perfect": ["habré respetado", "habrás respetado", "habrá respetado", "habremos respetado", "habréis respetado", "habrán respetado"],
+      "Conditional Perfect": ["habría respetado", "habrías respetado", "habría respetado", "habríamos respetado", "habríais respetado", "habrían respetado"]
+    }
+  },
+  {
+    english: ["to subtract", "to deduct"],
+    spanish: "restar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["resto", "restas", "resta", "restamos", "restáis", "restan"],
+      "Preterite": ["resté", "restaste", "restó", "restamos", "restasteis", "restaron"],
+      "Imperfect": ["restaba", "restabas", "restaba", "restábamos", "restabais", "restaban"],
+      "Future": ["restaré", "restarás", "restará", "restaremos", "restaréis", "restarán"],
+      "Conditional": ["restaría", "restarías", "restaría", "restaríamos", "restaríais", "restarían"],
+      "Present Perfect": ["he restado", "has restado", "ha restado", "hemos restado", "habéis restado", "han restado"],
+      "Past Perfect": ["había restado", "habías restado", "había restado", "habíamos restado", "habíais restado", "habían restado"],
+      "Future Perfect": ["habré restado", "habrás restado", "habrá restado", "habremos restado", "habréis restado", "habrán restado"],
+      "Conditional Perfect": ["habría restado", "habrías restado", "habría restado", "habríamos restado", "habríais restado", "habrían restado"]
+    }
+  },
+  {
+    english: ["to restore", "to renovate"],
+    spanish: "restaurar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["restauro", "restauras", "restaura", "restauramos", "restauráis", "restauran"],
+      "Preterite": ["restauré", "restauraste", "restauró", "restauramos", "restaurasteis", "restauraron"],
+      "Imperfect": ["restauraba", "restaurabas", "restauraba", "restaurábamos", "restaurabais", "restauraban"],
+      "Future": ["restauraré", "restaurarás", "restaurará", "restauraremos", "restauraréis", "restaurarán"],
+      "Conditional": ["restauraría", "restaurarías", "restauraría", "restauraríamos", "restauraríais", "restaurarían"],
+      "Present Perfect": ["he restaurado", "has restaurado", "ha restaurado", "hemos restaurado", "habéis restaurado", "han restaurado"],
+      "Past Perfect": ["había restaurado", "habías restaurado", "había restaurado", "habíamos restaurado", "habíais restaurado", "habían restaurado"],
+      "Future Perfect": ["habré restaurado", "habrás restaurado", "habrá restaurado", "habremos restaurado", "habréis restaurado", "habrán restaurado"],
+      "Conditional Perfect": ["habría restaurado", "habrías restaurado", "habría restaurado", "habríamos restaurado", "habríais restaurado", "habrían restaurado"]
+    }
+  },
+  {
+    english: ["to challenge"],
+    spanish: "retar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["reto", "retas", "reta", "retamos", "retáis", "retan"],
+      "Preterite": ["reté", "retaste", "retó", "retamos", "retasteis", "retaron"],
+      "Imperfect": ["retaba", "retabas", "retaba", "retábamos", "retabais", "retaban"],
+      "Future": ["retaré", "retarás", "retará", "retaremos", "retaréis", "retarán"],
+      "Conditional": ["retaría", "retarías", "retaría", "retaríamos", "retaríais", "retarían"],
+      "Present Perfect": ["he retado", "has retado", "ha retado", "hemos retado", "habéis retado", "han retado"],
+      "Past Perfect": ["había retado", "habías retado", "había retado", "habíamos retado", "habíais retado", "habían retado"],
+      "Future Perfect": ["habré retado", "habrás retado", "habrá retado", "habremos retado", "habréis retado", "habrán retado"],
+      "Conditional Perfect": ["habría retado", "habrías retado", "habría retado", "habríamos retado", "habríais retado", "habrían retado"]
+    }
+  },
+  {
+    english: ["to withdraw", "to remove"],
+    spanish: "retirar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["retiro", "retiras", "retira", "retiramos", "retiráis", "retiran"],
+      "Preterite": ["retiré", "retiraste", "retiró", "retiramos", "retirasteis", "retiraron"],
+      "Imperfect": ["retiraba", "retirabas", "retiraba", "retirábamos", "retirabais", "retiraban"],
+      "Future": ["retiraré", "retirarás", "retirará", "retiraremos", "retiraréis", "retirarán"],
+      "Conditional": ["retiraría", "retirarías", "retiraría", "retiraríamos", "retiraríais", "retirarían"],
+      "Present Perfect": ["he retirado", "has retirado", "ha retirado", "hemos retirado", "habéis retirado", "han retirado"],
+      "Past Perfect": ["había retirado", "habías retirado", "había retirado", "habíamos retirado", "habíais retirado", "habían retirado"],
+      "Future Perfect": ["habré retirado", "habrás retirado", "habrá retirado", "habremos retirado", "habréis retirado", "habrán retirado"],
+      "Conditional Perfect": ["habría retirado", "habrías retirado", "habría retirado", "habríamos retirado", "habríais retirado", "habrían retirado"]
+    }
+  },
+  {
+    english: ["to reveal", "to develop (photos)"],
+    spanish: "revelar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["revelo", "revelas", "revela", "revelamos", "reveláis", "revelan"],
+      "Preterite": ["revelé", "revelaste", "reveló", "revelamos", "revelasteis", "revelaron"],
+      "Imperfect": ["revelaba", "revelabas", "revelaba", "revelábamos", "revelabais", "revelaban"],
+      "Future": ["revelaré", "revelarás", "revelará", "revelaremos", "revelaréis", "revelarán"],
+      "Conditional": ["revelaría", "revelarías", "revelaría", "revelaríamos", "revelaríais", "revelarían"],
+      "Present Perfect": ["he revelado", "has revelado", "ha revelado", "hemos revelado", "habéis revelado", "han revelado"],
+      "Past Perfect": ["había revelado", "habías revelado", "había revelado", "habíamos revelado", "habíais revelado", "habían revelado"],
+      "Future Perfect": ["habré revelado", "habrás revelado", "habrá revelado", "habremos revelado", "habréis revelado", "habrán revelado"],
+      "Conditional Perfect": ["habría revelado", "habrías revelado", "habría revelado", "habríamos revelado", "habríais revelado", "habrían revelado"]
+    }
+  },
+  {
+    english: ["to review", "to check"],
+    spanish: "revisar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["reviso", "revisas", "revisa", "revisamos", "revisáis", "revisan"],
+      "Preterite": ["revisé", "revisaste", "revisó", "revisamos", "revisasteis", "revisaron"],
+      "Imperfect": ["revisaba", "revisabas", "revisaba", "revisábamos", "revisabais", "revisaban"],
+      "Future": ["revisaré", "revisarás", "revisará", "revisaremos", "revisaréis", "revisarán"],
+      "Conditional": ["revisaría", "revisarías", "revisaría", "revisaríamos", "revisaríais", "revisarían"],
+      "Present Perfect": ["he revisado", "has revisado", "ha revisado", "hemos revisado", "habéis revisado", "han revisado"],
+      "Past Perfect": ["había revisado", "habías revisado", "había revisado", "habíamos revisado", "habíais revisado", "habían revisado"],
+      "Future Perfect": ["habré revisado", "habrás revisado", "habrá revisado", "habremos revisado", "habréis revisado", "habrán revisado"],
+      "Conditional Perfect": ["habría revisado", "habrías revisado", "habría revisado", "habríamos revisado", "habríais revisado", "habrían revisado"]
+    }
+  },
+  {
+    english: ["to steal", "to rob"],
+    spanish: "robar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["robo", "robas", "roba", "robamos", "robáis", "roban"],
+      "Preterite": ["robé", "robaste", "robó", "robamos", "robasteis", "robaron"],
+      "Imperfect": ["robaba", "robabas", "robaba", "robábamos", "robabais", "robaban"],
+      "Future": ["robaré", "robarás", "robará", "robaremos", "robaréis", "robarán"],
+      "Conditional": ["robaría", "robarías", "robaría", "robaríamos", "robaríais", "robarían"],
+      "Present Perfect": ["he robado", "has robado", "ha robado", "hemos robado", "habéis robado", "han robado"],
+      "Past Perfect": ["había robado", "habías robado", "había robado", "habíamos robado", "habíais robado", "habían robado"],
+      "Future Perfect": ["habré robado", "habrás robado", "habrá robado", "habremos robado", "habréis robado", "habrán robado"],
+      "Conditional Perfect": ["habría robado", "habrías robado", "habría robado", "habríamos robado", "habríais robado", "habrían robado"]
+    }
+  },
+  {
+    english: ["to roll", "to film"],
+    spanish: "rodar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["rodo", "rodas", "roda", "rodamos", "rodáis", "rodan"],
+      "Preterite": ["rodé", "rodaste", "rodó", "rodamos", "rodasteis", "rodaron"],
+      "Imperfect": ["rodaba", "rodabas", "rodaba", "rodábamos", "rodabais", "rodaban"],
+      "Future": ["rodaré", "rodarás", "rodará", "rodaremos", "rodaréis", "rodarán"],
+      "Conditional": ["rodaría", "rodarías", "rodaría", "rodaríamos", "rodaríais", "rodarían"],
+      "Present Perfect": ["he rodado", "has rodado", "ha rodado", "hemos rodado", "habéis rodado", "han rodado"],
+      "Past Perfect": ["había rodado", "habías rodado", "había rodado", "habíamos rodado", "habíais rodado", "habían rodado"],
+      "Future Perfect": ["habré rodado", "habrás rodado", "habrá rodado", "habremos rodado", "habréis rodado", "habrán rodado"],
+      "Conditional Perfect": ["habría rodado", "habrías rodado", "habría rodado", "habríamos rodado", "habríais rodado", "habrían rodado"]
+    }
+  },
+  {
+    english: ["to rotate"],
+    spanish: "rotar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["roto", "rotas", "rota", "rotamos", "rotáis", "rotan"],
+      "Preterite": ["roté", "rotaste", "rotó", "rotamos", "rotasteis", "rotaron"],
+      "Imperfect": ["rotaba", "rotabas", "rotaba", "rotábamos", "rotabais", "rotaban"],
+      "Future": ["rotaré", "rotarás", "rotará", "rotaremos", "rotaréis", "rotarán"],
+      "Conditional": ["rotaría", "rotarías", "rotaría", "rotaríamos", "rotaríais", "rotarían"],
+      "Present Perfect": ["he rotado", "has rotado", "ha rotado", "hemos rotado", "habéis rotado", "han rotado"],
+      "Past Perfect": ["había rotado", "habías rotado", "había rotado", "habíamos rotado", "habíais rotado", "habían rotado"],
+      "Future Perfect": ["habré rotado", "habrás rotado", "habrá rotado", "habremos rotado", "habréis rotado", "habrán rotado"],
+      "Conditional Perfect": ["habría rotado", "habrías rotado", "habría rotado", "habríamos rotado", "habríais rotado", "habrían rotado"]
+    }
+  },
+  {
+    english: ["to separate"],
+    spanish: "separar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["separo", "separas", "separa", "separamos", "separáis", "separan"],
+      "Preterite": ["separé", "separaste", "separó", "separamos", "separasteis", "separaron"],
+      "Imperfect": ["separaba", "separabas", "separaba", "separábamos", "separabais", "separaban"],
+      "Future": ["separaré", "separarás", "separará", "separaremos", "separaréis", "separarán"],
+      "Conditional": ["separaría", "separarías", "separaría", "separaríamos", "separaríais", "separarían"],
+      "Present Perfect": ["he separado", "has separado", "ha separado", "hemos separado", "habéis separado", "han separado"],
+      "Past Perfect": ["había separado", "habías separado", "había separado", "habíamos separado", "habíais separado", "habían separado"],
+      "Future Perfect": ["habré separado", "habrás separado", "habrá separado", "habremos separado", "habréis separado", "habrán separado"],
+      "Conditional Perfect": ["habría separado", "habrías separado", "habría separado", "habríamos separado", "habríais separado", "habrían separado"]
+    }
+  },
+  {
+    english: ["to carve", "to measure"],
+    spanish: "tallar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["tallo", "tallas", "talla", "tallamos", "talláis", "tallan"],
+      "Preterite": ["tallé", "tallaste", "talló", "tallamos", "tallasteis", "tallaron"],
+      "Imperfect": ["tallaba", "tallabas", "tallaba", "tallábamos", "tallabais", "tallaban"],
+      "Future": ["tallaré", "tallarás", "tallará", "tallaremos", "tallaréis", "tallarán"],
+      "Conditional": ["tallaría", "tallarías", "tallaría", "tallaríamos", "tallaríais", "tallarían"],
+      "Present Perfect": ["he tallado", "has tallado", "ha tallado", "hemos tallado", "habéis tallado", "han tallado"],
+      "Past Perfect": ["había tallado", "habías tallado", "había tallado", "habíamos tallado", "habíais tallado", "habían tallado"],
+      "Future Perfect": ["habré tallado", "habrás tallado", "habrá tallado", "habremos tallado", "habréis tallado", "habrán tallado"],
+      "Conditional Perfect": ["habría tallado", "habrías tallado", "habría tallado", "habríamos tallado", "habríais tallado", "habrían tallado"]
+    }
+  },
+  {
+    english: ["to treat", "to try"],
+    spanish: "tratar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["trato", "tratas", "trata", "tratamos", "tratáis", "tratan"],
+      "Preterite": ["traté", "trataste", "trató", "tratamos", "tratasteis", "trataron"],
+      "Imperfect": ["trataba", "tratabas", "trataba", "tratábamos", "tratabais", "trataban"],
+      "Future": ["trataré", "tratarás", "tratará", "trataremos", "trataréis", "tratarán"],
+      "Conditional": ["trataría", "tratarías", "trataría", "trataríamos", "trataríais", "tratarían"],
+      "Present Perfect": ["he tratado", "has tratado", "ha tratado", "hemos tratado", "habéis tratado", "han tratado"],
+      "Past Perfect": ["había tratado", "habías tratado", "había tratado", "habíamos tratado", "habíais tratado", "habían tratado"],
+      "Future Perfect": ["habré tratado", "habrás tratado", "habrá tratado", "habremos tratado", "habréis tratado", "habrán tratado"],
+      "Conditional Perfect": ["habría tratado", "habrías tratado", "habría tratado", "habríamos tratado", "habríais tratado", "habrían tratado"]
+    }
+  },
+  {
+    english: ["to triumph", "to win"],
+    spanish: "triunfar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["triunfo", "triunfas", "triunfa", "triunfamos", "triunfáis", "triunfan"],
+      "Preterite": ["triunfé", "triunfaste", "triunfó", "triunfamos", "triunfasteis", "triunfaron"],
+      "Imperfect": ["triunfaba", "triunfabas", "triunfaba", "triunfábamos", "triunfabais", "triunfaban"],
+      "Future": ["triunfaré", "triunfarás", "triunfará", "triunfaremos", "triunfaréis", "triunfarán"],
+      "Conditional": ["triunfaría", "triunfarías", "triunfaría", "triunfaríamos", "triunfaríais", "triunfarían"],
+      "Present Perfect": ["he triunfado", "has triunfado", "ha triunfado", "hemos triunfado", "habéis triunfado", "han triunfado"],
+      "Past Perfect": ["había triunfado", "habías triunfado", "había triunfado", "habíamos triunfado", "habíais triunfado", "habían triunfado"],
+      "Future Perfect": ["habré triunfado", "habrás triunfado", "habrá triunfado", "habremos triunfado", "habréis triunfado", "habrán triunfado"],
+      "Conditional Perfect": ["habría triunfado", "habrías triunfado", "habría triunfado", "habríamos triunfado", "habríais triunfado", "habrían triunfado"]
+    }
+  },
+  {
+    english: ["to knock down"],
+    spanish: "tumbar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["tumbo", "tumbas", "tumba", "tumbamos", "tumbáis", "tumban"],
+      "Preterite": ["tumbé", "tumbaste", "tumbó", "tumbamos", "tumbasteis", "tumbaron"],
+      "Imperfect": ["tumbaba", "tumbabas", "tumbaba", "tumbábamos", "tumbabais", "tumbaban"],
+      "Future": ["tumbaré", "tumbarás", "tumbará", "tumbaremos", "tumbaréis", "tumbarán"],
+      "Conditional": ["tumbaría", "tumbarías", "tumbaría", "tumbaríamos", "tumbaríais", "tumbarían"],
+      "Present Perfect": ["he tumbado", "has tumbado", "ha tumbado", "hemos tumbado", "habéis tumbado", "han tumbado"],
+      "Past Perfect": ["había tumbado", "habías tumbado", "había tumbado", "habíamos tumbado", "habíais tumbado", "habían tumbado"],
+      "Future Perfect": ["habré tumbado", "habrás tumbado", "habrá tumbado", "habremos tumbado", "habréis tumbado", "habrán tumbado"],
+      "Conditional Perfect": ["habría tumbado", "habrías tumbado", "habría tumbado", "habríamos tumbado", "habríais tumbado", "habrían tumbado"]
+    }
+  },
+  {
+    english: ["to vote"],
+    spanish: "votar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["voto", "votas", "vota", "votamos", "votáis", "votan"],
+      "Preterite": ["voté", "votaste", "votó", "votamos", "votasteis", "votaron"],
+      "Imperfect": ["votaba", "votabas", "votaba", "votábamos", "votabais", "votaban"],
+      "Future": ["votaré", "votarás", "votará", "votaremos", "votaréis", "votarán"],
+      "Conditional": ["votaría", "votarías", "votaría", "votaríamos", "votaríais", "votarían"],
+      "Present Perfect": ["he votado", "has votado", "ha votado", "hemos votado", "habéis votado", "han votado"],
+      "Past Perfect": ["había votado", "habías votado", "había votado", "habíamos votado", "habíais votado", "habían votado"],
+      "Future Perfect": ["habré votado", "habrás votado", "habrá votado", "habremos votado", "habréis votado", "habrán votado"],
+      "Conditional Perfect": ["habría votado", "habrías votado", "habría votado", "habríamos votado", "habríais votado", "habrían votado"]
+    }
+  },
+  {
+    english: ["to copy"],
+    spanish: "copiar",
+    type: "regular",
+    memoryTip: "Regular -iar verb (copio, no accent).",
+    conjugations: {
+      "Present": ["copio", "copias", "copia", "copiamos", "copiáis", "copian"],
+      "Preterite": ["copié", "copiaste", "copió", "copiamos", "copiasteis", "copiaron"],
+      "Imperfect": ["copiaba", "copiabas", "copiaba", "copiábamos", "copiabais", "copiaban"],
+      "Future": ["copiaré", "copiarás", "copiará", "copiaremos", "copiaréis", "copiarán"],
+      "Conditional": ["copiaría", "copiarías", "copiaría", "copiaríamos", "copiaríais", "copiarían"],
+      "Present Perfect": ["he copiado", "has copiado", "ha copiado", "hemos copiado", "habéis copiado", "han copiado"],
+      "Past Perfect": ["había copiado", "habías copiado", "había copiado", "habíamos copiado", "habíais copiado", "habían copiado"],
+      "Future Perfect": ["habré copiado", "habrás copiado", "habrá copiado", "habremos copiado", "habréis copiado", "habrán copiado"],
+      "Conditional Perfect": ["habría copiado", "habrías copiado", "habría copiado", "habríamos copiado", "habríais copiado", "habrían copiado"]
+    }
+  },
+  {
+    english: ["to announce"],
+    spanish: "anunciar",
+    type: "regular",
+    memoryTip: "Regular -iar verb (anuncio, no accent).",
+    conjugations: {
+      "Present": ["anuncio", "anuncias", "anuncia", "anunciamos", "anunciáis", "anuncian"],
+      "Preterite": ["anuncié", "anunciaste", "anunció", "anunciamos", "anunciasteis", "anunciaron"],
+      "Imperfect": ["anunciaba", "anunciabas", "anunciaba", "anunciábamos", "anunciabais", "anunciaban"],
+      "Future": ["anunciaré", "anunciarás", "anunciará", "anunciaremos", "anunciaréis", "anunciarán"],
+      "Conditional": ["anunciaría", "anunciarías", "anunciaría", "anunciaríamos", "anunciaríais", "anunciarían"],
+      "Present Perfect": ["he anunciado", "has anunciado", "ha anunciado", "hemos anunciado", "habéis anunciado", "han anunciado"],
+      "Past Perfect": ["había anunciado", "habías anunciado", "había anunciado", "habíamos anunciado", "habíais anunciado", "habían anunciado"],
+      "Future Perfect": ["habré anunciado", "habrás anunciado", "habrá anunciado", "habremos anunciado", "habréis anunciado", "habrán anunciado"],
+      "Conditional Perfect": ["habría anunciado", "habrías anunciado", "habría anunciado", "habríamos anunciado", "habríais anunciado", "habrían anunciado"]
+    }
+  },
+  {
+    english: ["to trust"],
+    spanish: "confiar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (confío).",
+    conjugations: {
+      "Present": ["confío", "confías", "confía", "confiamos", "confiáis", "confían"],
+      "Preterite": ["confié", "confiaste", "confió", "confiamos", "confiasteis", "confiaron"],
+      "Imperfect": ["confiaba", "confiabas", "confiaba", "confiábamos", "confiabais", "confiaban"],
+      "Future": ["confiaré", "confiarás", "confiará", "confiaremos", "confiaréis", "confiarán"],
+      "Conditional": ["confiaría", "confiarías", "confiaría", "confiaríamos", "confiaríais", "confiarían"],
+      "Present Perfect": ["he confiado", "has confiado", "ha confiado", "hemos confiado", "habéis confiado", "han confiado"],
+      "Past Perfect": ["había confiado", "habías confiado", "había confiado", "habíamos confiado", "habíais confiado", "habían confiado"],
+      "Future Perfect": ["habré confiado", "habrás confiado", "habrá confiado", "habremos confiado", "habréis confiado", "habrán confiado"],
+      "Conditional Perfect": ["habría confiado", "habrías confiado", "habría confiado", "habríamos confiado", "habríais confiado", "habrían confiado"]
+    }
+  },
+  {
+    english: ["to raise", "to bring up"],
+    spanish: "criar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (crío).",
+    conjugations: {
+      "Present": ["crío", "crías", "cría", "criamos", "criáis", "crían"],
+      "Preterite": ["crié", "criaste", "crió", "criamos", "criasteis", "criaron"],
+      "Imperfect": ["criaba", "criabas", "criaba", "criábamos", "criabais", "criaban"],
+      "Future": ["criaré", "criarás", "criará", "criaremos", "criaréis", "criarán"],
+      "Conditional": ["criaría", "criarías", "criaría", "criaríamos", "criaríais", "criarían"],
+      "Present Perfect": ["he criado", "has criado", "ha criado", "hemos criado", "habéis criado", "han criado"],
+      "Past Perfect": ["había criado", "habías criado", "había criado", "habíamos criado", "habíais criado", "habían criado"],
+      "Future Perfect": ["habré criado", "habrás criado", "habrá criado", "habremos criado", "habréis criado", "habrán criado"],
+      "Conditional Perfect": ["habría criado", "habrías criado", "habría criado", "habríamos criado", "habríais criado", "habrían criado"]
+    }
+  },
+  {
+    english: ["to trust", "to sell on credit"],
+    spanish: "fiar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (fío).",
+    conjugations: {
+      "Present": ["fío", "fías", "fía", "fiamos", "fiáis", "fían"],
+      "Preterite": ["fié", "fiaste", "fió", "fiamos", "fiasteis", "fiaron"],
+      "Imperfect": ["fiaba", "fiabas", "fiaba", "fiábamos", "fiabais", "fiaban"],
+      "Future": ["fiaré", "fiarás", "fiará", "fiaremos", "fiaréis", "fiarán"],
+      "Conditional": ["fiaría", "fiarías", "fiaría", "fiaríamos", "fiaríais", "fiarían"],
+      "Present Perfect": ["he fiado", "has fiado", "ha fiado", "hemos fiado", "habéis fiado", "han fiado"],
+      "Past Perfect": ["había fiado", "habías fiado", "había fiado", "habíamos fiado", "habíais fiado", "habían fiado"],
+      "Future Perfect": ["habré fiado", "habrás fiado", "habrá fiado", "habremos fiado", "habréis fiado", "habrán fiado"],
+      "Conditional Perfect": ["habría fiado", "habrías fiado", "habría fiado", "habríamos fiado", "habríais fiado", "habrían fiado"]
+    }
+  },
+  {
+    english: ["to spy"],
+    spanish: "espiar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (espío).",
+    conjugations: {
+      "Present": ["espío", "espías", "espía", "espiamos", "espiáis", "espían"],
+      "Preterite": ["espié", "espiaste", "espió", "espiamos", "espiasteis", "espiaron"],
+      "Imperfect": ["espiaba", "espiabas", "espiaba", "espiábamos", "espiabais", "espiaban"],
+      "Future": ["espiaré", "espiarás", "espiará", "espiaremos", "espiaréis", "espiarán"],
+      "Conditional": ["espiaría", "espiarías", "espiaría", "espiaríamos", "espiaríais", "espiarían"],
+      "Present Perfect": ["he espiado", "has espiado", "ha espiado", "hemos espiado", "habéis espiado", "han espiado"],
+      "Past Perfect": ["había espiado", "habías espiado", "había espiado", "habíamos espiado", "habíais espiado", "habían espiado"],
+      "Future Perfect": ["habré espiado", "habrás espiado", "habrá espiado", "habremos espiado", "habréis espiado", "habrán espiado"],
+      "Conditional Perfect": ["habría espiado", "habrías espiado", "habría espiado", "habríamos espiado", "habríais espiado", "habrían espiado"]
+    }
+  },
+  {
+    english: ["to challenge"],
+    spanish: "desafiar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (desafío).",
+    conjugations: {
+      "Present": ["desafío", "desafías", "desafía", "desafiamos", "desafiáis", "desafían"],
+      "Preterite": ["desafié", "desafiaste", "desafió", "desafiamos", "desafiasteis", "desafiaron"],
+      "Imperfect": ["desafiaba", "desafiabas", "desafiaba", "desafiábamos", "desafiabais", "desafiaban"],
+      "Future": ["desafiaré", "desafiarás", "desafiará", "desafiaremos", "desafiaréis", "desafiarán"],
+      "Conditional": ["desafiaría", "desafiarías", "desafiaría", "desafiaríamos", "desafiaríais", "desafiarían"],
+      "Present Perfect": ["he desafiado", "has desafiado", "ha desafiado", "hemos desafiado", "habéis desafiado", "han desafiado"],
+      "Past Perfect": ["había desafiado", "habías desafiado", "había desafiado", "habíamos desafiado", "habíais desafiado", "habían desafiado"],
+      "Future Perfect": ["habré desafiado", "habrás desafiado", "habrá desafiado", "habremos desafiado", "habréis desafiado", "habrán desafiado"],
+      "Conditional Perfect": ["habría desafiado", "habrías desafiado", "habría desafiado", "habríamos desafiado", "habríais desafiado", "habrían desafiado"]
+    }
+  },
+  {
+    english: ["to photograph"],
+    spanish: "fotografiar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (fotografío).",
+    conjugations: {
+      "Present": ["fotografío", "fotografías", "fotografía", "fotografiamos", "fotografiáis", "fotografían"],
+      "Preterite": ["fotografié", "fotografiaste", "fotografió", "fotografiamos", "fotografiasteis", "fotografiaron"],
+      "Imperfect": ["fotografiaba", "fotografiabas", "fotografiaba", "fotografiábamos", "fotografiabais", "fotografiaban"],
+      "Future": ["fotografiaré", "fotografiarás", "fotografiará", "fotografiaremos", "fotografiaréis", "fotografiarán"],
+      "Conditional": ["fotografiaría", "fotografiarías", "fotografiaría", "fotografiaríamos", "fotografiaríais", "fotografiarían"],
+      "Present Perfect": ["he fotografiado", "has fotografiado", "ha fotografiado", "hemos fotografiado", "habéis fotografiado", "han fotografiado"],
+      "Past Perfect": ["había fotografiado", "habías fotografiado", "había fotografiado", "habíamos fotografiado", "habíais fotografiado", "habían fotografiado"],
+      "Future Perfect": ["habré fotografiado", "habrás fotografiado", "habrá fotografiado", "habremos fotografiado", "habréis fotografiado", "habrán fotografiado"],
+      "Conditional Perfect": ["habría fotografiado", "habrías fotografiado", "habría fotografiado", "habríamos fotografiado", "habríais fotografiado", "habrían fotografiado"]
+    }
+  },
+  {
+    english: ["to ski"],
+    spanish: "esquiar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (esquío).",
+    conjugations: {
+      "Present": ["esquío", "esquías", "esquía", "esquiamos", "esquiáis", "esquían"],
+      "Preterite": ["esquié", "esquiaste", "esquió", "esquiamos", "esquiasteis", "esquiaron"],
+      "Imperfect": ["esquiaba", "esquiabas", "esquiaba", "esquiábamos", "esquiabais", "esquiaban"],
+      "Future": ["esquiaré", "esquiarás", "esquiará", "esquiaremos", "esquiaréis", "esquiarán"],
+      "Conditional": ["esquiaría", "esquiarías", "esquiaría", "esquiaríamos", "esquiaríais", "esquiarían"],
+      "Present Perfect": ["he esquiado", "has esquiado", "ha esquiado", "hemos esquiado", "habéis esquiado", "han esquiado"],
+      "Past Perfect": ["había esquiado", "habías esquiado", "había esquiado", "habíamos esquiado", "habíais esquiado", "habían esquiado"],
+      "Future Perfect": ["habré esquiado", "habrás esquiado", "habrá esquiado", "habremos esquiado", "habréis esquiado", "habrán esquiado"],
+      "Conditional Perfect": ["habría esquiado", "habrías esquiado", "habría esquiado", "habríamos esquiado", "habríais esquiado", "habrían esquiado"]
+    }
+  },
+  {
+    english: ["to vary"],
+    spanish: "variar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (varío).",
+    conjugations: {
+      "Present": ["varío", "varías", "varía", "variamos", "variáis", "varían"],
+      "Preterite": ["varié", "variaste", "varió", "variamos", "variasteis", "variaron"],
+      "Imperfect": ["variaba", "variabas", "variaba", "variábamos", "variabais", "variaban"],
+      "Future": ["variaré", "variarás", "variará", "variaremos", "variaréis", "variarán"],
+      "Conditional": ["variaría", "variarías", "variaría", "variaríamos", "variaríais", "variarían"],
+      "Present Perfect": ["he variado", "has variado", "ha variado", "hemos variado", "habéis variado", "han variado"],
+      "Past Perfect": ["había variado", "habías variado", "había variado", "habíamos variado", "habíais variado", "habían variado"],
+      "Future Perfect": ["habré variado", "habrás variado", "habrá variado", "habremos variado", "habréis variado", "habrán variado"],
+      "Conditional Perfect": ["habría variado", "habrías variado", "habría variado", "habríamos variado", "habríais variado", "habrían variado"]
+    }
+  },
+  {
+    english: ["to expand", "to amplify"],
+    spanish: "ampliar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (amplío).",
+    conjugations: {
+      "Present": ["amplío", "amplías", "amplía", "ampliamos", "ampliáis", "amplían"],
+      "Preterite": ["amplié", "ampliaste", "amplió", "ampliamos", "ampliasteis", "ampliaron"],
+      "Imperfect": ["ampliaba", "ampliabas", "ampliaba", "ampliábamos", "ampliabais", "ampliaban"],
+      "Future": ["ampliaré", "ampliarás", "ampliará", "ampliaremos", "ampliaréis", "ampliarán"],
+      "Conditional": ["ampliaría", "ampliarías", "ampliaría", "ampliaríamos", "ampliaríais", "ampliarían"],
+      "Present Perfect": ["he ampliado", "has ampliado", "ha ampliado", "hemos ampliado", "habéis ampliado", "han ampliado"],
+      "Past Perfect": ["había ampliado", "habías ampliado", "había ampliado", "habíamos ampliado", "habíais ampliado", "habían ampliado"],
+      "Future Perfect": ["habré ampliado", "habrás ampliado", "habrá ampliado", "habremos ampliado", "habréis ampliado", "habrán ampliado"],
+      "Conditional Perfect": ["habría ampliado", "habrías ampliado", "habría ampliado", "habríamos ampliado", "habríais ampliado", "habrían ampliado"]
+    }
+  },
+  {
+    english: ["to empty", "to vacate"],
+    spanish: "vaciar",
+    type: "regular",
+    memoryTip: "-iar verb: í in stressed forms (vacío).",
+    conjugations: {
+      "Present": ["vacío", "vacías", "vacía", "vaciamos", "vaciáis", "vacían"],
+      "Preterite": ["vacié", "vaciaste", "vació", "vaciamos", "vaciasteis", "vaciaron"],
+      "Imperfect": ["vaciaba", "vaciabas", "vaciaba", "vaciábamos", "vaciabais", "vaciaban"],
+      "Future": ["vaciaré", "vaciarás", "vaciará", "vaciaremos", "vaciaréis", "vaciarán"],
+      "Conditional": ["vaciaría", "vaciarías", "vaciaría", "vaciaríamos", "vaciaríais", "vaciarían"],
+      "Present Perfect": ["he vaciado", "has vaciado", "ha vaciado", "hemos vaciado", "habéis vaciado", "han vaciado"],
+      "Past Perfect": ["había vaciado", "habías vaciado", "había vaciado", "habíamos vaciado", "habíais vaciado", "habían vaciado"],
+      "Future Perfect": ["habré vaciado", "habrás vaciado", "habrá vaciado", "habremos vaciado", "habréis vaciado", "habrán vaciado"],
+      "Conditional Perfect": ["habría vaciado", "habrías vaciado", "habría vaciado", "habríamos vaciado", "habríais vaciado", "habrían vaciado"]
+    }
+  },
+  {
+    english: ["to cross"],
+    spanish: "cruzar",
+    type: "regular",
+    memoryTip: "z→c before e (crucé).",
+    conjugations: {
+      "Present": ["cruzo", "cruzas", "cruza", "cruzamos", "cruzáis", "cruzan"],
+      "Preterite": ["crucé", "cruzaste", "cruzó", "cruzamos", "cruzasteis", "cruzaron"],
+      "Imperfect": ["cruzaba", "cruzabas", "cruzaba", "cruzábamos", "cruzabais", "cruzaban"],
+      "Future": ["cruzaré", "cruzarás", "cruzará", "cruzaremos", "cruzaréis", "cruzarán"],
+      "Conditional": ["cruzaría", "cruzarías", "cruzaría", "cruzaríamos", "cruzaríais", "cruzarían"],
+      "Present Perfect": ["he cruzado", "has cruzado", "ha cruzado", "hemos cruzado", "habéis cruzado", "han cruzado"],
+      "Past Perfect": ["había cruzado", "habías cruzado", "había cruzado", "habíamos cruzado", "habíais cruzado", "habían cruzado"],
+      "Future Perfect": ["habré cruzado", "habrás cruzado", "habrá cruzado", "habremos cruzado", "habréis cruzado", "habrán cruzado"],
+      "Conditional Perfect": ["habría cruzado", "habrías cruzado", "habría cruzado", "habríamos cruzado", "habríais cruzado", "habrían cruzado"]
+    }
+  },
+  {
+    english: ["to enjoy"],
+    spanish: "gozar",
+    type: "regular",
+    memoryTip: "z→c before e (gocé).",
+    conjugations: {
+      "Present": ["gozo", "gozas", "goza", "gozamos", "gozáis", "gozan"],
+      "Preterite": ["gocé", "gozaste", "gozó", "gozamos", "gozasteis", "gozaron"],
+      "Imperfect": ["gozaba", "gozabas", "gozaba", "gozábamos", "gozabais", "gozaban"],
+      "Future": ["gozaré", "gozarás", "gozará", "gozaremos", "gozaréis", "gozarán"],
+      "Conditional": ["gozaría", "gozarías", "gozaría", "gozaríamos", "gozaríais", "gozarían"],
+      "Present Perfect": ["he gozado", "has gozado", "ha gozado", "hemos gozado", "habéis gozado", "han gozado"],
+      "Past Perfect": ["había gozado", "habías gozado", "había gozado", "habíamos gozado", "habíais gozado", "habían gozado"],
+      "Future Perfect": ["habré gozado", "habrás gozado", "habrá gozado", "habremos gozado", "habréis gozado", "habrán gozado"],
+      "Conditional Perfect": ["habría gozado", "habrías gozado", "habría gozado", "habríamos gozado", "habríais gozado", "habrían gozado"]
+    }
+  },
+  {
+    english: ["to pray"],
+    spanish: "rezar",
+    type: "regular",
+    memoryTip: "z→c before e (recé).",
+    conjugations: {
+      "Present": ["rezo", "rezas", "reza", "rezamos", "rezáis", "rezan"],
+      "Preterite": ["recé", "rezaste", "rezó", "rezamos", "rezasteis", "rezaron"],
+      "Imperfect": ["rezaba", "rezabas", "rezaba", "rezábamos", "rezabais", "rezaban"],
+      "Future": ["rezaré", "rezarás", "rezará", "rezaremos", "rezaréis", "rezarán"],
+      "Conditional": ["rezaría", "rezarías", "rezaría", "rezaríamos", "rezaríais", "rezarían"],
+      "Present Perfect": ["he rezado", "has rezado", "ha rezado", "hemos rezado", "habéis rezado", "han rezado"],
+      "Past Perfect": ["había rezado", "habías rezado", "había rezado", "habíamos rezado", "habíais rezado", "habían rezado"],
+      "Future Perfect": ["habré rezado", "habrás rezado", "habrá rezado", "habremos rezado", "habréis rezado", "habrán rezado"],
+      "Conditional Perfect": ["habría rezado", "habrías rezado", "habría rezado", "habríamos rezado", "habríais rezado", "habrían rezado"]
+    }
+  },
+  {
+    english: ["to carry out", "to achieve"],
+    spanish: "realizar",
+    type: "regular",
+    memoryTip: "z→c before e (realicé).",
+    conjugations: {
+      "Present": ["realizo", "realizas", "realiza", "realizamos", "realizáis", "realizan"],
+      "Preterite": ["realicé", "realizaste", "realizó", "realizamos", "realizasteis", "realizaron"],
+      "Imperfect": ["realizaba", "realizabas", "realizaba", "realizábamos", "realizabais", "realizaban"],
+      "Future": ["realizaré", "realizarás", "realizará", "realizaremos", "realizaréis", "realizarán"],
+      "Conditional": ["realizaría", "realizarías", "realizaría", "realizaríamos", "realizaríais", "realizarían"],
+      "Present Perfect": ["he realizado", "has realizado", "ha realizado", "hemos realizado", "habéis realizado", "han realizado"],
+      "Past Perfect": ["había realizado", "habías realizado", "había realizado", "habíamos realizado", "habíais realizado", "habían realizado"],
+      "Future Perfect": ["habré realizado", "habrás realizado", "habrá realizado", "habremos realizado", "habréis realizado", "habrán realizado"],
+      "Conditional Perfect": ["habría realizado", "habrías realizado", "habría realizado", "habríamos realizado", "habríais realizado", "habrían realizado"]
+    }
+  },
+  {
+    english: ["to organize"],
+    spanish: "organizar",
+    type: "regular",
+    memoryTip: "z→c before e (organicé).",
+    conjugations: {
+      "Present": ["organizo", "organizas", "organiza", "organizamos", "organizáis", "organizan"],
+      "Preterite": ["organicé", "organizaste", "organizó", "organizamos", "organizasteis", "organizaron"],
+      "Imperfect": ["organizaba", "organizabas", "organizaba", "organizábamos", "organizabais", "organizaban"],
+      "Future": ["organizaré", "organizarás", "organizará", "organizaremos", "organizaréis", "organizarán"],
+      "Conditional": ["organizaría", "organizarías", "organizaría", "organizaríamos", "organizaríais", "organizarían"],
+      "Present Perfect": ["he organizado", "has organizado", "ha organizado", "hemos organizado", "habéis organizado", "han organizado"],
+      "Past Perfect": ["había organizado", "habías organizado", "había organizado", "habíamos organizado", "habíais organizado", "habían organizado"],
+      "Future Perfect": ["habré organizado", "habrás organizado", "habrá organizado", "habremos organizado", "habréis organizado", "habrán organizado"],
+      "Conditional Perfect": ["habría organizado", "habrías organizado", "habría organizado", "habríamos organizado", "habríais organizado", "habrían organizado"]
+    }
+  },
+  {
+    english: ["to use", "to utilize"],
+    spanish: "utilizar",
+    type: "regular",
+    memoryTip: "z→c before e (utilicé).",
+    conjugations: {
+      "Present": ["utilizo", "utilizas", "utiliza", "utilizamos", "utilizáis", "utilizan"],
+      "Preterite": ["utilicé", "utilizaste", "utilizó", "utilizamos", "utilizasteis", "utilizaron"],
+      "Imperfect": ["utilizaba", "utilizabas", "utilizaba", "utilizábamos", "utilizabais", "utilizaban"],
+      "Future": ["utilizaré", "utilizarás", "utilizará", "utilizaremos", "utilizaréis", "utilizarán"],
+      "Conditional": ["utilizaría", "utilizarías", "utilizaría", "utilizaríamos", "utilizaríais", "utilizarían"],
+      "Present Perfect": ["he utilizado", "has utilizado", "ha utilizado", "hemos utilizado", "habéis utilizado", "han utilizado"],
+      "Past Perfect": ["había utilizado", "habías utilizado", "había utilizado", "habíamos utilizado", "habíais utilizado", "habían utilizado"],
+      "Future Perfect": ["habré utilizado", "habrás utilizado", "habrá utilizado", "habremos utilizado", "habréis utilizado", "habrán utilizado"],
+      "Conditional Perfect": ["habría utilizado", "habrías utilizado", "habría utilizado", "habríamos utilizado", "habríais utilizado", "habrían utilizado"]
+    }
+  },
+  {
+    english: ["to analyze"],
+    spanish: "analizar",
+    type: "regular",
+    memoryTip: "z→c before e (analicé).",
+    conjugations: {
+      "Present": ["analizo", "analizas", "analiza", "analizamos", "analizáis", "analizan"],
+      "Preterite": ["analicé", "analizaste", "analizó", "analizamos", "analizasteis", "analizaron"],
+      "Imperfect": ["analizaba", "analizabas", "analizaba", "analizábamos", "analizabais", "analizaban"],
+      "Future": ["analizaré", "analizarás", "analizará", "analizaremos", "analizaréis", "analizarán"],
+      "Conditional": ["analizaría", "analizarías", "analizaría", "analizaríamos", "analizaríais", "analizarían"],
+      "Present Perfect": ["he analizado", "has analizado", "ha analizado", "hemos analizado", "habéis analizado", "han analizado"],
+      "Past Perfect": ["había analizado", "habías analizado", "había analizado", "habíamos analizado", "habíais analizado", "habían analizado"],
+      "Future Perfect": ["habré analizado", "habrás analizado", "habrá analizado", "habremos analizado", "habréis analizado", "habrán analizado"],
+      "Conditional Perfect": ["habría analizado", "habrías analizado", "habría analizado", "habríamos analizado", "habríais analizado", "habrían analizado"]
+    }
+  },
+  {
+    english: ["to ridicule"],
+    spanish: "ridiculizar",
+    type: "regular",
+    memoryTip: "z→c before e (ridiculicé).",
+    conjugations: {
+      "Present": ["ridiculizo", "ridiculizas", "ridiculiza", "ridiculizamos", "ridiculizáis", "ridiculizan"],
+      "Preterite": ["ridiculicé", "ridiculizaste", "ridiculizó", "ridiculizamos", "ridiculizasteis", "ridiculizaron"],
+      "Imperfect": ["ridiculizaba", "ridiculizabas", "ridiculizaba", "ridiculizábamos", "ridiculizabais", "ridiculizaban"],
+      "Future": ["ridiculizaré", "ridiculizarás", "ridiculizará", "ridiculizaremos", "ridiculizaréis", "ridiculizarán"],
+      "Conditional": ["ridiculizaría", "ridiculizarías", "ridiculizaría", "ridiculizaríamos", "ridiculizaríais", "ridiculizarían"],
+      "Present Perfect": ["he ridiculizado", "has ridiculizado", "ha ridiculizado", "hemos ridiculizado", "habéis ridiculizado", "han ridiculizado"],
+      "Past Perfect": ["había ridiculizado", "habías ridiculizado", "había ridiculizado", "habíamos ridiculizado", "habíais ridiculizado", "habían ridiculizado"],
+      "Future Perfect": ["habré ridiculizado", "habrás ridiculizado", "habrá ridiculizado", "habremos ridiculizado", "habréis ridiculizado", "habrán ridiculizado"],
+      "Conditional Perfect": ["habría ridiculizado", "habrías ridiculizado", "habría ridiculizado", "habríamos ridiculizado", "habríais ridiculizado", "habrían ridiculizado"]
+    }
+  },
+  {
+    english: ["to take out", "to remove"],
+    spanish: "sacar",
+    type: "regular",
+    memoryTip: "c→qu before e (saqué).",
+    conjugations: {
+      "Present": ["saco", "sacas", "saca", "sacamos", "sacáis", "sacan"],
+      "Preterite": ["saqué", "sacaste", "sacó", "sacamos", "sacasteis", "sacaron"],
+      "Imperfect": ["sacaba", "sacabas", "sacaba", "sacábamos", "sacabais", "sacaban"],
+      "Future": ["sacaré", "sacarás", "sacará", "sacaremos", "sacaréis", "sacarán"],
+      "Conditional": ["sacaría", "sacarías", "sacaría", "sacaríamos", "sacaríais", "sacarían"],
+      "Present Perfect": ["he sacado", "has sacado", "ha sacado", "hemos sacado", "habéis sacado", "han sacado"],
+      "Past Perfect": ["había sacado", "habías sacado", "había sacado", "habíamos sacado", "habíais sacado", "habían sacado"],
+      "Future Perfect": ["habré sacado", "habrás sacado", "habrá sacado", "habremos sacado", "habréis sacado", "habrán sacado"],
+      "Conditional Perfect": ["habría sacado", "habrías sacado", "habría sacado", "habríamos sacado", "habríais sacado", "habrían sacado"]
+    }
+  },
+  {
+    english: ["to mark", "to score"],
+    spanish: "marcar",
+    type: "regular",
+    memoryTip: "c→qu before e (marqué).",
+    conjugations: {
+      "Present": ["marco", "marcas", "marca", "marcamos", "marcáis", "marcan"],
+      "Preterite": ["marqué", "marcaste", "marcó", "marcamos", "marcasteis", "marcaron"],
+      "Imperfect": ["marcaba", "marcabas", "marcaba", "marcábamos", "marcabais", "marcaban"],
+      "Future": ["marcaré", "marcarás", "marcará", "marcaremos", "marcaréis", "marcarán"],
+      "Conditional": ["marcaría", "marcarías", "marcaría", "marcaríamos", "marcaríais", "marcarían"],
+      "Present Perfect": ["he marcado", "has marcado", "ha marcado", "hemos marcado", "habéis marcado", "han marcado"],
+      "Past Perfect": ["había marcado", "habías marcado", "había marcado", "habíamos marcado", "habíais marcado", "habían marcado"],
+      "Future Perfect": ["habré marcado", "habrás marcado", "habrá marcado", "habremos marcado", "habréis marcado", "habrán marcado"],
+      "Conditional Perfect": ["habría marcado", "habrías marcado", "habría marcado", "habríamos marcado", "habríais marcado", "habrían marcado"]
+    }
+  },
+  {
+    english: ["to practice"],
+    spanish: "practicar",
+    type: "regular",
+    memoryTip: "c→qu before e (practiqué).",
+    conjugations: {
+      "Present": ["practico", "practicas", "practica", "practicamos", "practicáis", "practican"],
+      "Preterite": ["practiqué", "practicaste", "practicó", "practicamos", "practicasteis", "practicaron"],
+      "Imperfect": ["practicaba", "practicabas", "practicaba", "practicábamos", "practicabais", "practicaban"],
+      "Future": ["practicaré", "practicarás", "practicará", "practicaremos", "practicaréis", "practicarán"],
+      "Conditional": ["practicaría", "practicarías", "practicaría", "practicaríamos", "practicaríais", "practicarían"],
+      "Present Perfect": ["he practicado", "has practicado", "ha practicado", "hemos practicado", "habéis practicado", "han practicado"],
+      "Past Perfect": ["había practicado", "habías practicado", "había practicado", "habíamos practicado", "habíais practicado", "habían practicado"],
+      "Future Perfect": ["habré practicado", "habrás practicado", "habrá practicado", "habremos practicado", "habréis practicado", "habrán practicado"],
+      "Conditional Perfect": ["habría practicado", "habrías practicado", "habría practicado", "habríamos practicado", "habríais practicado", "habrían practicado"]
+    }
+  },
+  {
+    english: ["to communicate"],
+    spanish: "comunicar",
+    type: "regular",
+    memoryTip: "c→qu before e (comuniqué).",
+    conjugations: {
+      "Present": ["comunico", "comunicas", "comunica", "comunicamos", "comunicáis", "comunican"],
+      "Preterite": ["comuniqué", "comunicaste", "comunicó", "comunicamos", "comunicasteis", "comunicaron"],
+      "Imperfect": ["comunicaba", "comunicabas", "comunicaba", "comunicábamos", "comunicabais", "comunicaban"],
+      "Future": ["comunicaré", "comunicarás", "comunicará", "comunicaremos", "comunicaréis", "comunicarán"],
+      "Conditional": ["comunicaría", "comunicarías", "comunicaría", "comunicaríamos", "comunicaríais", "comunicarían"],
+      "Present Perfect": ["he comunicado", "has comunicado", "ha comunicado", "hemos comunicado", "habéis comunicado", "han comunicado"],
+      "Past Perfect": ["había comunicado", "habías comunicado", "había comunicado", "habíamos comunicado", "habíais comunicado", "habían comunicado"],
+      "Future Perfect": ["habré comunicado", "habrás comunicado", "habrá comunicado", "habremos comunicado", "habréis comunicado", "habrán comunicado"],
+      "Conditional Perfect": ["habría comunicado", "habrías comunicado", "habría comunicado", "habríamos comunicado", "habríais comunicado", "habrían comunicado"]
+    }
+  },
+  {
+    english: ["to apply"],
+    spanish: "aplicar",
+    type: "regular",
+    memoryTip: "c→qu before e (apliqué).",
+    conjugations: {
+      "Present": ["aplico", "aplicas", "aplica", "aplicamos", "aplicáis", "aplican"],
+      "Preterite": ["apliqué", "aplicaste", "aplicó", "aplicamos", "aplicasteis", "aplicaron"],
+      "Imperfect": ["aplicaba", "aplicabas", "aplicaba", "aplicábamos", "aplicabais", "aplicaban"],
+      "Future": ["aplicaré", "aplicarás", "aplicará", "aplicaremos", "aplicaréis", "aplicarán"],
+      "Conditional": ["aplicaría", "aplicarías", "aplicaría", "aplicaríamos", "aplicaríais", "aplicarían"],
+      "Present Perfect": ["he aplicado", "has aplicado", "ha aplicado", "hemos aplicado", "habéis aplicado", "han aplicado"],
+      "Past Perfect": ["había aplicado", "habías aplicado", "había aplicado", "habíamos aplicado", "habíais aplicado", "habían aplicado"],
+      "Future Perfect": ["habré aplicado", "habrás aplicado", "habrá aplicado", "habremos aplicado", "habréis aplicado", "habrán aplicado"],
+      "Conditional Perfect": ["habría aplicado", "habrías aplicado", "habría aplicado", "habríamos aplicado", "habríais aplicado", "habrían aplicado"]
+    }
+  },
+  {
+    english: ["to dedicate", "to devote"],
+    spanish: "dedicar",
+    type: "regular",
+    memoryTip: "c→qu before e (dediqué).",
+    conjugations: {
+      "Present": ["dedico", "dedicas", "dedica", "dedicamos", "dedicáis", "dedican"],
+      "Preterite": ["dediqué", "dedicaste", "dedicó", "dedicamos", "dedicasteis", "dedicaron"],
+      "Imperfect": ["dedicaba", "dedicabas", "dedicaba", "dedicábamos", "dedicabais", "dedicaban"],
+      "Future": ["dedicaré", "dedicarás", "dedicará", "dedicaremos", "dedicaréis", "dedicarán"],
+      "Conditional": ["dedicaría", "dedicarías", "dedicaría", "dedicaríamos", "dedicaríais", "dedicarían"],
+      "Present Perfect": ["he dedicado", "has dedicado", "ha dedicado", "hemos dedicado", "habéis dedicado", "han dedicado"],
+      "Past Perfect": ["había dedicado", "habías dedicado", "había dedicado", "habíamos dedicado", "habíais dedicado", "habían dedicado"],
+      "Future Perfect": ["habré dedicado", "habrás dedicado", "habrá dedicado", "habremos dedicado", "habréis dedicado", "habrán dedicado"],
+      "Conditional Perfect": ["habría dedicado", "habrías dedicado", "habría dedicado", "habríamos dedicado", "habríais dedicado", "habrían dedicado"]
+    }
+  },
+  {
+    english: ["to identify"],
+    spanish: "identificar",
+    type: "regular",
+    memoryTip: "c→qu before e (identifiqué).",
+    conjugations: {
+      "Present": ["identifico", "identificas", "identifica", "identificamos", "identificáis", "identifican"],
+      "Preterite": ["identifiqué", "identificaste", "identificó", "identificamos", "identificasteis", "identificaron"],
+      "Imperfect": ["identificaba", "identificabas", "identificaba", "identificábamos", "identificabais", "identificaban"],
+      "Future": ["identificaré", "identificarás", "identificará", "identificaremos", "identificaréis", "identificarán"],
+      "Conditional": ["identificaría", "identificarías", "identificaría", "identificaríamos", "identificaríais", "identificarían"],
+      "Present Perfect": ["he identificado", "has identificado", "ha identificado", "hemos identificado", "habéis identificado", "han identificado"],
+      "Past Perfect": ["había identificado", "habías identificado", "había identificado", "habíamos identificado", "habíais identificado", "habían identificado"],
+      "Future Perfect": ["habré identificado", "habrás identificado", "habrá identificado", "habremos identificado", "habréis identificado", "habrán identificado"],
+      "Conditional Perfect": ["habría identificado", "habrías identificado", "habría identificado", "habríamos identificado", "habríais identificado", "habrían identificado"]
+    }
+  },
+  {
+    english: ["to manufacture"],
+    spanish: "fabricar",
+    type: "regular",
+    memoryTip: "c→qu before e (fabriqué).",
+    conjugations: {
+      "Present": ["fabrico", "fabricas", "fabrica", "fabricamos", "fabricáis", "fabrican"],
+      "Preterite": ["fabriqué", "fabricaste", "fabricó", "fabricamos", "fabricasteis", "fabricaron"],
+      "Imperfect": ["fabricaba", "fabricabas", "fabricaba", "fabricábamos", "fabricabais", "fabricaban"],
+      "Future": ["fabricaré", "fabricarás", "fabricará", "fabricaremos", "fabricaréis", "fabricarán"],
+      "Conditional": ["fabricaría", "fabricarías", "fabricaría", "fabricaríamos", "fabricaríais", "fabricarían"],
+      "Present Perfect": ["he fabricado", "has fabricado", "ha fabricado", "hemos fabricado", "habéis fabricado", "han fabricado"],
+      "Past Perfect": ["había fabricado", "habías fabricado", "había fabricado", "habíamos fabricado", "habíais fabricado", "habían fabricado"],
+      "Future Perfect": ["habré fabricado", "habrás fabricado", "habrá fabricado", "habremos fabricado", "habréis fabricado", "habrán fabricado"],
+      "Conditional Perfect": ["habría fabricado", "habrías fabricado", "habría fabricado", "habríamos fabricado", "habríais fabricado", "habrían fabricado"]
+    }
+  },
+  {
+    english: ["to educate", "to raise"],
+    spanish: "educar",
+    type: "regular",
+    memoryTip: "c→qu before e (eduqué).",
+    conjugations: {
+      "Present": ["educo", "educas", "educa", "educamos", "educáis", "educan"],
+      "Preterite": ["eduqué", "educaste", "educó", "educamos", "educasteis", "educaron"],
+      "Imperfect": ["educaba", "educabas", "educaba", "educábamos", "educabais", "educaban"],
+      "Future": ["educaré", "educarás", "educará", "educaremos", "educaréis", "educarán"],
+      "Conditional": ["educaría", "educarías", "educaría", "educaríamos", "educaríais", "educarían"],
+      "Present Perfect": ["he educado", "has educado", "ha educado", "hemos educado", "habéis educado", "han educado"],
+      "Past Perfect": ["había educado", "habías educado", "había educado", "habíamos educado", "habíais educado", "habían educado"],
+      "Future Perfect": ["habré educado", "habrás educado", "habrá educado", "habremos educado", "habréis educado", "habrán educado"],
+      "Conditional Perfect": ["habría educado", "habrías educado", "habría educado", "habríamos educado", "habríais educado", "habrían educado"]
+    }
+  },
+  {
+    english: ["to locate", "to place"],
+    spanish: "ubicar",
+    type: "regular",
+    memoryTip: "c→qu before e (ubiqué).",
+    conjugations: {
+      "Present": ["ubico", "ubicas", "ubica", "ubicamos", "ubicáis", "ubican"],
+      "Preterite": ["ubiqué", "ubicaste", "ubicó", "ubicamos", "ubicasteis", "ubicaron"],
+      "Imperfect": ["ubicaba", "ubicabas", "ubicaba", "ubicábamos", "ubicabais", "ubicaban"],
+      "Future": ["ubicaré", "ubicarás", "ubicará", "ubicaremos", "ubicaréis", "ubicarán"],
+      "Conditional": ["ubicaría", "ubicarías", "ubicaría", "ubicaríamos", "ubicaríais", "ubicarían"],
+      "Present Perfect": ["he ubicado", "has ubicado", "ha ubicado", "hemos ubicado", "habéis ubicado", "han ubicado"],
+      "Past Perfect": ["había ubicado", "habías ubicado", "había ubicado", "habíamos ubicado", "habíais ubicado", "habían ubicado"],
+      "Future Perfect": ["habré ubicado", "habrás ubicado", "habrá ubicado", "habremos ubicado", "habréis ubicado", "habrán ubicado"],
+      "Conditional Perfect": ["habría ubicado", "habrías ubicado", "habría ubicado", "habríamos ubicado", "habríais ubicado", "habrían ubicado"]
+    }
+  },
+  {
+    english: ["to dry"],
+    spanish: "secar",
+    type: "regular",
+    memoryTip: "c→qu before e (sequé).",
+    conjugations: {
+      "Present": ["seco", "secas", "seca", "secamos", "secáis", "secan"],
+      "Preterite": ["sequé", "secaste", "secó", "secamos", "secasteis", "secaron"],
+      "Imperfect": ["secaba", "secabas", "secaba", "secábamos", "secabais", "secaban"],
+      "Future": ["secaré", "secarás", "secará", "secaremos", "secaréis", "secarán"],
+      "Conditional": ["secaría", "secarías", "secaría", "secaríamos", "secaríais", "secarían"],
+      "Present Perfect": ["he secado", "has secado", "ha secado", "hemos secado", "habéis secado", "han secado"],
+      "Past Perfect": ["había secado", "habías secado", "había secado", "habíamos secado", "habíais secado", "habían secado"],
+      "Future Perfect": ["habré secado", "habrás secado", "habrá secado", "habremos secado", "habréis secado", "habrán secado"],
+      "Conditional Perfect": ["habría secado", "habrías secado", "habría secado", "habríamos secado", "habríais secado", "habrían secado"]
+    }
+  },
+  {
+    english: ["to be wrong", "to make a mistake"],
+    spanish: "equivocarse",
+    type: "regular",
+    memoryTip: "Reflexive; c→qu before e (me equivoqué).",
+    conjugations: {
+      "Present": ["me equivoco", "te equivocas", "se equivoca", "nos equivocamos", "os equivocáis", "se equivocan"],
+      "Preterite": ["me equivoqué", "te equivocaste", "se equivocó", "nos equivocamos", "os equivocasteis", "se equivocaron"],
+      "Imperfect": ["me equivocaba", "te equivocabas", "se equivocaba", "nos equivocábamos", "os equivocabais", "se equivocaban"],
+      "Future": ["me equivocaré", "te equivocarás", "se equivocará", "nos equivocaremos", "os equivocaréis", "se equivocarán"],
+      "Conditional": ["me equivocaría", "te equivocarías", "se equivocaría", "nos equivocaríamos", "os equivocaríais", "se equivocarían"],
+      "Present Perfect": ["me he equivocado", "te has equivocado", "se ha equivocado", "nos hemos equivocado", "os habéis equivocado", "se han equivocado"],
+      "Past Perfect": ["me había equivocado", "te habías equivocado", "se había equivocado", "nos habíamos equivocado", "os habíais equivocado", "se habían equivocado"],
+      "Future Perfect": ["me habré equivocado", "te habrás equivocado", "se habrá equivocado", "nos habremos equivocado", "os habréis equivocado", "se habrán equivocado"],
+      "Conditional Perfect": ["me habría equivocado", "te habrías equivocado", "se habría equivocado", "nos habríamos equivocado", "os habríais equivocado", "se habrían equivocado"]
+    }
+  },
+  {
+    english: ["to refresh", "to have a snack"],
+    spanish: "refrescar",
+    type: "regular",
+    memoryTip: "c→qu before e (refresqué).",
+    conjugations: {
+      "Present": ["refresco", "refrescas", "refresca", "refrescamos", "refrescáis", "refrescan"],
+      "Preterite": ["refresqué", "refrescaste", "refrescó", "refrescamos", "refrescasteis", "refrescaron"],
+      "Imperfect": ["refrescaba", "refrescabas", "refrescaba", "refrescábamos", "refrescabais", "refrescaban"],
+      "Future": ["refrescaré", "refrescarás", "refrescará", "refrescaremos", "refrescaréis", "refrescarán"],
+      "Conditional": ["refrescaría", "refrescarías", "refrescaría", "refrescaríamos", "refrescaríais", "refrescarían"],
+      "Present Perfect": ["he refrescado", "has refrescado", "ha refrescado", "hemos refrescado", "habéis refrescado", "han refrescado"],
+      "Past Perfect": ["había refrescado", "habías refrescado", "había refrescado", "habíamos refrescado", "habíais refrescado", "habían refrescado"],
+      "Future Perfect": ["habré refrescado", "habrás refrescado", "habrá refrescado", "habremos refrescado", "habréis refrescado", "habrán refrescado"],
+      "Conditional Perfect": ["habría refrescado", "habrías refrescado", "habría refrescado", "habríamos refrescado", "habríais refrescado", "habrían refrescado"]
+    }
+  },
+  {
+    english: ["to remark", "to restate"],
+    spanish: "remarcar",
+    type: "regular",
+    memoryTip: "c→qu before e (remarqué).",
+    conjugations: {
+      "Present": ["remarco", "remarcas", "remarca", "remarcamos", "remarcáis", "remarcan"],
+      "Preterite": ["remarqué", "remarcaste", "remarcó", "remarcamos", "remarcasteis", "remarcaron"],
+      "Imperfect": ["remarcaba", "remarcabas", "remarcaba", "remarcábamos", "remarcabais", "remarcaban"],
+      "Future": ["remarcaré", "remarcarás", "remarcará", "remarcaremos", "remarcaréis", "remarcarán"],
+      "Conditional": ["remarcaría", "remarcarías", "remarcaría", "remarcaríamos", "remarcaríais", "remarcarían"],
+      "Present Perfect": ["he remarcado", "has remarcado", "ha remarcado", "hemos remarcado", "habéis remarcado", "han remarcado"],
+      "Past Perfect": ["había remarcado", "habías remarcado", "había remarcado", "habíamos remarcado", "habíais remarcado", "habían remarcado"],
+      "Future Perfect": ["habré remarcado", "habrás remarcado", "habrá remarcado", "habremos remarcado", "habréis remarcado", "habrán remarcado"],
+      "Conditional Perfect": ["habría remarcado", "habrías remarcado", "habría remarcado", "habríamos remarcado", "habríais remarcado", "habrían remarcado"]
+    }
+  },
+  {
+    english: ["to mean", "to signify"],
+    spanish: "significar",
+    type: "regular",
+    memoryTip: "c→qu before e (signifiqué).",
+    conjugations: {
+      "Present": ["significo", "significas", "significa", "significamos", "significáis", "significan"],
+      "Preterite": ["signifiqué", "significaste", "significó", "significamos", "significasteis", "significaron"],
+      "Imperfect": ["significaba", "significabas", "significaba", "significábamos", "significabais", "significaban"],
+      "Future": ["significaré", "significarás", "significará", "significaremos", "significaréis", "significarán"],
+      "Conditional": ["significaría", "significarías", "significaría", "significaríamos", "significaríais", "significarían"],
+      "Present Perfect": ["he significado", "has significado", "ha significado", "hemos significado", "habéis significado", "han significado"],
+      "Past Perfect": ["había significado", "habías significado", "había significado", "habíamos significado", "habíais significado", "habían significado"],
+      "Future Perfect": ["habré significado", "habrás significado", "habrá significado", "habremos significado", "habréis significado", "habrán significado"],
+      "Conditional Perfect": ["habría significado", "habrías significado", "habría significado", "habríamos significado", "habríais significado", "habrían significado"]
+    }
+  },
+  {
+    english: ["to turn off", "to extinguish"],
+    spanish: "apagar",
+    type: "regular",
+    memoryTip: "g→gu before e (apagué).",
+    conjugations: {
+      "Present": ["apago", "apagas", "apaga", "apagamos", "apagáis", "apagan"],
+      "Preterite": ["apagué", "apagaste", "apagó", "apagamos", "apagasteis", "apagaron"],
+      "Imperfect": ["apagaba", "apagabas", "apagaba", "apagábamos", "apagabais", "apagaban"],
+      "Future": ["apagaré", "apagarás", "apagará", "apagaremos", "apagaréis", "apagarán"],
+      "Conditional": ["apagaría", "apagarías", "apagaría", "apagaríamos", "apagaríais", "apagarían"],
+      "Present Perfect": ["he apagado", "has apagado", "ha apagado", "hemos apagado", "habéis apagado", "han apagado"],
+      "Past Perfect": ["había apagado", "habías apagado", "había apagado", "habíamos apagado", "habíais apagado", "habían apagado"],
+      "Future Perfect": ["habré apagado", "habrás apagado", "habrá apagado", "habremos apagado", "habréis apagado", "habrán apagado"],
+      "Conditional Perfect": ["habría apagado", "habrías apagado", "habría apagado", "habríamos apagado", "habríais apagado", "habrían apagado"]
+    }
+  },
+  {
+    english: ["to punish"],
+    spanish: "castigar",
+    type: "regular",
+    memoryTip: "g→gu before e (castigué).",
+    conjugations: {
+      "Present": ["castigo", "castigas", "castiga", "castigamos", "castigáis", "castigan"],
+      "Preterite": ["castigué", "castigaste", "castigó", "castigamos", "castigasteis", "castigaron"],
+      "Imperfect": ["castigaba", "castigabas", "castigaba", "castigábamos", "castigabais", "castigaban"],
+      "Future": ["castigaré", "castigarás", "castigará", "castigaremos", "castigaréis", "castigarán"],
+      "Conditional": ["castigaría", "castigarías", "castigaría", "castigaríamos", "castigaríais", "castigarían"],
+      "Present Perfect": ["he castigado", "has castigado", "ha castigado", "hemos castigado", "habéis castigado", "han castigado"],
+      "Past Perfect": ["había castigado", "habías castigado", "había castigado", "habíamos castigado", "habíais castigado", "habían castigado"],
+      "Future Perfect": ["habré castigado", "habrás castigado", "habrá castigado", "habremos castigado", "habréis castigado", "habrán castigado"],
+      "Conditional Perfect": ["habría castigado", "habrías castigado", "habría castigado", "habríamos castigado", "habríais castigado", "habrían castigado"]
+    }
+  },
+  {
+    english: ["to add"],
+    spanish: "agregar",
+    type: "regular",
+    memoryTip: "g→gu before e (agregué).",
+    conjugations: {
+      "Present": ["agrego", "agregas", "agrega", "agregamos", "agregáis", "agregan"],
+      "Preterite": ["agregué", "agregaste", "agregó", "agregamos", "agregasteis", "agregaron"],
+      "Imperfect": ["agregaba", "agregabas", "agregaba", "agregábamos", "agregabais", "agregaban"],
+      "Future": ["agregaré", "agregarás", "agregará", "agregaremos", "agregaréis", "agregarán"],
+      "Conditional": ["agregaría", "agregarías", "agregaría", "agregaríamos", "agregaríais", "agregarían"],
+      "Present Perfect": ["he agregado", "has agregado", "ha agregado", "hemos agregado", "habéis agregado", "han agregado"],
+      "Past Perfect": ["había agregado", "habías agregado", "había agregado", "habíamos agregado", "habíais agregado", "habían agregado"],
+      "Future Perfect": ["habré agregado", "habrás agregado", "habrá agregado", "habremos agregado", "habréis agregado", "habrán agregado"],
+      "Conditional Perfect": ["habría agregado", "habrías agregado", "habría agregado", "habríamos agregado", "habríais agregado", "habrían agregado"]
+    }
+  },
+  {
+    english: ["to load", "to carry"],
+    spanish: "cargar",
+    type: "regular",
+    memoryTip: "g→gu before e (cargué).",
+    conjugations: {
+      "Present": ["cargo", "cargas", "carga", "cargamos", "cargáis", "cargan"],
+      "Preterite": ["cargué", "cargaste", "cargó", "cargamos", "cargasteis", "cargaron"],
+      "Imperfect": ["cargaba", "cargabas", "cargaba", "cargábamos", "cargabais", "cargaban"],
+      "Future": ["cargaré", "cargarás", "cargará", "cargaremos", "cargaréis", "cargarán"],
+      "Conditional": ["cargaría", "cargarías", "cargaría", "cargaríamos", "cargaríais", "cargarían"],
+      "Present Perfect": ["he cargado", "has cargado", "ha cargado", "hemos cargado", "habéis cargado", "han cargado"],
+      "Past Perfect": ["había cargado", "habías cargado", "había cargado", "habíamos cargado", "habíais cargado", "habían cargado"],
+      "Future Perfect": ["habré cargado", "habrás cargado", "habrá cargado", "habremos cargado", "habréis cargado", "habrán cargado"],
+      "Conditional Perfect": ["habría cargado", "habrías cargado", "habría cargado", "habríamos cargado", "habríais cargado", "habrían cargado"]
+    }
+  },
+  {
+    english: ["to download", "to unload"],
+    spanish: "descargar",
+    type: "regular",
+    memoryTip: "g→gu before e (descargué).",
+    conjugations: {
+      "Present": ["descargo", "descargas", "descarga", "descargamos", "descargáis", "descargan"],
+      "Preterite": ["descargué", "descargaste", "descargó", "descargamos", "descargasteis", "descargaron"],
+      "Imperfect": ["descargaba", "descargabas", "descargaba", "descargábamos", "descargabais", "descargaban"],
+      "Future": ["descargaré", "descargarás", "descargará", "descargaremos", "descargaréis", "descargarán"],
+      "Conditional": ["descargaría", "descargarías", "descargaría", "descargaríamos", "descargaríais", "descargarían"],
+      "Present Perfect": ["he descargado", "has descargado", "ha descargado", "hemos descargado", "habéis descargado", "han descargado"],
+      "Past Perfect": ["había descargado", "habías descargado", "había descargado", "habíamos descargado", "habíais descargado", "habían descargado"],
+      "Future Perfect": ["habré descargado", "habrás descargado", "habrá descargado", "habremos descargado", "habréis descargado", "habrán descargado"],
+      "Conditional Perfect": ["habría descargado", "habrías descargado", "habría descargado", "habríamos descargado", "habríais descargado", "habrían descargado"]
+    }
+  },
+  {
+    english: ["to sail", "to browse"],
+    spanish: "navegar",
+    type: "regular",
+    memoryTip: "g→gu before e (navegué).",
+    conjugations: {
+      "Present": ["navego", "navegas", "navega", "navegamos", "navegáis", "navegan"],
+      "Preterite": ["navegué", "navegaste", "navegó", "navegamos", "navegasteis", "navegaron"],
+      "Imperfect": ["navegaba", "navegabas", "navegaba", "navegábamos", "navegabais", "navegaban"],
+      "Future": ["navegaré", "navegarás", "navegará", "navegaremos", "navegaréis", "navegarán"],
+      "Conditional": ["navegaría", "navegarías", "navegaría", "navegaríamos", "navegaríais", "navegarían"],
+      "Present Perfect": ["he navegado", "has navegado", "ha navegado", "hemos navegado", "habéis navegado", "han navegado"],
+      "Past Perfect": ["había navegado", "habías navegado", "había navegado", "habíamos navegado", "habíais navegado", "habían navegado"],
+      "Future Perfect": ["habré navegado", "habrás navegado", "habrá navegado", "habremos navegado", "habréis navegado", "habrán navegado"],
+      "Conditional Perfect": ["habría navegado", "habrías navegado", "habría navegado", "habríamos navegado", "habríais navegado", "habrían navegado"]
+    }
+  },
+  {
+    english: ["to investigate", "to research"],
+    spanish: "investigar",
+    type: "regular",
+    memoryTip: "g→gu before e (investigué).",
+    conjugations: {
+      "Present": ["investigo", "investigas", "investiga", "investigamos", "investigáis", "investigan"],
+      "Preterite": ["investigué", "investigaste", "investigó", "investigamos", "investigasteis", "investigaron"],
+      "Imperfect": ["investigaba", "investigabas", "investigaba", "investigábamos", "investigabais", "investigaban"],
+      "Future": ["investigaré", "investigarás", "investigará", "investigaremos", "investigaréis", "investigarán"],
+      "Conditional": ["investigaría", "investigarías", "investigaría", "investigaríamos", "investigaríais", "investigarían"],
+      "Present Perfect": ["he investigado", "has investigado", "ha investigado", "hemos investigado", "habéis investigado", "han investigado"],
+      "Past Perfect": ["había investigado", "habías investigado", "había investigado", "habíamos investigado", "habíais investigado", "habían investigado"],
+      "Future Perfect": ["habré investigado", "habrás investigado", "habrá investigado", "habremos investigado", "habréis investigado", "habrán investigado"],
+      "Conditional Perfect": ["habría investigado", "habrías investigado", "habría investigado", "habríamos investigado", "habríais investigado", "habrían investigado"]
+    }
+  },
+  {
+    english: ["to force", "to oblige"],
+    spanish: "obligar",
+    type: "regular",
+    memoryTip: "g→gu before e (obligué).",
+    conjugations: {
+      "Present": ["obligo", "obligas", "obliga", "obligamos", "obligáis", "obligan"],
+      "Preterite": ["obligué", "obligaste", "obligó", "obligamos", "obligasteis", "obligaron"],
+      "Imperfect": ["obligaba", "obligabas", "obligaba", "obligábamos", "obligabais", "obligaban"],
+      "Future": ["obligaré", "obligarás", "obligará", "obligaremos", "obligaréis", "obligarán"],
+      "Conditional": ["obligaría", "obligarías", "obligaría", "obligaríamos", "obligaríais", "obligarían"],
+      "Present Perfect": ["he obligado", "has obligado", "ha obligado", "hemos obligado", "habéis obligado", "han obligado"],
+      "Past Perfect": ["había obligado", "habías obligado", "había obligado", "habíamos obligado", "habíais obligado", "habían obligado"],
+      "Future Perfect": ["habré obligado", "habrás obligado", "habrá obligado", "habremos obligado", "habréis obligado", "habrán obligado"],
+      "Conditional Perfect": ["habría obligado", "habrías obligado", "habría obligado", "habríamos obligado", "habríais obligado", "habrían obligado"]
+    }
+  },
+  {
+    english: ["to beg", "to pray (for)"],
+    spanish: "rogar",
+    type: "irregular",
+    memoryTip: "o→ue stem change; g→gu before e (ruego, rogué).",
+    conjugations: {
+      "Present": ["ruego", "ruegas", "ruega", "rogamos", "rogáis", "ruegan"],
+      "Preterite": ["rogué", "rogaste", "rogó", "rogamos", "rogasteis", "rogaron"],
+      "Imperfect": ["rogaba", "rogabas", "rogaba", "rogábamos", "rogabais", "rogaban"],
+      "Future": ["rogaré", "rogarás", "rogará", "rogaremos", "rogaréis", "rogarán"],
+      "Conditional": ["rogaría", "rogarías", "rogaría", "rogaríamos", "rogaríais", "rogarían"],
+      "Present Perfect": ["he rogado", "has rogado", "ha rogado", "hemos rogado", "habéis rogado", "han rogado"],
+      "Past Perfect": ["había rogado", "habías rogado", "había rogado", "habíamos rogado", "habíais rogado", "habían rogado"],
+      "Future Perfect": ["habré rogado", "habrás rogado", "habrá rogado", "habremos rogado", "habréis rogado", "habrán rogado"],
+      "Conditional Perfect": ["habría rogado", "habrías rogado", "habría rogado", "habríamos rogado", "habríais rogado", "habrían rogado"]
+    }
+  },
+  {
+    english: ["to turn on", "to light"],
+    spanish: "encender",
+    type: "irregular",
+    memoryTip: "e→ie stem change (enciendo).",
+    conjugations: {
+      "Present": ["enciendo", "enciendes", "enciende", "encendemos", "encendéis", "encienden"],
+      "Preterite": ["encendí", "encendiste", "encendió", "encendimos", "encendisteis", "encendieron"],
+      "Imperfect": ["encendía", "encendías", "encendía", "encendíamos", "encendíais", "encendían"],
+      "Future": ["encenderé", "encenderás", "encenderá", "encenderemos", "encenderéis", "encenderán"],
+      "Conditional": ["encendería", "encenderías", "encendería", "encenderíamos", "encenderíais", "encenderían"],
+      "Present Perfect": ["he encendido", "has encendido", "ha encendido", "hemos encendido", "habéis encendido", "han encendido"],
+      "Past Perfect": ["había encendido", "habías encendido", "había encendido", "habíamos encendido", "habíais encendido", "habían encendido"],
+      "Future Perfect": ["habré encendido", "habrás encendido", "habrá encendido", "habremos encendido", "habréis encendido", "habrán encendido"],
+      "Conditional Perfect": ["habría encendido", "habrías encendido", "habría encendido", "habríamos encendido", "habríais encendido", "habrían encendido"]
+    }
+  },
+  {
+    english: ["to defend"],
+    spanish: "defender",
+    type: "irregular",
+    memoryTip: "e→ie stem change (defiendo).",
+    conjugations: {
+      "Present": ["defiendo", "defiendes", "defiende", "defendemos", "defendéis", "defienden"],
+      "Preterite": ["defendí", "defendiste", "defendió", "defendimos", "defendisteis", "defendieron"],
+      "Imperfect": ["defendía", "defendías", "defendía", "defendíamos", "defendíais", "defendían"],
+      "Future": ["defenderé", "defenderás", "defenderá", "defenderemos", "defenderéis", "defenderán"],
+      "Conditional": ["defendería", "defenderías", "defendería", "defenderíamos", "defenderíais", "defenderían"],
+      "Present Perfect": ["he defendido", "has defendido", "ha defendido", "hemos defendido", "habéis defendido", "han defendido"],
+      "Past Perfect": ["había defendido", "habías defendido", "había defendido", "habíamos defendido", "habíais defendido", "habían defendido"],
+      "Future Perfect": ["habré defendido", "habrás defendido", "habrá defendido", "habremos defendido", "habréis defendido", "habrán defendido"],
+      "Conditional Perfect": ["habría defendido", "habrías defendido", "habría defendido", "habríamos defendido", "habríais defendido", "habrían defendido"]
+    }
+  },
+  {
+    english: ["to attend to", "to assist"],
+    spanish: "atender",
+    type: "irregular",
+    memoryTip: "e→ie stem change (atiendo).",
+    conjugations: {
+      "Present": ["atiendo", "atiendes", "atiende", "atendemos", "atendéis", "atienden"],
+      "Preterite": ["atendí", "atendiste", "atendió", "atendimos", "atendisteis", "atendieron"],
+      "Imperfect": ["atendía", "atendías", "atendía", "atendíamos", "atendíais", "atendían"],
+      "Future": ["atenderé", "atenderás", "atenderá", "atenderemos", "atenderéis", "atenderán"],
+      "Conditional": ["atendería", "atenderías", "atendería", "atenderíamos", "atenderíais", "atenderían"],
+      "Present Perfect": ["he atendido", "has atendido", "ha atendido", "hemos atendido", "habéis atendido", "han atendido"],
+      "Past Perfect": ["había atendido", "habías atendido", "había atendido", "habíamos atendido", "habíais atendido", "habían atendido"],
+      "Future Perfect": ["habré atendido", "habrás atendido", "habrá atendido", "habremos atendido", "habréis atendido", "habrán atendido"],
+      "Conditional Perfect": ["habría atendido", "habrías atendido", "habría atendido", "habríamos atendido", "habríais atendido", "habrían atendido"]
+    }
+  },
+  {
+    english: ["to tend", "to lay out"],
+    spanish: "tender",
+    type: "irregular",
+    memoryTip: "e→ie stem change (tiendo).",
+    conjugations: {
+      "Present": ["tiendo", "tiendes", "tiende", "tendemos", "tendéis", "tienden"],
+      "Preterite": ["tendí", "tendiste", "tendió", "tendimos", "tendisteis", "tendieron"],
+      "Imperfect": ["tendía", "tendías", "tendía", "tendíamos", "tendíais", "tendían"],
+      "Future": ["tenderé", "tenderás", "tenderá", "tenderemos", "tenderéis", "tenderán"],
+      "Conditional": ["tendería", "tenderías", "tendería", "tenderíamos", "tenderíais", "tenderían"],
+      "Present Perfect": ["he tendido", "has tendido", "ha tendido", "hemos tendido", "habéis tendido", "han tendido"],
+      "Past Perfect": ["había tendido", "habías tendido", "había tendido", "habíamos tendido", "habíais tendido", "habían tendido"],
+      "Future Perfect": ["habré tendido", "habrás tendido", "habrá tendido", "habremos tendido", "habréis tendido", "habrán tendido"],
+      "Conditional Perfect": ["habría tendido", "habrías tendido", "habría tendido", "habríamos tendido", "habríais tendido", "habrían tendido"]
+    }
+  },
+  {
+    english: ["to contend", "to compete"],
+    spanish: "contender",
+    type: "irregular",
+    memoryTip: "e→ie stem change (contiendo).",
+    conjugations: {
+      "Present": ["contiendo", "contiendes", "contiende", "contendemos", "contendéis", "contienden"],
+      "Preterite": ["contendí", "contendiste", "contendió", "contendimos", "contendisteis", "contendieron"],
+      "Imperfect": ["contendía", "contendías", "contendía", "contendíamos", "contendíais", "contendían"],
+      "Future": ["contenderé", "contenderás", "contenderá", "contenderemos", "contenderéis", "contenderán"],
+      "Conditional": ["contendería", "contenderías", "contendería", "contenderíamos", "contenderíais", "contenderían"],
+      "Present Perfect": ["he contendido", "has contendido", "ha contendido", "hemos contendido", "habéis contendido", "han contendido"],
+      "Past Perfect": ["había contendido", "habías contendido", "había contendido", "habíamos contendido", "habíais contendido", "habían contendido"],
+      "Future Perfect": ["habré contendido", "habrás contendido", "habrá contendido", "habremos contendido", "habréis contendido", "habrán contendido"],
+      "Conditional Perfect": ["habría contendido", "habrías contendido", "habría contendido", "habríamos contendido", "habríais contendido", "habrían contendido"]
+    }
+  },
+  {
+    english: ["to extend", "to spread"],
+    spanish: "extender",
+    type: "irregular",
+    memoryTip: "e→ie stem change (extiendo).",
+    conjugations: {
+      "Present": ["extiendo", "extiendes", "extiende", "extendemos", "extendéis", "extienden"],
+      "Preterite": ["extendí", "extendiste", "extendió", "extendimos", "extendisteis", "extendieron"],
+      "Imperfect": ["extendía", "extendías", "extendía", "extendíamos", "extendíais", "extendían"],
+      "Future": ["extenderé", "extenderás", "extenderá", "extenderemos", "extenderéis", "extenderán"],
+      "Conditional": ["extendería", "extenderías", "extendería", "extenderíamos", "extenderíais", "extenderían"],
+      "Present Perfect": ["he extendido", "has extendido", "ha extendido", "hemos extendido", "habéis extendido", "han extendido"],
+      "Past Perfect": ["había extendido", "habías extendido", "había extendido", "habíamos extendido", "habíais extendido", "habían extendido"],
+      "Future Perfect": ["habré extendido", "habrás extendido", "habrá extendido", "habremos extendido", "habréis extendido", "habrán extendido"],
+      "Conditional Perfect": ["habría extendido", "habrías extendido", "habría extendido", "habríamos extendido", "habríais extendido", "habrían extendido"]
+    }
+  },
+  {
+    english: ["to ascend", "to promote"],
+    spanish: "ascender",
+    type: "irregular",
+    memoryTip: "e→ie stem change (asciendo).",
+    conjugations: {
+      "Present": ["asciendo", "asciendes", "asciende", "ascendemos", "ascendéis", "ascienden"],
+      "Preterite": ["ascendí", "ascendiste", "ascendió", "ascendimos", "ascendisteis", "ascendieron"],
+      "Imperfect": ["ascendía", "ascendías", "ascendía", "ascendíamos", "ascendíais", "ascendían"],
+      "Future": ["ascenderé", "ascenderás", "ascenderá", "ascenderemos", "ascenderéis", "ascenderán"],
+      "Conditional": ["ascendería", "ascenderías", "ascendería", "ascenderíamos", "ascenderíais", "ascenderían"],
+      "Present Perfect": ["he ascendido", "has ascendido", "ha ascendido", "hemos ascendido", "habéis ascendido", "han ascendido"],
+      "Past Perfect": ["había ascendido", "habías ascendido", "había ascendido", "habíamos ascendido", "habíais ascendido", "habían ascendido"],
+      "Future Perfect": ["habré ascendido", "habrás ascendido", "habrá ascendido", "habremos ascendido", "habréis ascendido", "habrán ascendido"],
+      "Conditional Perfect": ["habría ascendido", "habrías ascendido", "habría ascendido", "habríamos ascendido", "habríais ascendido", "habrían ascendido"]
+    }
+  },
+  {
+    english: ["to descend", "to get off"],
+    spanish: "descender",
+    type: "irregular",
+    memoryTip: "e→ie stem change (desciendo).",
+    conjugations: {
+      "Present": ["desciendo", "desciendes", "desciende", "descendemos", "descendéis", "descienden"],
+      "Preterite": ["descendí", "descendiste", "descendió", "descendimos", "descendisteis", "descendieron"],
+      "Imperfect": ["descendía", "descendías", "descendía", "descendíamos", "descendíais", "descendían"],
+      "Future": ["descenderé", "descenderás", "descenderá", "descenderemos", "descenderéis", "descenderán"],
+      "Conditional": ["descendería", "descenderías", "descendería", "descenderíamos", "descenderíais", "descenderían"],
+      "Present Perfect": ["he descendido", "has descendido", "ha descendido", "hemos descendido", "habéis descendido", "han descendido"],
+      "Past Perfect": ["había descendido", "habías descendido", "había descendido", "habíamos descendido", "habíais descendido", "habían descendido"],
+      "Future Perfect": ["habré descendido", "habrás descendido", "habrá descendido", "habremos descendido", "habréis descendido", "habrán descendido"],
+      "Conditional Perfect": ["habría descendido", "habrías descendido", "habría descendido", "habríamos descendido", "habríais descendido", "habrían descendido"]
+    }
+  },
+  {
+    english: ["to pour", "to spill"],
+    spanish: "verter",
+    type: "irregular",
+    memoryTip: "e→ie stem change (vierto).",
+    conjugations: {
+      "Present": ["vierto", "viertes", "vierte", "vertemos", "vertéis", "vierten"],
+      "Preterite": ["vertí", "vertiste", "vertió", "vertimos", "vertisteis", "vertieron"],
+      "Imperfect": ["vertía", "vertías", "vertía", "vertíamos", "vertíais", "vertían"],
+      "Future": ["verteré", "verterás", "verterá", "verteremos", "verteréis", "verterán"],
+      "Conditional": ["vertería", "verterías", "vertería", "verteríamos", "verteríais", "verterían"],
+      "Present Perfect": ["he vertido", "has vertido", "ha vertido", "hemos vertido", "habéis vertido", "han vertido"],
+      "Past Perfect": ["había vertido", "habías vertido", "había vertido", "habíamos vertido", "habíais vertido", "habían vertido"],
+      "Future Perfect": ["habré vertido", "habrás vertido", "habrá vertido", "habremos vertido", "habréis vertido", "habrán vertido"],
+      "Conditional Perfect": ["habría vertido", "habrías vertido", "habría vertido", "habríamos vertido", "habríais vertido", "habrían vertido"]
+    }
+  },
+  {
+    english: ["to light", "to catch"],
+    spanish: "prender",
+    type: "regular",
+    memoryTip: "Regular -er verb (prendo, no stem change).",
+    conjugations: {
+      "Present": ["prendo", "prendes", "prende", "prendemos", "prendéis", "prenden"],
+      "Preterite": ["prendí", "prendiste", "prendió", "prendimos", "prendisteis", "prendieron"],
+      "Imperfect": ["prendía", "prendías", "prendía", "prendíamos", "prendíais", "prendían"],
+      "Future": ["prenderé", "prenderás", "prenderá", "prenderemos", "prenderéis", "prenderán"],
+      "Conditional": ["prendería", "prenderías", "prendería", "prenderíamos", "prenderíais", "prenderían"],
+      "Present Perfect": ["he prendido", "has prendido", "ha prendido", "hemos prendido", "habéis prendido", "han prendido"],
+      "Past Perfect": ["había prendido", "habías prendido", "había prendido", "habíamos prendido", "habíais prendido", "habían prendido"],
+      "Future Perfect": ["habré prendido", "habrás prendido", "habrá prendido", "habremos prendido", "habréis prendido", "habrán prendido"],
+      "Conditional Perfect": ["habría prendido", "habrías prendido", "habría prendido", "habríamos prendido", "habríais prendido", "habrían prendido"]
+    }
+  },
+  {
+    english: ["to move"],
+    spanish: "mover",
+    type: "irregular",
+    memoryTip: "o→ue stem change (muevo).",
+    conjugations: {
+      "Present": ["muevo", "mueves", "mueve", "movemos", "movéis", "mueven"],
+      "Preterite": ["moví", "moviste", "movió", "movimos", "movisteis", "movieron"],
+      "Imperfect": ["movía", "movías", "movía", "movíamos", "movíais", "movían"],
+      "Future": ["moveré", "moverás", "moverá", "moveremos", "moveréis", "moverán"],
+      "Conditional": ["movería", "moverías", "movería", "moveríamos", "moveríais", "moverían"],
+      "Present Perfect": ["he movido", "has movido", "ha movido", "hemos movido", "habéis movido", "han movido"],
+      "Past Perfect": ["había movido", "habías movido", "había movido", "habíamos movido", "habíais movido", "habían movido"],
+      "Future Perfect": ["habré movido", "habrás movido", "habrá movido", "habremos movido", "habréis movido", "habrán movido"],
+      "Conditional Perfect": ["habría movido", "habrías movido", "habría movido", "habríamos movido", "habríais movido", "habrían movido"]
+    }
+  },
+  {
+    english: ["to wrap", "to envelop"],
+    spanish: "envolver",
+    type: "irregular",
+    memoryTip: "o→ue stem change; participle envuelto.",
+    conjugations: {
+      "Present": ["envuelvo", "envuelves", "envuelve", "envolvemos", "envolvéis", "envuelven"],
+      "Preterite": ["envolví", "envolviste", "envolvió", "envolvimos", "envolvisteis", "envolvieron"],
+      "Imperfect": ["envolvía", "envolvías", "envolvía", "envolvíamos", "envolvíais", "envolvían"],
+      "Future": ["envolveré", "envolverás", "envolverá", "envolveremos", "envolveréis", "envolverán"],
+      "Conditional": ["envolvería", "envolverías", "envolvería", "envolveríamos", "envolveríais", "envolverían"],
+      "Present Perfect": ["he envuelto", "has envuelto", "ha envuelto", "hemos envuelto", "habéis envuelto", "han envuelto"],
+      "Past Perfect": ["había envuelto", "habías envuelto", "había envuelto", "habíamos envuelto", "habíais envuelto", "habían envuelto"],
+      "Future Perfect": ["habré envuelto", "habrás envuelto", "habrá envuelto", "habremos envuelto", "habréis envuelto", "habrán envuelto"],
+      "Conditional Perfect": ["habría envuelto", "habrías envuelto", "habría envuelto", "habríamos envuelto", "habríais envuelto", "habrían envuelto"]
+    }
+  },
+  {
+    english: ["to solve", "to resolve"],
+    spanish: "resolver",
+    type: "irregular",
+    memoryTip: "o→ue stem change; participle resuelto.",
+    conjugations: {
+      "Present": ["resuelvo", "resuelves", "resuelve", "resolvemos", "resolvéis", "resuelven"],
+      "Preterite": ["resolví", "resolviste", "resolvió", "resolvimos", "resolvisteis", "resolvieron"],
+      "Imperfect": ["resolvía", "resolvías", "resolvía", "resolvíamos", "resolvíais", "resolvían"],
+      "Future": ["resolveré", "resolverás", "resolverá", "resolveremos", "resolveréis", "resolverán"],
+      "Conditional": ["resolvería", "resolverías", "resolvería", "resolveríamos", "resolveríais", "resolverían"],
+      "Present Perfect": ["he resuelto", "has resuelto", "ha resuelto", "hemos resuelto", "habéis resuelto", "han resuelto"],
+      "Past Perfect": ["había resuelto", "habías resuelto", "había resuelto", "habíamos resuelto", "habíais resuelto", "habían resuelto"],
+      "Future Perfect": ["habré resuelto", "habrás resuelto", "habrá resuelto", "habremos resuelto", "habréis resuelto", "habrán resuelto"],
+      "Conditional Perfect": ["habría resuelto", "habrías resuelto", "habría resuelto", "habríamos resuelto", "habríais resuelto", "habrían resuelto"]
+    }
+  },
+  {
+    english: ["to dissolve"],
+    spanish: "disolver",
+    type: "irregular",
+    memoryTip: "o→ue stem change; participle disuelto.",
+    conjugations: {
+      "Present": ["disuelvo", "disuelves", "disuelve", "disolvemos", "disolvéis", "disuelven"],
+      "Preterite": ["disolví", "disolviste", "disolvió", "disolvimos", "disolvisteis", "disolvieron"],
+      "Imperfect": ["disolvía", "disolvías", "disolvía", "disolvíamos", "disolvíais", "disolvían"],
+      "Future": ["disolveré", "disolverás", "disolverá", "disolveremos", "disolveréis", "disolverán"],
+      "Conditional": ["disolvería", "disolverías", "disolvería", "disolveríamos", "disolveríais", "disolverían"],
+      "Present Perfect": ["he disuelto", "has disuelto", "ha disuelto", "hemos disuelto", "habéis disuelto", "han disuelto"],
+      "Past Perfect": ["había disuelto", "habías disuelto", "había disuelto", "habíamos disuelto", "habíais disuelto", "habían disuelto"],
+      "Future Perfect": ["habré disuelto", "habrás disuelto", "habrá disuelto", "habremos disuelto", "habréis disuelto", "habrán disuelto"],
+      "Conditional Perfect": ["habría disuelto", "habrías disuelto", "habría disuelto", "habríamos disuelto", "habríais disuelto", "habrían disuelto"]
+    }
+  },
+  {
+    english: ["to hurt", "to ache"],
+    spanish: "doler",
+    type: "irregular",
+    memoryTip: "o→ue stem change; used like gustar (me duele).",
+    conjugations: {
+      "Present": ["duelo", "dueles", "duele", "dolemos", "doléis", "duelen"],
+      "Preterite": ["dolí", "doliste", "dolió", "dolimos", "dolisteis", "dolieron"],
+      "Imperfect": ["dolía", "dolías", "dolía", "dolíamos", "dolíais", "dolían"],
+      "Future": ["doleré", "dolerás", "dolerá", "doleremos", "doleréis", "dolerán"],
+      "Conditional": ["dolería", "dolerías", "dolería", "doleríamos", "doleríais", "dolerían"],
+      "Present Perfect": ["he dolido", "has dolido", "ha dolido", "hemos dolido", "habéis dolido", "han dolido"],
+      "Past Perfect": ["había dolido", "habías dolido", "había dolido", "habíamos dolido", "habíais dolido", "habían dolido"],
+      "Future Perfect": ["habré dolido", "habrás dolido", "habrá dolido", "habremos dolido", "habréis dolido", "habrán dolido"],
+      "Conditional Perfect": ["habría dolido", "habrías dolido", "habría dolido", "habríamos dolido", "habríais dolido", "habrían dolido"]
+    }
+  },
+  {
+    english: ["to usually do"],
+    spanish: "soler",
+    type: "irregular",
+    memoryTip: "o→ue stem change (suelo); used for habits ( suelo + infinitive).",
+    conjugations: {
+      "Present": ["suelo", "sueles", "suele", "solemos", "soléis", "suelen"],
+      "Preterite": ["solí", "soliste", "solió", "solimos", "solisteis", "solieron"],
+      "Imperfect": ["solía", "solías", "solía", "solíamos", "solíais", "solían"],
+      "Future": ["soleré", "solerás", "solerá", "soleremos", "soleréis", "solerán"],
+      "Conditional": ["solería", "solerías", "solería", "soleríamos", "soleríais", "solerían"],
+      "Present Perfect": ["he solido", "has solido", "ha solido", "hemos solido", "habéis solido", "han solido"],
+      "Past Perfect": ["había solido", "habías solido", "había solido", "habíamos solido", "habíais solido", "habían solido"],
+      "Future Perfect": ["habré solido", "habrás solido", "habrá solido", "habremos solido", "habréis solido", "habrán solido"],
+      "Conditional Perfect": ["habría solido", "habrías solido", "habría solido", "habríamos solido", "habríais solido", "habrían solido"]
+    }
+  },
+  {
+    english: ["to remove", "to stir"],
+    spanish: "remover",
+    type: "irregular",
+    memoryTip: "o→ue stem change (remuevo).",
+    conjugations: {
+      "Present": ["remuevo", "remueves", "remueve", "removemos", "removéis", "remueven"],
+      "Preterite": ["removí", "removiste", "removió", "removimos", "removisteis", "removieron"],
+      "Imperfect": ["removía", "removías", "removía", "removíamos", "removíais", "removían"],
+      "Future": ["removeré", "removerás", "removerá", "removeremos", "removeréis", "removerán"],
+      "Conditional": ["removería", "removerías", "removería", "removeríamos", "removeríais", "removerían"],
+      "Present Perfect": ["he removido", "has removido", "ha removido", "hemos removido", "habéis removido", "han removido"],
+      "Past Perfect": ["había removido", "habías removido", "había removido", "habíamos removido", "habíais removido", "habían removido"],
+      "Future Perfect": ["habré removido", "habrás removido", "habrá removido", "habremos removido", "habréis removido", "habrán removido"],
+      "Conditional Perfect": ["habría removido", "habrías removido", "habría removido", "habríamos removido", "habríais removido", "habrían removido"]
+    }
+  },
+  {
+    english: ["to understand", "to comprehend"],
+    spanish: "comprender",
+    type: "regular",
+    memoryTip: "Regular -er verb.",
+    conjugations: {
+      "Present": ["comprendo", "comprendes", "comprende", "comprendemos", "comprendéis", "comprenden"],
+      "Preterite": ["comprendí", "comprendiste", "comprendió", "comprendimos", "comprendisteis", "comprendieron"],
+      "Imperfect": ["comprendía", "comprendías", "comprendía", "comprendíamos", "comprendíais", "comprendían"],
+      "Future": ["comprenderé", "comprenderás", "comprenderá", "comprenderemos", "comprenderéis", "comprenderán"],
+      "Conditional": ["comprendería", "comprenderías", "comprendería", "comprenderíamos", "comprenderíais", "comprenderían"],
+      "Present Perfect": ["he comprendido", "has comprendido", "ha comprendido", "hemos comprendido", "habéis comprendido", "han comprendido"],
+      "Past Perfect": ["había comprendido", "habías comprendido", "había comprendido", "habíamos comprendido", "habíais comprendido", "habían comprendido"],
+      "Future Perfect": ["habré comprendido", "habrás comprendido", "habrá comprendido", "habremos comprendido", "habréis comprendido", "habrán comprendido"],
+      "Conditional Perfect": ["habría comprendido", "habrías comprendido", "habría comprendido", "habríamos comprendido", "habríais comprendido", "habrían comprendido"]
+    }
+  },
+  {
+    english: ["to depend"],
+    spanish: "depender",
+    type: "regular",
+    memoryTip: "Regular -er verb.",
+    conjugations: {
+      "Present": ["dependo", "dependes", "depende", "dependemos", "dependéis", "dependen"],
+      "Preterite": ["dependí", "dependiste", "dependió", "dependimos", "dependisteis", "dependieron"],
+      "Imperfect": ["dependía", "dependías", "dependía", "dependíamos", "dependíais", "dependían"],
+      "Future": ["dependeré", "dependerás", "dependerá", "dependeremos", "dependeréis", "dependerán"],
+      "Conditional": ["dependería", "dependerías", "dependería", "dependeríamos", "dependeríais", "dependerían"],
+      "Present Perfect": ["he dependido", "has dependido", "ha dependido", "hemos dependido", "habéis dependido", "han dependido"],
+      "Past Perfect": ["había dependido", "habías dependido", "había dependido", "habíamos dependido", "habíais dependido", "habían dependido"],
+      "Future Perfect": ["habré dependido", "habrás dependido", "habrá dependido", "habremos dependido", "habréis dependido", "habrán dependido"],
+      "Conditional Perfect": ["habría dependido", "habrías dependido", "habría dependido", "habríamos dependido", "habríais dependido", "habrían dependido"]
+    }
+  },
+  {
+    english: ["to fear"],
+    spanish: "temer",
+    type: "regular",
+    memoryTip: "Regular -er verb.",
+    conjugations: {
+      "Present": ["temo", "temes", "teme", "tememos", "teméis", "temen"],
+      "Preterite": ["temí", "temiste", "temió", "temimos", "temisteis", "temieron"],
+      "Imperfect": ["temía", "temías", "temía", "temíamos", "temíais", "temían"],
+      "Future": ["temeré", "temerás", "temerá", "temeremos", "temeréis", "temerán"],
+      "Conditional": ["temería", "temerías", "temería", "temeríamos", "temeríais", "temerían"],
+      "Present Perfect": ["he temido", "has temido", "ha temido", "hemos temido", "habéis temido", "han temido"],
+      "Past Perfect": ["había temido", "habías temido", "había temido", "habíamos temido", "habíais temido", "habían temido"],
+      "Future Perfect": ["habré temido", "habrás temido", "habrá temido", "habremos temido", "habréis temido", "habrán temido"],
+      "Conditional Perfect": ["habría temido", "habrías temido", "habría temido", "habríamos temido", "habríais temido", "habrían temido"]
+    }
+  },
+  {
+    english: ["to owe", "to must"],
+    spanish: "deber",
+    type: "regular",
+    memoryTip: "Regular -er verb.",
+    conjugations: {
+      "Present": ["debo", "debes", "debe", "debemos", "debéis", "deben"],
+      "Preterite": ["debí", "debiste", "debió", "debimos", "debisteis", "debieron"],
+      "Imperfect": ["debía", "debías", "debía", "debíamos", "debíais", "debían"],
+      "Future": ["deberé", "deberás", "deberá", "deberemos", "deberéis", "deberán"],
+      "Conditional": ["debería", "deberías", "debería", "deberíamos", "deberíais", "deberían"],
+      "Present Perfect": ["he debido", "has debido", "ha debido", "hemos debido", "habéis debido", "han debido"],
+      "Past Perfect": ["había debido", "habías debido", "había debido", "habíamos debido", "habíais debido", "habían debido"],
+      "Future Perfect": ["habré debido", "habrás debido", "habrá debido", "habremos debido", "habréis debido", "habrán debido"],
+      "Conditional Perfect": ["habría debido", "habrías debido", "habría debido", "habríamos debido", "habríais debido", "habrían debido"]
+    }
+  },
+  {
+    english: ["to put in", "to insert"],
+    spanish: "meter",
+    type: "regular",
+    memoryTip: "Regular -er verb.",
+    conjugations: {
+      "Present": ["meto", "metes", "mete", "metemos", "metéis", "meten"],
+      "Preterite": ["metí", "metiste", "metió", "metimos", "metisteis", "metieron"],
+      "Imperfect": ["metía", "metías", "metía", "metíamos", "metíais", "metían"],
+      "Future": ["meteré", "meterás", "meterá", "meteremos", "meteréis", "meterán"],
+      "Conditional": ["metería", "meterías", "metería", "meteríamos", "meteríais", "meterían"],
+      "Present Perfect": ["he metido", "has metido", "ha metido", "hemos metido", "habéis metido", "han metido"],
+      "Past Perfect": ["había metido", "habías metido", "había metido", "habíamos metido", "habíais metido", "habían metido"],
+      "Future Perfect": ["habré metido", "habrás metido", "habrá metido", "habremos metido", "habréis metido", "habrán metido"],
+      "Conditional Perfect": ["habría metido", "habrías metido", "habría metido", "habríamos metido", "habríais metido", "habrían metido"]
+    }
+  },
+  {
+    english: ["to get into", "to meddle"],
+    spanish: "meterse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -er verb.",
+    conjugations: {
+      "Present": ["me meto", "te metes", "se mete", "nos metemos", "os metéis", "se meten"],
+      "Preterite": ["me metí", "te metiste", "se metió", "nos metimos", "os metisteis", "se metieron"],
+      "Imperfect": ["me metía", "te metías", "se metía", "nos metíamos", "os metíais", "se metían"],
+      "Future": ["me meteré", "te meterás", "se meterá", "nos meteremos", "os meteréis", "se meterán"],
+      "Conditional": ["me metería", "te meterías", "se metería", "nos meteríamos", "os meteríais", "se meterían"],
+      "Present Perfect": ["me he metido", "te has metido", "se ha metido", "nos hemos metido", "os habéis metido", "se han metido"],
+      "Past Perfect": ["me había metido", "te habías metido", "se había metido", "nos habíamos metido", "os habíais metido", "se habían metido"],
+      "Future Perfect": ["me habré metido", "te habrás metido", "se habrá metido", "nos habremos metido", "os habréis metido", "se habrán metido"],
+      "Conditional Perfect": ["me habría metido", "te habrías metido", "se habría metido", "nos habríamos metido", "os habríais metido", "se habrían metido"]
+    }
+  },
+  {
+    english: ["to sweep"],
+    spanish: "barrer",
+    type: "regular",
+    memoryTip: "Regular -er verb.",
+    conjugations: {
+      "Present": ["barro", "barres", "barre", "barremos", "barréis", "barren"],
+      "Preterite": ["barrí", "barriste", "barrió", "barrimos", "barristeis", "barrieron"],
+      "Imperfect": ["barría", "barrías", "barría", "barríamos", "barríais", "barrían"],
+      "Future": ["barreré", "barrerás", "barrerá", "barreremos", "barreréis", "barrerán"],
+      "Conditional": ["barrería", "barrerías", "barrería", "barreríamos", "barreríais", "barrerían"],
+      "Present Perfect": ["he barrido", "has barrido", "ha barrido", "hemos barrido", "habéis barrido", "han barrido"],
+      "Past Perfect": ["había barrido", "habías barrido", "había barrido", "habíamos barrido", "habíais barrido", "habían barrido"],
+      "Future Perfect": ["habré barrido", "habrás barrido", "habrá barrido", "habremos barrido", "habréis barrido", "habrán barrido"],
+      "Conditional Perfect": ["habría barrido", "habrías barrido", "habría barrido", "habríamos barrido", "habríais barrido", "habrían barrido"]
+    }
+  },
+  {
+    english: ["to surprise"],
+    spanish: "sorprender",
+    type: "regular",
+    memoryTip: "Regular -er verb.",
+    conjugations: {
+      "Present": ["sorprendo", "sorprendes", "sorprende", "sorprendemos", "sorprendéis", "sorprenden"],
+      "Preterite": ["sorprendí", "sorprendiste", "sorprendió", "sorprendimos", "sorprendisteis", "sorprendieron"],
+      "Imperfect": ["sorprendía", "sorprendías", "sorprendía", "sorprendíamos", "sorprendíais", "sorprendían"],
+      "Future": ["sorprenderé", "sorprenderás", "sorprenderá", "sorprenderemos", "sorprenderéis", "sorprenderán"],
+      "Conditional": ["sorprendería", "sorprenderías", "sorprendería", "sorprenderíamos", "sorprenderíais", "sorprenderían"],
+      "Present Perfect": ["he sorprendido", "has sorprendido", "ha sorprendido", "hemos sorprendido", "habéis sorprendido", "han sorprendido"],
+      "Past Perfect": ["había sorprendido", "habías sorprendido", "había sorprendido", "habíamos sorprendido", "habíais sorprendido", "habían sorprendido"],
+      "Future Perfect": ["habré sorprendido", "habrás sorprendido", "habrá sorprendido", "habremos sorprendido", "habréis sorprendido", "habrán sorprendido"],
+      "Conditional Perfect": ["habría sorprendido", "habrías sorprendido", "habría sorprendido", "habríamos sorprendido", "habríais sorprendido", "habrían sorprendido"]
+    }
+  },
+  {
+    english: ["to suspend", "to fail (a course)"],
+    spanish: "suspender",
+    type: "regular",
+    memoryTip: "Regular -er verb.",
+    conjugations: {
+      "Present": ["suspendo", "suspendes", "suspende", "suspendemos", "suspendéis", "suspenden"],
+      "Preterite": ["suspendí", "suspendiste", "suspendió", "suspendimos", "suspendisteis", "suspendieron"],
+      "Imperfect": ["suspendía", "suspendías", "suspendía", "suspendíamos", "suspendíais", "suspendían"],
+      "Future": ["suspenderé", "suspenderás", "suspenderá", "suspenderemos", "suspenderéis", "suspenderán"],
+      "Conditional": ["suspendería", "suspenderías", "suspendería", "suspenderíamos", "suspenderíais", "suspenderían"],
+      "Present Perfect": ["he suspendido", "has suspendido", "ha suspendido", "hemos suspendido", "habéis suspendido", "han suspendido"],
+      "Past Perfect": ["había suspendido", "habías suspendido", "había suspendido", "habíamos suspendido", "habíais suspendido", "habían suspendido"],
+      "Future Perfect": ["habré suspendido", "habrás suspendido", "habrá suspendido", "habremos suspendido", "habréis suspendido", "habrán suspendido"],
+      "Conditional Perfect": ["habría suspendido", "habrías suspendido", "habría suspendido", "habríamos suspendido", "habríais suspendido", "habrían suspendido"]
+    }
+  },
+  {
+    english: ["to live together", "to coexist"],
+    spanish: "convivir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["convivo", "convives", "convive", "convivimos", "convivís", "conviven"],
+      "Preterite": ["conviví", "conviviste", "convivió", "convivimos", "convivisteis", "convivieron"],
+      "Imperfect": ["convivía", "convivías", "convivía", "convivíamos", "convivíais", "convivían"],
+      "Future": ["conviviré", "convivirás", "convivirá", "conviviremos", "conviviréis", "convivirán"],
+      "Conditional": ["conviviría", "convivirías", "conviviría", "conviviríamos", "conviviríais", "convivirían"],
+      "Present Perfect": ["he convivido", "has convivido", "ha convivido", "hemos convivido", "habéis convivido", "han convivido"],
+      "Past Perfect": ["había convivido", "habías convivido", "había convivido", "habíamos convivido", "habíais convivido", "habían convivido"],
+      "Future Perfect": ["habré convivido", "habrás convivido", "habrá convivido", "habremos convivido", "habréis convivido", "habrán convivido"],
+      "Conditional Perfect": ["habría convivido", "habrías convivido", "habría convivido", "habríamos convivido", "habríais convivido", "habrían convivido"]
+    }
+  },
+  {
+    english: ["to decide"],
+    spanish: "decidir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["decido", "decides", "decide", "decidimos", "decidís", "deciden"],
+      "Preterite": ["decidí", "decidiste", "decidió", "decidimos", "decidisteis", "decidieron"],
+      "Imperfect": ["decidía", "decidías", "decidía", "decidíamos", "decidíais", "decidían"],
+      "Future": ["decidiré", "decidirás", "decidirá", "decidiremos", "decidiréis", "decidirán"],
+      "Conditional": ["decidiría", "decidirías", "decidiría", "decidiríamos", "decidiríais", "decidirían"],
+      "Present Perfect": ["he decidido", "has decidido", "ha decidido", "hemos decidido", "habéis decidido", "han decidido"],
+      "Past Perfect": ["había decidido", "habías decidido", "había decidido", "habíamos decidido", "habíais decidido", "habían decidido"],
+      "Future Perfect": ["habré decidido", "habrás decidido", "habrá decidido", "habremos decidido", "habréis decidido", "habrán decidido"],
+      "Conditional Perfect": ["habría decidido", "habrías decidido", "habría decidido", "habríamos decidido", "habríais decidido", "habrían decidido"]
+    }
+  },
+  {
+    english: ["to discuss", "to argue"],
+    spanish: "discutir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["discuto", "discutes", "discute", "discutimos", "discutís", "discuten"],
+      "Preterite": ["discutí", "discutiste", "discutió", "discutimos", "discutisteis", "discutieron"],
+      "Imperfect": ["discutía", "discutías", "discutía", "discutíamos", "discutíais", "discutían"],
+      "Future": ["discutiré", "discutirás", "discutirá", "discutiremos", "discutiréis", "discutirán"],
+      "Conditional": ["discutiría", "discutirías", "discutiría", "discutiríamos", "discutiríais", "discutirían"],
+      "Present Perfect": ["he discutido", "has discutido", "ha discutido", "hemos discutido", "habéis discutido", "han discutido"],
+      "Past Perfect": ["había discutido", "habías discutido", "había discutido", "habíamos discutido", "habíais discutido", "habían discutido"],
+      "Future Perfect": ["habré discutido", "habrás discutido", "habrá discutido", "habremos discutido", "habréis discutido", "habrán discutido"],
+      "Conditional Perfect": ["habría discutido", "habrías discutido", "habría discutido", "habríamos discutido", "habríais discutido", "habrían discutido"]
+    }
+  },
+  {
+    english: ["to fulfill", "to comply"],
+    spanish: "cumplir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["cumplo", "cumples", "cumple", "cumplimos", "cumplís", "cumplen"],
+      "Preterite": ["cumplí", "cumpliste", "cumplió", "cumplimos", "cumplisteis", "cumplieron"],
+      "Imperfect": ["cumplía", "cumplías", "cumplía", "cumplíamos", "cumplíais", "cumplían"],
+      "Future": ["cumpliré", "cumplirás", "cumplirá", "cumpliremos", "cumpliréis", "cumplirán"],
+      "Conditional": ["cumpliría", "cumplirías", "cumpliría", "cumpliríamos", "cumpliríais", "cumplirían"],
+      "Present Perfect": ["he cumplido", "has cumplido", "ha cumplido", "hemos cumplido", "habéis cumplido", "han cumplido"],
+      "Past Perfect": ["había cumplido", "habías cumplido", "había cumplido", "habíamos cumplido", "habíais cumplido", "habían cumplido"],
+      "Future Perfect": ["habré cumplido", "habrás cumplido", "habrá cumplido", "habremos cumplido", "habréis cumplido", "habrán cumplido"],
+      "Conditional Perfect": ["habría cumplido", "habrías cumplido", "habría cumplido", "habríamos cumplido", "habríais cumplido", "habrían cumplido"]
+    }
+  },
+  {
+    english: ["to exist"],
+    spanish: "existir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["existo", "existes", "existe", "existimos", "existís", "existen"],
+      "Preterite": ["existí", "exististe", "existió", "existimos", "exististeis", "existieron"],
+      "Imperfect": ["existía", "existías", "existía", "existíamos", "existíais", "existían"],
+      "Future": ["existiré", "existirás", "existirá", "existiremos", "existiréis", "existirán"],
+      "Conditional": ["existiría", "existirías", "existiría", "existiríamos", "existiríais", "existirían"],
+      "Present Perfect": ["he existido", "has existido", "ha existido", "hemos existido", "habéis existido", "han existido"],
+      "Past Perfect": ["había existido", "habías existido", "había existido", "habíamos existido", "habíais existido", "habían existido"],
+      "Future Perfect": ["habré existido", "habrás existido", "habrá existido", "habremos existido", "habréis existido", "habrán existido"],
+      "Conditional Perfect": ["habría existido", "habrías existido", "habría existido", "habríamos existido", "habríais existido", "habrían existido"]
+    }
+  },
+  {
+    english: ["to insist"],
+    spanish: "insistir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["insisto", "insistes", "insiste", "insistimos", "insistís", "insisten"],
+      "Preterite": ["insistí", "insististe", "insistió", "insistimos", "insististeis", "insistieron"],
+      "Imperfect": ["insistía", "insistías", "insistía", "insistíamos", "insistíais", "insistían"],
+      "Future": ["insistiré", "insistirás", "insistirá", "insistiremos", "insistiréis", "insistirán"],
+      "Conditional": ["insistiría", "insistirías", "insistiría", "insistiríamos", "insistiríais", "insistirían"],
+      "Present Perfect": ["he insistido", "has insistido", "ha insistido", "hemos insistido", "habéis insistido", "han insistido"],
+      "Past Perfect": ["había insistido", "habías insistido", "había insistido", "habíamos insistido", "habíais insistido", "habían insistido"],
+      "Future Perfect": ["habré insistido", "habrás insistido", "habrá insistido", "habremos insistido", "habréis insistido", "habrán insistido"],
+      "Conditional Perfect": ["habría insistido", "habrías insistido", "habría insistido", "habríamos insistido", "habríais insistido", "habrían insistido"]
+    }
+  },
+  {
+    english: ["to interrupt"],
+    spanish: "interrumpir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["interrumpo", "interrumpes", "interrumpe", "interrumpimos", "interrumpís", "interrumpen"],
+      "Preterite": ["interrumpí", "interrumpiste", "interrumpió", "interrumpimos", "interrumpisteis", "interrumpieron"],
+      "Imperfect": ["interrumpía", "interrumpías", "interrumpía", "interrumpíamos", "interrumpíais", "interrumpían"],
+      "Future": ["interrumpiré", "interrumpirás", "interrumpirá", "interrumpiremos", "interrumpiréis", "interrumpirán"],
+      "Conditional": ["interrumpiría", "interrumpirías", "interrumpiría", "interrumpiríamos", "interrumpiríais", "interrumpirían"],
+      "Present Perfect": ["he interrumpido", "has interrumpido", "ha interrumpido", "hemos interrumpido", "habéis interrumpido", "han interrumpido"],
+      "Past Perfect": ["había interrumpido", "habías interrumpido", "había interrumpido", "habíamos interrumpido", "habíais interrumpido", "habían interrumpido"],
+      "Future Perfect": ["habré interrumpido", "habrás interrumpido", "habrá interrumpido", "habremos interrumpido", "habréis interrumpido", "habrán interrumpido"],
+      "Conditional Perfect": ["habría interrumpido", "habrías interrumpido", "habría interrumpido", "habríamos interrumpido", "habríais interrumpido", "habrían interrumpido"]
+    }
+  },
+  {
+    english: ["to attend", "to assist"],
+    spanish: "asistir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["asisto", "asistes", "asiste", "asistimos", "asistís", "asisten"],
+      "Preterite": ["asistí", "asististe", "asistió", "asistimos", "asististeis", "asistieron"],
+      "Imperfect": ["asistía", "asistías", "asistía", "asistíamos", "asistíais", "asistían"],
+      "Future": ["asistiré", "asistirás", "asistirá", "asistiremos", "asistiréis", "asistirán"],
+      "Conditional": ["asistiría", "asistirías", "asistiría", "asistiríamos", "asistiríais", "asistirían"],
+      "Present Perfect": ["he asistido", "has asistido", "ha asistido", "hemos asistido", "habéis asistido", "han asistido"],
+      "Past Perfect": ["había asistido", "habías asistido", "había asistido", "habíamos asistido", "habíais asistido", "habían asistido"],
+      "Future Perfect": ["habré asistido", "habrás asistido", "habrá asistido", "habremos asistido", "habréis asistido", "habrán asistido"],
+      "Conditional Perfect": ["habría asistido", "habrías asistido", "habría asistido", "habríamos asistido", "habríais asistido", "habrían asistido"]
+    }
+  },
+  {
+    english: ["to resist"],
+    spanish: "resistir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["resisto", "resistes", "resiste", "resistimos", "resistís", "resisten"],
+      "Preterite": ["resistí", "resististe", "resistió", "resistimos", "resististeis", "resistieron"],
+      "Imperfect": ["resistía", "resistías", "resistía", "resistíamos", "resistíais", "resistían"],
+      "Future": ["resistiré", "resistirás", "resistirá", "resistiremos", "resistiréis", "resistirán"],
+      "Conditional": ["resistiría", "resistirías", "resistiría", "resistiríamos", "resistiríais", "resistirían"],
+      "Present Perfect": ["he resistido", "has resistido", "ha resistido", "hemos resistido", "habéis resistido", "han resistido"],
+      "Past Perfect": ["había resistido", "habías resistido", "había resistido", "habíamos resistido", "habíais resistido", "habían resistido"],
+      "Future Perfect": ["habré resistido", "habrás resistido", "habrá resistido", "habremos resistido", "habréis resistido", "habrán resistido"],
+      "Conditional Perfect": ["habría resistido", "habrías resistido", "habría resistido", "habríamos resistido", "habríais resistido", "habrían resistido"]
+    }
+  },
+  {
+    english: ["to consist"],
+    spanish: "consistir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["consisto", "consistes", "consiste", "consistimos", "consistís", "consisten"],
+      "Preterite": ["consistí", "consististe", "consistió", "consistimos", "consististeis", "consistieron"],
+      "Imperfect": ["consistía", "consistías", "consistía", "consistíamos", "consistíais", "consistían"],
+      "Future": ["consistiré", "consistirás", "consistirá", "consistiremos", "consistiréis", "consistirán"],
+      "Conditional": ["consistiría", "consistirías", "consistiría", "consistiríamos", "consistiríais", "consistirían"],
+      "Present Perfect": ["he consistido", "has consistido", "ha consistido", "hemos consistido", "habéis consistido", "han consistido"],
+      "Past Perfect": ["había consistido", "habías consistido", "había consistido", "habíamos consistido", "habíais consistido", "habían consistido"],
+      "Future Perfect": ["habré consistido", "habrás consistido", "habrá consistido", "habremos consistido", "habréis consistido", "habrán consistido"],
+      "Conditional Perfect": ["habría consistido", "habrías consistido", "habría consistido", "habríamos consistido", "habríais consistido", "habrían consistido"]
+    }
+  },
+  {
+    english: ["to give up", "to desist"],
+    spanish: "desistir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["desisto", "desistes", "desiste", "desistimos", "desistís", "desisten"],
+      "Preterite": ["desistí", "desististe", "desistió", "desistimos", "desististeis", "desistieron"],
+      "Imperfect": ["desistía", "desistías", "desistía", "desistíamos", "desistíais", "desistían"],
+      "Future": ["desistiré", "desistirás", "desistirá", "desistiremos", "desistiréis", "desistirán"],
+      "Conditional": ["desistiría", "desistirías", "desistiría", "desistiríamos", "desistiríais", "desistirían"],
+      "Present Perfect": ["he desistido", "has desistido", "ha desistido", "hemos desistido", "habéis desistido", "han desistido"],
+      "Past Perfect": ["había desistido", "habías desistido", "había desistido", "habíamos desistido", "habíais desistido", "habían desistido"],
+      "Future Perfect": ["habré desistido", "habrás desistido", "habrá desistido", "habremos desistido", "habréis desistido", "habrán desistido"],
+      "Conditional Perfect": ["habría desistido", "habrías desistido", "habría desistido", "habríamos desistido", "habríais desistido", "habrían desistido"]
+    }
+  },
+  {
+    english: ["to persist"],
+    spanish: "persistir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["persisto", "persistes", "persiste", "persistimos", "persistís", "persisten"],
+      "Preterite": ["persistí", "persististe", "persistió", "persistimos", "persististeis", "persistieron"],
+      "Imperfect": ["persistía", "persistías", "persistía", "persistíamos", "persistíais", "persistían"],
+      "Future": ["persistiré", "persistirás", "persistirá", "persistiremos", "persistiréis", "persistirán"],
+      "Conditional": ["persistiría", "persistirías", "persistiría", "persistiríamos", "persistiríais", "persistirían"],
+      "Present Perfect": ["he persistido", "has persistido", "ha persistido", "hemos persistido", "habéis persistido", "han persistido"],
+      "Past Perfect": ["había persistido", "habías persistido", "había persistido", "habíamos persistido", "habíais persistido", "habían persistido"],
+      "Future Perfect": ["habré persistido", "habrás persistido", "habrá persistido", "habremos persistido", "habréis persistido", "habrán persistido"],
+      "Conditional Perfect": ["habría persistido", "habrías persistido", "habría persistido", "habríamos persistido", "habríais persistido", "habrían persistido"]
+    }
+  },
+  {
+    english: ["to unite", "to join"],
+    spanish: "unir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["uno", "unes", "une", "unimos", "unís", "unen"],
+      "Preterite": ["uní", "uniste", "unió", "unimos", "unisteis", "unieron"],
+      "Imperfect": ["unía", "unías", "unía", "uníamos", "uníais", "unían"],
+      "Future": ["uniré", "unirás", "unirá", "uniremos", "uniréis", "unirán"],
+      "Conditional": ["uniría", "unirías", "uniría", "uniríamos", "uniríais", "unirían"],
+      "Present Perfect": ["he unido", "has unido", "ha unido", "hemos unido", "habéis unido", "han unido"],
+      "Past Perfect": ["había unido", "habías unido", "había unido", "habíamos unido", "habíais unido", "habían unido"],
+      "Future Perfect": ["habré unido", "habrás unido", "habrá unido", "habremos unido", "habréis unido", "habrán unido"],
+      "Conditional Perfect": ["habría unido", "habrías unido", "habría unido", "habríamos unido", "habríais unido", "habrían unido"]
+    }
+  },
+  {
+    english: ["to leave", "to split", "to depart"],
+    spanish: "partir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["parto", "partes", "parte", "partimos", "partís", "parten"],
+      "Preterite": ["partí", "partiste", "partió", "partimos", "partisteis", "partieron"],
+      "Imperfect": ["partía", "partías", "partía", "partíamos", "partíais", "partían"],
+      "Future": ["partiré", "partirás", "partirá", "partiremos", "partiréis", "partirán"],
+      "Conditional": ["partiría", "partirías", "partiría", "partiríamos", "partiríais", "partirían"],
+      "Present Perfect": ["he partido", "has partido", "ha partido", "hemos partido", "habéis partido", "han partido"],
+      "Past Perfect": ["había partido", "habías partido", "había partido", "habíamos partido", "habíais partido", "habían partido"],
+      "Future Perfect": ["habré partido", "habrás partido", "habrá partido", "habremos partido", "habréis partido", "habrán partido"],
+      "Conditional Perfect": ["habría partido", "habrías partido", "habría partido", "habríamos partido", "habríais partido", "habrían partido"]
+    }
+  },
+  {
+    english: ["to summarize"],
+    spanish: "resumir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["resumo", "resumes", "resume", "resumimos", "resumís", "resumen"],
+      "Preterite": ["resumí", "resumiste", "resumió", "resumimos", "resumisteis", "resumieron"],
+      "Imperfect": ["resumía", "resumías", "resumía", "resumíamos", "resumíais", "resumían"],
+      "Future": ["resumiré", "resumirás", "resumirá", "resumiremos", "resumiréis", "resumirán"],
+      "Conditional": ["resumiría", "resumirías", "resumiría", "resumiríamos", "resumiríais", "resumirían"],
+      "Present Perfect": ["he resumido", "has resumido", "ha resumido", "hemos resumido", "habéis resumido", "han resumido"],
+      "Past Perfect": ["había resumido", "habías resumido", "había resumido", "habíamos resumido", "habíais resumido", "habían resumido"],
+      "Future Perfect": ["habré resumido", "habrás resumido", "habrá resumido", "habremos resumido", "habréis resumido", "habrán resumido"],
+      "Conditional Perfect": ["habría resumido", "habrías resumido", "habría resumido", "habríamos resumido", "habríais resumido", "habrían resumido"]
+    }
+  },
+  {
+    english: ["to revive", "to relive"],
+    spanish: "revivir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["revivo", "revives", "revive", "revivimos", "revivís", "reviven"],
+      "Preterite": ["reviví", "reviviste", "revivió", "revivimos", "revivisteis", "revivieron"],
+      "Imperfect": ["revivía", "revivías", "revivía", "revivíamos", "revivíais", "revivían"],
+      "Future": ["reviviré", "revivirás", "revivirá", "reviviremos", "reviviréis", "revivirán"],
+      "Conditional": ["reviviría", "revivirías", "reviviría", "reviviríamos", "reviviríais", "revivirían"],
+      "Present Perfect": ["he revivido", "has revivido", "ha revivido", "hemos revivido", "habéis revivido", "han revivido"],
+      "Past Perfect": ["había revivido", "habías revivido", "había revivido", "habíamos revivido", "habíais revivido", "habían revivido"],
+      "Future Perfect": ["habré revivido", "habrás revivido", "habrá revivido", "habremos revivido", "habréis revivido", "habrán revivido"],
+      "Conditional Perfect": ["habría revivido", "habrías revivido", "habría revivido", "habríamos revivido", "habríais revivido", "habrían revivido"]
+    }
+  },
+  {
+    english: ["to look good", "to wear"],
+    spanish: "lucir",
+    type: "regular",
+    memoryTip: "Regular -ir verb.",
+    conjugations: {
+      "Present": ["luco", "luces", "luce", "lucimos", "lucís", "lucen"],
+      "Preterite": ["lucí", "luciste", "lució", "lucimos", "lucisteis", "lucieron"],
+      "Imperfect": ["lucía", "lucías", "lucía", "lucíamos", "lucíais", "lucían"],
+      "Future": ["luciré", "lucirás", "lucirá", "luciremos", "luciréis", "lucirán"],
+      "Conditional": ["luciría", "lucirías", "luciría", "luciríamos", "luciríais", "lucirían"],
+      "Present Perfect": ["he lucido", "has lucido", "ha lucido", "hemos lucido", "habéis lucido", "han lucido"],
+      "Past Perfect": ["había lucido", "habías lucido", "había lucido", "habíamos lucido", "habíais lucido", "habían lucido"],
+      "Future Perfect": ["habré lucido", "habrás lucido", "habrá lucido", "habremos lucido", "habréis lucido", "habrán lucido"],
+      "Conditional Perfect": ["habría lucido", "habrías lucido", "habría lucido", "habríamos lucido", "habríais lucido", "habrían lucido"]
+    }
+  },
+  {
+    english: ["to lie", "to tell lies"],
+    spanish: "mentir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (miento, mintió).",
+    conjugations: {
+      "Present": ["miento", "mientes", "miente", "mentimos", "mentís", "mienten"],
+      "Preterite": ["mentí", "mentiste", "mintió", "mentimos", "mentisteis", "mintieron"],
+      "Imperfect": ["mentía", "mentías", "mentía", "mentíamos", "mentíais", "mentían"],
+      "Future": ["mentiré", "mentirás", "mentirá", "mentiremos", "mentiréis", "mentirán"],
+      "Conditional": ["mentiría", "mentirías", "mentiría", "mentiríamos", "mentiríais", "mentirían"],
+      "Present Perfect": ["he mentido", "has mentido", "ha mentido", "hemos mentido", "habéis mentido", "han mentido"],
+      "Past Perfect": ["había mentido", "habías mentido", "había mentido", "habíamos mentido", "habíais mentido", "habían mentido"],
+      "Future Perfect": ["habré mentido", "habrás mentido", "habrá mentido", "habremos mentido", "habréis mentido", "habrán mentido"],
+      "Conditional Perfect": ["habría mentido", "habrías mentido", "habría mentido", "habríamos mentido", "habríais mentido", "habrían mentido"]
+    }
+  },
+  {
+    english: ["to prefer"],
+    spanish: "preferir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (prefiero, prefirió).",
+    conjugations: {
+      "Present": ["prefiero", "prefieres", "prefiere", "preferimos", "preferís", "prefieren"],
+      "Preterite": ["preferí", "preferiste", "prefirió", "preferimos", "preferisteis", "prefirieron"],
+      "Imperfect": ["prefería", "preferías", "prefería", "preferíamos", "preferíais", "preferían"],
+      "Future": ["preferiré", "preferirás", "preferirá", "preferiremos", "preferiréis", "preferirán"],
+      "Conditional": ["preferiría", "preferirías", "preferiría", "preferiríamos", "preferiríais", "preferirían"],
+      "Present Perfect": ["he preferido", "has preferido", "ha preferido", "hemos preferido", "habéis preferido", "han preferido"],
+      "Past Perfect": ["había preferido", "habías preferido", "había preferido", "habíamos preferido", "habíais preferido", "habían preferido"],
+      "Future Perfect": ["habré preferido", "habrás preferido", "habrá preferido", "habremos preferido", "habréis preferido", "habrán preferido"],
+      "Conditional Perfect": ["habría preferido", "habrías preferido", "habría preferido", "habríamos preferido", "habríais preferido", "habrían preferido"]
+    }
+  },
+  {
+    english: ["to convert", "to turn into"],
+    spanish: "convertir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (convierto, convirtió).",
+    conjugations: {
+      "Present": ["convierto", "conviertes", "convierte", "convertimos", "convertís", "convierten"],
+      "Preterite": ["convertí", "convertiste", "convirtió", "convertimos", "convertisteis", "convirtieron"],
+      "Imperfect": ["convertía", "convertías", "convertía", "convertíamos", "convertíais", "convertían"],
+      "Future": ["convertiré", "convertirás", "convertirá", "convertiremos", "convertiréis", "convertirán"],
+      "Conditional": ["convertiría", "convertirías", "convertiría", "convertiríamos", "convertiríais", "convertirían"],
+      "Present Perfect": ["he convertido", "has convertido", "ha convertido", "hemos convertido", "habéis convertido", "han convertido"],
+      "Past Perfect": ["había convertido", "habías convertido", "había convertido", "habíamos convertido", "habíais convertido", "habían convertido"],
+      "Future Perfect": ["habré convertido", "habrás convertido", "habrá convertido", "habremos convertido", "habréis convertido", "habrán convertido"],
+      "Conditional Perfect": ["habría convertido", "habrías convertido", "habría convertido", "habríamos convertido", "habríais convertido", "habrían convertido"]
+    }
+  },
+  {
+    english: ["to invest", "to reverse"],
+    spanish: "invertir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (invierto, invirtió).",
+    conjugations: {
+      "Present": ["invierto", "inviertes", "invierte", "invertimos", "invertís", "invierten"],
+      "Preterite": ["invertí", "invertiste", "invirtió", "invertimos", "invertisteis", "invirtieron"],
+      "Imperfect": ["invertía", "invertías", "invertía", "invertíamos", "invertíais", "invertían"],
+      "Future": ["invertiré", "invertirás", "invertirá", "invertiremos", "invertiréis", "invertirán"],
+      "Conditional": ["invertiría", "invertirías", "invertiría", "invertiríamos", "invertiríais", "invertirían"],
+      "Present Perfect": ["he invertido", "has invertido", "ha invertido", "hemos invertido", "habéis invertido", "han invertido"],
+      "Past Perfect": ["había invertido", "habías invertido", "había invertido", "habíamos invertido", "habíais invertido", "habían invertido"],
+      "Future Perfect": ["habré invertido", "habrás invertido", "habrá invertido", "habremos invertido", "habréis invertido", "habrán invertido"],
+      "Conditional Perfect": ["habría invertido", "habrías invertido", "habría invertido", "habríamos invertido", "habríais invertido", "habrían invertido"]
+    }
+  },
+  {
+    english: ["to suggest"],
+    spanish: "sugerir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (sugiero, sugirió).",
+    conjugations: {
+      "Present": ["sugiero", "sugieres", "sugiere", "sugerimos", "sugerís", "sugieren"],
+      "Preterite": ["sugerí", "sugeriste", "sugirió", "sugerimos", "sugeristeis", "sugirieron"],
+      "Imperfect": ["sugería", "sugerías", "sugería", "sugeríamos", "sugeríais", "sugerían"],
+      "Future": ["sugeriré", "sugerirás", "sugerirá", "sugeriremos", "sugeriréis", "sugerirán"],
+      "Conditional": ["sugeriría", "sugerirías", "sugeriría", "sugeriríamos", "sugeriríais", "sugerirían"],
+      "Present Perfect": ["he sugerido", "has sugerido", "ha sugerido", "hemos sugerido", "habéis sugerido", "han sugerido"],
+      "Past Perfect": ["había sugerido", "habías sugerido", "había sugerido", "habíamos sugerido", "habíais sugerido", "habían sugerido"],
+      "Future Perfect": ["habré sugerido", "habrás sugerido", "habrá sugerido", "habremos sugerido", "habréis sugerido", "habrán sugerido"],
+      "Conditional Perfect": ["habría sugerido", "habrías sugerido", "habría sugerido", "habríamos sugerido", "habríais sugerido", "habrían sugerido"]
+    }
+  },
+  {
+    english: ["to refer"],
+    spanish: "referir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (refiero, refirió).",
+    conjugations: {
+      "Present": ["refiero", "refieres", "refiere", "referimos", "referís", "refieren"],
+      "Preterite": ["referí", "referiste", "refirió", "referimos", "referisteis", "refirieron"],
+      "Imperfect": ["refería", "referías", "refería", "referíamos", "referíais", "referían"],
+      "Future": ["referiré", "referirás", "referirá", "referiremos", "referiréis", "referirán"],
+      "Conditional": ["referiría", "referirías", "referiría", "referiríamos", "referiríais", "referirían"],
+      "Present Perfect": ["he referido", "has referido", "ha referido", "hemos referido", "habéis referido", "han referido"],
+      "Past Perfect": ["había referido", "habías referido", "había referido", "habíamos referido", "habíais referido", "habían referido"],
+      "Future Perfect": ["habré referido", "habrás referido", "habrá referido", "habremos referido", "habréis referido", "habrán referido"],
+      "Conditional Perfect": ["habría referido", "habrías referido", "habría referido", "habríamos referido", "habríais referido", "habrían referido"]
+    }
+  },
+  {
+    english: ["to transfer"],
+    spanish: "transferir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (transfiero, transfirió).",
+    conjugations: {
+      "Present": ["transfiero", "transfieres", "transfiere", "transferimos", "transferís", "transfieren"],
+      "Preterite": ["transferí", "transferiste", "transfirió", "transferimos", "transferisteis", "transfirieron"],
+      "Imperfect": ["transfería", "transferías", "transfería", "transferíamos", "transferíais", "transferían"],
+      "Future": ["transferiré", "transferirás", "transferirá", "transferiremos", "transferiréis", "transferirán"],
+      "Conditional": ["transferiría", "transferirías", "transferiría", "transferiríamos", "transferiríais", "transferirían"],
+      "Present Perfect": ["he transferido", "has transferido", "ha transferido", "hemos transferido", "habéis transferido", "han transferido"],
+      "Past Perfect": ["había transferido", "habías transferido", "había transferido", "habíamos transferido", "habíais transferido", "habían transferido"],
+      "Future Perfect": ["habré transferido", "habrás transferido", "habrá transferido", "habremos transferido", "habréis transferido", "habrán transferido"],
+      "Conditional Perfect": ["habría transferido", "habrías transferido", "habría transferido", "habríamos transferido", "habríais transferido", "habrían transferido"]
+    }
+  },
+  {
+    english: ["to infer"],
+    spanish: "inferir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (infiero, infirió).",
+    conjugations: {
+      "Present": ["infiero", "infieres", "infiere", "inferimos", "inferís", "infieren"],
+      "Preterite": ["inferí", "inferiste", "infirió", "inferimos", "inferisteis", "infirieron"],
+      "Imperfect": ["infería", "inferías", "infería", "inferíamos", "inferíais", "inferían"],
+      "Future": ["inferiré", "inferirás", "inferirá", "inferiremos", "inferiréis", "inferirán"],
+      "Conditional": ["inferiría", "inferirías", "inferiría", "inferiríamos", "inferiríais", "inferirían"],
+      "Present Perfect": ["he inferido", "has inferido", "ha inferido", "hemos inferido", "habéis inferido", "han inferido"],
+      "Past Perfect": ["había inferido", "habías inferido", "había inferido", "habíamos inferido", "habíais inferido", "habían inferido"],
+      "Future Perfect": ["habré inferido", "habrás inferido", "habrá inferido", "habremos inferido", "habréis inferido", "habrán inferido"],
+      "Conditional Perfect": ["habría inferido", "habrías inferido", "habría inferido", "habríamos inferido", "habríais inferido", "habrían inferido"]
+    }
+  },
+  {
+    english: ["to differ", "to postpone"],
+    spanish: "diferir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (difiero, difirió).",
+    conjugations: {
+      "Present": ["difiero", "difieres", "difiere", "diferimos", "diferís", "difieren"],
+      "Preterite": ["diferí", "diferiste", "difirió", "diferimos", "diferisteis", "difirieron"],
+      "Imperfect": ["difería", "diferías", "difería", "diferíamos", "diferíais", "diferían"],
+      "Future": ["diferiré", "diferirás", "diferirá", "diferiremos", "diferiréis", "diferirán"],
+      "Conditional": ["diferiría", "diferirías", "diferiría", "diferiríamos", "diferiríais", "diferirían"],
+      "Present Perfect": ["he diferido", "has diferido", "ha diferido", "hemos diferido", "habéis diferido", "han diferido"],
+      "Past Perfect": ["había diferido", "habías diferido", "había diferido", "habíamos diferido", "habíais diferido", "habían diferido"],
+      "Future Perfect": ["habré diferido", "habrás diferido", "habrá diferido", "habremos diferido", "habréis diferido", "habrán diferido"],
+      "Conditional Perfect": ["habría diferido", "habrías diferido", "habría diferido", "habríamos diferido", "habríais diferido", "habrían diferido"]
+    }
+  },
+  {
+    english: ["to wound", "to hurt"],
+    spanish: "herir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (hiero, hirió).",
+    conjugations: {
+      "Present": ["hiero", "hieres", "hiere", "herimos", "herís", "hieren"],
+      "Preterite": ["herí", "heriste", "hirió", "herimos", "heristeis", "hirieron"],
+      "Imperfect": ["hería", "herías", "hería", "heríamos", "heríais", "herían"],
+      "Future": ["heriré", "herirás", "herirá", "heriremos", "heriréis", "herirán"],
+      "Conditional": ["heriría", "herirías", "heriría", "heriríamos", "heriríais", "herirían"],
+      "Present Perfect": ["he herido", "has herido", "ha herido", "hemos herido", "habéis herido", "han herido"],
+      "Past Perfect": ["había herido", "habías herido", "había herido", "habíamos herido", "habíais herido", "habían herido"],
+      "Future Perfect": ["habré herido", "habrás herido", "habrá herido", "habremos herido", "habréis herido", "habrán herido"],
+      "Conditional Perfect": ["habría herido", "habrías herido", "habría herido", "habríamos herido", "habríais herido", "habrían herido"]
+    }
+  },
+  {
+    english: ["to warn", "to notice"],
+    spanish: "advertir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (advierto, advirtió).",
+    conjugations: {
+      "Present": ["advierto", "adviertes", "advierte", "advertimos", "advertís", "advierten"],
+      "Preterite": ["advertí", "advertiste", "advirtió", "advertimos", "advertisteis", "advirtieron"],
+      "Imperfect": ["advertía", "advertías", "advertía", "advertíamos", "advertíais", "advertían"],
+      "Future": ["advertiré", "advertirás", "advertirá", "advertiremos", "advertiréis", "advertirán"],
+      "Conditional": ["advertiría", "advertirías", "advertiría", "advertiríamos", "advertiríais", "advertirían"],
+      "Present Perfect": ["he advertido", "has advertido", "ha advertido", "hemos advertido", "habéis advertido", "han advertido"],
+      "Past Perfect": ["había advertido", "habías advertido", "había advertido", "habíamos advertido", "habíais advertido", "habían advertido"],
+      "Future Perfect": ["habré advertido", "habrás advertido", "habrá advertido", "habremos advertido", "habréis advertido", "habrán advertido"],
+      "Conditional Perfect": ["habría advertido", "habrías advertido", "habría advertido", "habríamos advertido", "habríais advertido", "habrían advertido"]
+    }
+  },
+  {
+    english: ["to require"],
+    spanish: "requerir",
+    type: "irregular",
+    memoryTip: "e→ie stem change; e→i in preterite (requiero, requirió).",
+    conjugations: {
+      "Present": ["requiero", "requieres", "requiere", "requerimos", "requerís", "requieren"],
+      "Preterite": ["requerí", "requeriste", "requirió", "requerimos", "requeristeis", "requirieron"],
+      "Imperfect": ["requería", "requerías", "requería", "requeríamos", "requeríais", "requerían"],
+      "Future": ["requeriré", "requerirás", "requerirá", "requeriremos", "requeriréis", "requerirán"],
+      "Conditional": ["requeriría", "requerirías", "requeriría", "requeriríamos", "requeriríais", "requerirían"],
+      "Present Perfect": ["he requerido", "has requerido", "ha requerido", "hemos requerido", "habéis requerido", "han requerido"],
+      "Past Perfect": ["había requerido", "habías requerido", "había requerido", "habíamos requerido", "habíais requerido", "habían requerido"],
+      "Future Perfect": ["habré requerido", "habrás requerido", "habrá requerido", "habremos requerido", "habréis requerido", "habrán requerido"],
+      "Conditional Perfect": ["habría requerido", "habrías requerido", "habría requerido", "habríamos requerido", "habríais requerido", "habrían requerido"]
+    }
+  },
+  {
+    english: ["to have fun", "to enjoy oneself"],
+    spanish: "divertirse",
+    type: "irregular",
+    memoryTip: "Reflexive; e→ie stem change; e→i in preterite (me divierto, me divirtió).",
+    conjugations: {
+      "Present": ["me divierto", "te diviertes", "se divierte", "nos divertimos", "os divertís", "se divierten"],
+      "Preterite": ["me divertí", "te divertiste", "se divirtió", "nos divertimos", "os divertisteis", "se divirtieron"],
+      "Imperfect": ["me divertía", "te divertías", "se divertía", "nos divertíamos", "os divertíais", "se divertían"],
+      "Future": ["me divertiré", "te divertirás", "se divertirá", "nos divertiremos", "os divertiréis", "se divertirán"],
+      "Conditional": ["me divertiría", "te divertirías", "se divertiría", "nos divertiríamos", "os divertiríais", "se divertirían"],
+      "Present Perfect": ["me he divertido", "te has divertido", "se ha divertido", "nos hemos divertido", "os habéis divertido", "se han divertido"],
+      "Past Perfect": ["me había divertido", "te habías divertido", "se había divertido", "nos habíamos divertido", "os habíais divertido", "se habían divertido"],
+      "Future Perfect": ["me habré divertido", "te habrás divertido", "se habrá divertido", "nos habremos divertido", "os habréis divertido", "se habrán divertido"],
+      "Conditional Perfect": ["me habría divertido", "te habrías divertido", "se habría divertido", "nos habríamos divertido", "os habríais divertido", "se habrían divertido"]
+    }
+  },
+  {
+    english: ["to feel"],
+    spanish: "sentirse",
+    type: "irregular",
+    memoryTip: "Reflexive of sentir: me siento, me sintió.",
+    conjugations: {
+      "Present": ["me siento", "te sientes", "se siente", "nos sentimos", "os sentís", "se sienten"],
+      "Preterite": ["me sentí", "te sentiste", "se sintió", "nos sentimos", "os sentisteis", "se sintieron"],
+      "Imperfect": ["me sentía", "te sentías", "se sentía", "nos sentíamos", "os sentíais", "se sentían"],
+      "Future": ["me sentiré", "te sentirás", "se sentirá", "nos sentiremos", "os sentiréis", "se sentirán"],
+      "Conditional": ["me sentiría", "te sentirías", "se sentiría", "nos sentiríamos", "os sentiríais", "se sentirían"],
+      "Present Perfect": ["me he sentido", "te has sentido", "se ha sentido", "nos hemos sentido", "os habéis sentido", "se han sentido"],
+      "Past Perfect": ["me había sentido", "te habías sentido", "se había sentido", "nos habíamos sentido", "os habíais sentido", "se habían sentido"],
+      "Future Perfect": ["me habré sentido", "te habrás sentido", "se habrá sentido", "nos habremos sentido", "os habréis sentido", "se habrán sentido"],
+      "Conditional Perfect": ["me habría sentido", "te habrías sentido", "se habría sentido", "nos habríamos sentido", "os habríais sentido", "se habrían sentido"]
+    }
+  },
+  {
+    english: ["to get", "to obtain", "to achieve"],
+    spanish: "conseguir",
+    type: "irregular",
+    memoryTip: "e→i stem change; gu→g before o (consigo, consiguió).",
+    conjugations: {
+      "Present": ["consigo", "consigues", "consigue", "conseguimos", "conseguís", "consiguen"],
+      "Preterite": ["conseguí", "conseguiste", "consiguió", "conseguimos", "conseguisteis", "consiguieron"],
+      "Imperfect": ["conseguía", "conseguías", "conseguía", "conseguíamos", "conseguíais", "conseguían"],
+      "Future": ["conseguiré", "conseguirás", "conseguirá", "conseguiremos", "conseguiréis", "conseguirán"],
+      "Conditional": ["conseguiría", "conseguirías", "conseguiría", "conseguiríamos", "conseguiríais", "conseguirían"],
+      "Present Perfect": ["he conseguido", "has conseguido", "ha conseguido", "hemos conseguido", "habéis conseguido", "han conseguido"],
+      "Past Perfect": ["había conseguido", "habías conseguido", "había conseguido", "habíamos conseguido", "habíais conseguido", "habían conseguido"],
+      "Future Perfect": ["habré conseguido", "habrás conseguido", "habrá conseguido", "habremos conseguido", "habréis conseguido", "habrán conseguido"],
+      "Conditional Perfect": ["habría conseguido", "habrías conseguido", "habría conseguido", "habríamos conseguido", "habríais conseguido", "habrían conseguido"]
+    }
+  },
+  {
+    english: ["to pursue", "to chase"],
+    spanish: "perseguir",
+    type: "irregular",
+    memoryTip: "e→i stem change; gu→g before o (persigo, persiguió).",
+    conjugations: {
+      "Present": ["persigo", "persigues", "persigue", "perseguimos", "perseguís", "persiguen"],
+      "Preterite": ["perseguí", "perseguiste", "persiguió", "perseguimos", "perseguisteis", "persiguieron"],
+      "Imperfect": ["perseguía", "perseguías", "perseguía", "perseguíamos", "perseguíais", "perseguían"],
+      "Future": ["perseguiré", "perseguirás", "perseguirá", "perseguiremos", "perseguiréis", "perseguirán"],
+      "Conditional": ["perseguiría", "perseguirías", "perseguiría", "perseguiríamos", "perseguiríais", "perseguirían"],
+      "Present Perfect": ["he perseguido", "has perseguido", "ha perseguido", "hemos perseguido", "habéis perseguido", "han perseguido"],
+      "Past Perfect": ["había perseguido", "habías perseguido", "había perseguido", "habíamos perseguido", "habíais perseguido", "habían perseguido"],
+      "Future Perfect": ["habré perseguido", "habrás perseguido", "habrá perseguido", "habremos perseguido", "habréis perseguido", "habrán perseguido"],
+      "Conditional Perfect": ["habría perseguido", "habrías perseguido", "habría perseguido", "habríamos perseguido", "habríais perseguido", "habrían perseguido"]
+    }
+  },
+  {
+    english: ["to distinguish"],
+    spanish: "distinguir",
+    type: "irregular",
+    memoryTip: "gu→g before o (distingo); no stem change.",
+    conjugations: {
+      "Present": ["distingo", "distingues", "distingue", "distinguimos", "distinguís", "distinguen"],
+      "Preterite": ["distinguí", "distinguiste", "distinguió", "distinguimos", "distinguisteis", "distinguieron"],
+      "Imperfect": ["distinguía", "distinguías", "distinguía", "distinguíamos", "distinguíais", "distinguían"],
+      "Future": ["distinguiré", "distinguirás", "distinguirá", "distinguiremos", "distinguiréis", "distinguirán"],
+      "Conditional": ["distinguiría", "distinguirías", "distinguiría", "distinguiríamos", "distinguiríais", "distinguirían"],
+      "Present Perfect": ["he distinguido", "has distinguido", "ha distinguido", "hemos distinguido", "habéis distinguido", "han distinguido"],
+      "Past Perfect": ["había distinguido", "habías distinguido", "había distinguido", "habíamos distinguido", "habíais distinguido", "habían distinguido"],
+      "Future Perfect": ["habré distinguido", "habrás distinguido", "habrá distinguido", "habremos distinguido", "habréis distinguido", "habrán distinguido"],
+      "Conditional Perfect": ["habría distinguido", "habrías distinguido", "habría distinguido", "habríamos distinguido", "habríais distinguido", "habrían distinguido"]
+    }
+  },
+  {
+    english: ["to measure"],
+    spanish: "medir",
+    type: "irregular",
+    memoryTip: "e→i stem change (mido, midió).",
+    conjugations: {
+      "Present": ["mido", "mides", "mide", "medimos", "medís", "miden"],
+      "Preterite": ["medí", "mediste", "midió", "medimos", "medisteis", "midieron"],
+      "Imperfect": ["medía", "medías", "medía", "medíamos", "medíais", "medían"],
+      "Future": ["mediré", "medirás", "medirá", "mediremos", "mediréis", "medirán"],
+      "Conditional": ["mediría", "medirías", "mediría", "mediríamos", "mediríais", "medirían"],
+      "Present Perfect": ["he medido", "has medido", "ha medido", "hemos medido", "habéis medido", "han medido"],
+      "Past Perfect": ["había medido", "habías medido", "había medido", "habíamos medido", "habíais medido", "habían medido"],
+      "Future Perfect": ["habré medido", "habrás medido", "habrá medido", "habremos medido", "habréis medido", "habrán medido"],
+      "Conditional Perfect": ["habría medido", "habrías medido", "habría medido", "habríamos medido", "habríais medido", "habrían medido"]
+    }
+  },
+  {
+    english: ["to compete"],
+    spanish: "competir",
+    type: "irregular",
+    memoryTip: "e→i stem change (compito, compitió).",
+    conjugations: {
+      "Present": ["compito", "compites", "compite", "competimos", "competís", "compiten"],
+      "Preterite": ["competí", "competiste", "compitió", "competimos", "competisteis", "compitieron"],
+      "Imperfect": ["competía", "competías", "competía", "competíamos", "competíais", "competían"],
+      "Future": ["competiré", "competirás", "competirá", "competiremos", "competiréis", "competirán"],
+      "Conditional": ["competiría", "competirías", "competiría", "competiríamos", "competiríais", "competirían"],
+      "Present Perfect": ["he competido", "has competido", "ha competido", "hemos competido", "habéis competido", "han competido"],
+      "Past Perfect": ["había competido", "habías competido", "había competido", "habíamos competido", "habíais competido", "habían competido"],
+      "Future Perfect": ["habré competido", "habrás competido", "habrá competido", "habremos competido", "habréis competido", "habrán competido"],
+      "Conditional Perfect": ["habría competido", "habrías competido", "habría competido", "habríamos competido", "habríais competido", "habrían competido"]
+    }
+  },
+  {
+    english: ["to dress"],
+    spanish: "vestir",
+    type: "irregular",
+    memoryTip: "e→i stem change (visto, vistió).",
+    conjugations: {
+      "Present": ["visto", "vistes", "viste", "vestimos", "vestís", "visten"],
+      "Preterite": ["vestí", "vestiste", "vistió", "vestimos", "vestisteis", "vistieron"],
+      "Imperfect": ["vestía", "vestías", "vestía", "vestíamos", "vestíais", "vestían"],
+      "Future": ["vestiré", "vestirás", "vestirá", "vestiremos", "vestiréis", "vestirán"],
+      "Conditional": ["vestiría", "vestirías", "vestiría", "vestiríamos", "vestiríais", "vestirían"],
+      "Present Perfect": ["he vestido", "has vestido", "ha vestido", "hemos vestido", "habéis vestido", "han vestido"],
+      "Past Perfect": ["había vestido", "habías vestido", "había vestido", "habíamos vestido", "habíais vestido", "habían vestido"],
+      "Future Perfect": ["habré vestido", "habrás vestido", "habrá vestido", "habremos vestido", "habréis vestido", "habrán vestido"],
+      "Conditional Perfect": ["habría vestido", "habrías vestido", "habría vestido", "habríamos vestido", "habríais vestido", "habrían vestido"]
+    }
+  },
+  {
+    english: ["to say goodbye", "to fire"],
+    spanish: "despedir",
+    type: "irregular",
+    memoryTip: "e→i stem change (despido, despidió).",
+    conjugations: {
+      "Present": ["despido", "despides", "despide", "despedimos", "despedís", "despiden"],
+      "Preterite": ["despedí", "despediste", "despidió", "despedimos", "despedisteis", "despidieron"],
+      "Imperfect": ["despedía", "despedías", "despedía", "despedíamos", "despedíais", "despedían"],
+      "Future": ["despediré", "despedirás", "despedirá", "despediremos", "despediréis", "despedirán"],
+      "Conditional": ["despediría", "despedirías", "despediría", "despediríamos", "despediríais", "despedirían"],
+      "Present Perfect": ["he despedido", "has despedido", "ha despedido", "hemos despedido", "habéis despedido", "han despedido"],
+      "Past Perfect": ["había despedido", "habías despedido", "había despedido", "habíamos despedido", "habíais despedido", "habían despedido"],
+      "Future Perfect": ["habré despedido", "habrás despedido", "habrá despedido", "habremos despedido", "habréis despedido", "habrán despedido"],
+      "Conditional Perfect": ["habría despedido", "habrías despedido", "habría despedido", "habríamos despedido", "habríais despedido", "habrían despedido"]
+    }
+  },
+  {
+    english: ["to prevent", "to hinder"],
+    spanish: "impedir",
+    type: "irregular",
+    memoryTip: "e→i stem change (impido, impidió).",
+    conjugations: {
+      "Present": ["impido", "impides", "impide", "impedimos", "impedís", "impiden"],
+      "Preterite": ["impedí", "impediste", "impidió", "impedimos", "impedisteis", "impidieron"],
+      "Imperfect": ["impedía", "impedías", "impedía", "impedíamos", "impedíais", "impedían"],
+      "Future": ["impediré", "impedirás", "impedirá", "impediremos", "impediréis", "impedirán"],
+      "Conditional": ["impediría", "impedirías", "impediría", "impediríamos", "impediríais", "impedirían"],
+      "Present Perfect": ["he impedido", "has impedido", "ha impedido", "hemos impedido", "habéis impedido", "han impedido"],
+      "Past Perfect": ["había impedido", "habías impedido", "había impedido", "habíamos impedido", "habíais impedido", "habían impedido"],
+      "Future Perfect": ["habré impedido", "habrás impedido", "habrá impedido", "habremos impedido", "habréis impedido", "habrán impedido"],
+      "Conditional Perfect": ["habría impedido", "habrías impedido", "habría impedido", "habríamos impedido", "habríais impedido", "habrían impedido"]
+    }
+  },
+  {
+    english: ["to issue", "to dispatch"],
+    spanish: "expedir",
+    type: "irregular",
+    memoryTip: "e→i stem change (expido, expidió).",
+    conjugations: {
+      "Present": ["expido", "expides", "expide", "expedimos", "expedís", "expiden"],
+      "Preterite": ["expedí", "expediste", "expidió", "expedimos", "expedisteis", "expidieron"],
+      "Imperfect": ["expedía", "expedías", "expedía", "expedíamos", "expedíais", "expedían"],
+      "Future": ["expediré", "expedirás", "expedirá", "expediremos", "expediréis", "expedirán"],
+      "Conditional": ["expediría", "expedirías", "expediría", "expediríamos", "expediríais", "expedirían"],
+      "Present Perfect": ["he expedido", "has expedido", "ha expedido", "hemos expedido", "habéis expedido", "han expedido"],
+      "Past Perfect": ["había expedido", "habías expedido", "había expedido", "habíamos expedido", "habíais expedido", "habían expedido"],
+      "Future Perfect": ["habré expedido", "habrás expedido", "habrá expedido", "habremos expedido", "habréis expedido", "habrán expedido"],
+      "Conditional Perfect": ["habría expedido", "habrías expedido", "habría expedido", "habríamos expedido", "habríais expedido", "habrían expedido"]
+    }
+  },
+  {
+    english: ["to groan", "to moan"],
+    spanish: "gemir",
+    type: "irregular",
+    memoryTip: "e→i stem change (gimo, gimió).",
+    conjugations: {
+      "Present": ["gimo", "gimes", "gime", "gemimos", "gemís", "gimen"],
+      "Preterite": ["gemí", "gemiste", "gimió", "gemimos", "gemisteis", "gimieron"],
+      "Imperfect": ["gemía", "gemías", "gemía", "gemíamos", "gemíais", "gemían"],
+      "Future": ["gemiré", "gemirás", "gemirá", "gemiremos", "gemiréis", "gemirán"],
+      "Conditional": ["gemiría", "gemirías", "gemiría", "gemiríamos", "gemiríais", "gemirían"],
+      "Present Perfect": ["he gemido", "has gemido", "ha gemido", "hemos gemido", "habéis gemido", "han gemido"],
+      "Past Perfect": ["había gemido", "habías gemido", "había gemido", "habíamos gemido", "habíais gemido", "habían gemido"],
+      "Future Perfect": ["habré gemido", "habrás gemido", "habrá gemido", "habremos gemido", "habréis gemido", "habrán gemido"],
+      "Conditional Perfect": ["habría gemido", "habrías gemido", "habría gemido", "habríamos gemido", "habríais gemido", "habrían gemido"]
+    }
+  },
+  {
+    english: ["to fit tightly", "to clasp"],
+    spanish: "ceñir",
+    type: "irregular",
+    memoryTip: "e→i stem change (ciño, ciñó).",
+    conjugations: {
+      "Present": ["ciño", "ciñes", "ciñe", "ceñimos", "ceñís", "ciñen"],
+      "Preterite": ["ceñí", "ceñiste", "ciñió", "ceñimos", "ceñisteis", "ciñieron"],
+      "Imperfect": ["ceñía", "ceñías", "ceñía", "ceñíamos", "ceñíais", "ceñían"],
+      "Future": ["ceñiré", "ceñirás", "ceñirá", "ceñiremos", "ceñiréis", "ceñirán"],
+      "Conditional": ["ceñiría", "ceñirías", "ceñiría", "ceñiríamos", "ceñiríais", "ceñirían"],
+      "Present Perfect": ["he ceñido", "has ceñido", "ha ceñido", "hemos ceñido", "habéis ceñido", "han ceñido"],
+      "Past Perfect": ["había ceñido", "habías ceñido", "había ceñido", "habíamos ceñido", "habíais ceñido", "habían ceñido"],
+      "Future Perfect": ["habré ceñido", "habrás ceñido", "habrá ceñido", "habremos ceñido", "habréis ceñido", "habrán ceñido"],
+      "Conditional Perfect": ["habría ceñido", "habrías ceñido", "habría ceñido", "habríamos ceñido", "habríais ceñido", "habrían ceñido"]
+    }
+  },
+  {
+    english: ["to dye"],
+    spanish: "teñir",
+    type: "irregular",
+    memoryTip: "e→i stem change (tiño, tiñó).",
+    conjugations: {
+      "Present": ["tiño", "tiñes", "tiñe", "teñimos", "teñís", "tiñen"],
+      "Preterite": ["teñí", "teñiste", "tiñió", "teñimos", "teñisteis", "tiñieron"],
+      "Imperfect": ["teñía", "teñías", "teñía", "teñíamos", "teñíais", "teñían"],
+      "Future": ["teñiré", "teñirás", "teñirá", "teñiremos", "teñiréis", "teñirán"],
+      "Conditional": ["teñiría", "teñirías", "teñiría", "teñiríamos", "teñiríais", "teñirían"],
+      "Present Perfect": ["he teñido", "has teñido", "ha teñido", "hemos teñido", "habéis teñido", "han teñido"],
+      "Past Perfect": ["había teñido", "habías teñido", "había teñido", "habíamos teñido", "habíais teñido", "habían teñido"],
+      "Future Perfect": ["habré teñido", "habrás teñido", "habrá teñido", "habremos teñido", "habréis teñido", "habrán teñido"],
+      "Conditional Perfect": ["habría teñido", "habrías teñido", "habría teñido", "habríamos teñido", "habríais teñido", "habrían teñido"]
+    }
+  },
+  {
+    english: ["to quarrel", "to argue"],
+    spanish: "reñir",
+    type: "irregular",
+    memoryTip: "e→i stem change (riño, riñó).",
+    conjugations: {
+      "Present": ["riño", "riñes", "riñe", "reñimos", "reñís", "riñen"],
+      "Preterite": ["reñí", "reñiste", "riñió", "reñimos", "reñisteis", "riñieron"],
+      "Imperfect": ["reñía", "reñías", "reñía", "reñíamos", "reñíais", "reñían"],
+      "Future": ["reñiré", "reñirás", "reñirá", "reñiremos", "reñiréis", "reñirán"],
+      "Conditional": ["reñiría", "reñirías", "reñiría", "reñiríamos", "reñiríais", "reñirían"],
+      "Present Perfect": ["he reñido", "has reñido", "ha reñido", "hemos reñido", "habéis reñido", "han reñido"],
+      "Past Perfect": ["había reñido", "habías reñido", "había reñido", "habíamos reñido", "habíais reñido", "habían reñido"],
+      "Future Perfect": ["habré reñido", "habrás reñido", "habrá reñido", "habremos reñido", "habréis reñido", "habrán reñido"],
+      "Conditional Perfect": ["habría reñido", "habrías reñido", "habría reñido", "habríamos reñido", "habríais reñido", "habrían reñido"]
+    }
+  },
+  {
+    english: ["to melt"],
+    spanish: "derretir",
+    type: "irregular",
+    memoryTip: "e→i stem change (derrito, derritió).",
+    conjugations: {
+      "Present": ["derrito", "derrites", "derrite", "derretimos", "derretís", "derriten"],
+      "Preterite": ["derretí", "derretiste", "derritió", "derretimos", "derretisteis", "derritieron"],
+      "Imperfect": ["derretía", "derretías", "derretía", "derretíamos", "derretíais", "derretían"],
+      "Future": ["derretiré", "derretirás", "derretirá", "derretiremos", "derretiréis", "derretirán"],
+      "Conditional": ["derretiría", "derretirías", "derretiría", "derretiríamos", "derretiríais", "derretirían"],
+      "Present Perfect": ["he derretido", "has derretido", "ha derretido", "hemos derretido", "habéis derretido", "han derretido"],
+      "Past Perfect": ["había derretido", "habías derretido", "había derretido", "habíamos derretido", "habíais derretido", "habían derretido"],
+      "Future Perfect": ["habré derretido", "habrás derretido", "habrá derretido", "habremos derretido", "habréis derretido", "habrán derretido"],
+      "Conditional Perfect": ["habría derretido", "habrías derretido", "habría derretido", "habríamos derretido", "habríais derretido", "habrían derretido"]
+    }
+  },
+  {
+    english: ["to correct"],
+    spanish: "corregir",
+    type: "irregular",
+    memoryTip: "e→i stem change; g→j before o (corrijo, corrigió).",
+    conjugations: {
+      "Present": ["corrijo", "corriges", "corrige", "corregimos", "corregís", "corrigen"],
+      "Preterite": ["corregí", "corregiste", "corrigió", "corregimos", "corregisteis", "corrigieron"],
+      "Imperfect": ["corregía", "corregías", "corregía", "corregíamos", "corregíais", "corregían"],
+      "Future": ["corregiré", "corregirás", "corregirá", "corregiremos", "corregiréis", "corregirán"],
+      "Conditional": ["corregiría", "corregirías", "corregiría", "corregiríamos", "corregiríais", "corregirían"],
+      "Present Perfect": ["he corregido", "has corregido", "ha corregido", "hemos corregido", "habéis corregido", "han corregido"],
+      "Past Perfect": ["había corregido", "habías corregido", "había corregido", "habíamos corregido", "habíais corregido", "habían corregido"],
+      "Future Perfect": ["habré corregido", "habrás corregido", "habrá corregido", "habremos corregido", "habréis corregido", "habrán corregido"],
+      "Conditional Perfect": ["habría corregido", "habrías corregido", "habría corregido", "habríamos corregido", "habríais corregido", "habrían corregido"]
+    }
+  },
+  {
+    english: ["to say goodbye"],
+    spanish: "despedirse",
+    type: "irregular",
+    memoryTip: "Reflexive of despedir: me despido.",
+    conjugations: {
+      "Present": ["me despido", "te despides", "se despide", "nos despedimos", "os despedís", "se despiden"],
+      "Preterite": ["me despedí", "te despediste", "se despidió", "nos despedimos", "os despedisteis", "se despidieron"],
+      "Imperfect": ["me despedía", "te despedías", "se despedía", "nos despedíamos", "os despedíais", "se despedían"],
+      "Future": ["me despediré", "te despedirás", "se despedirá", "nos despediremos", "os despediréis", "se despedirán"],
+      "Conditional": ["me despediría", "te despedirías", "se despediría", "nos despediríamos", "os despediríais", "se despedirían"],
+      "Present Perfect": ["me he despedido", "te has despedido", "se ha despedido", "nos hemos despedido", "os habéis despedido", "se han despedido"],
+      "Past Perfect": ["me había despedido", "te habías despedido", "se había despedido", "nos habíamos despedido", "os habíais despedido", "se habían despedido"],
+      "Future Perfect": ["me habré despedido", "te habrás despedido", "se habrá despedido", "nos habremos despedido", "os habréis despedido", "se habrán despedido"],
+      "Conditional Perfect": ["me habría despedido", "te habrías despedido", "se habría despedido", "nos habríamos despedido", "os habríais despedido", "se habrían despedido"]
+    }
+  },
+  {
+    english: ["to get dressed"],
+    spanish: "vestirse",
+    type: "irregular",
+    memoryTip: "Reflexive of vestir: me visto.",
+    conjugations: {
+      "Present": ["me visto", "te vistes", "se viste", "nos vestimos", "os vestís", "se visten"],
+      "Preterite": ["me vestí", "te vestiste", "se vistió", "nos vestimos", "os vestisteis", "se vistieron"],
+      "Imperfect": ["me vestía", "te vestías", "se vestía", "nos vestíamos", "os vestíais", "se vestían"],
+      "Future": ["me vestiré", "te vestirás", "se vestirá", "nos vestiremos", "os vestiréis", "se vestirán"],
+      "Conditional": ["me vestiría", "te vestirías", "se vestiría", "nos vestiríamos", "os vestiríais", "se vestirían"],
+      "Present Perfect": ["me he vestido", "te has vestido", "se ha vestido", "nos hemos vestido", "os habéis vestido", "se han vestido"],
+      "Past Perfect": ["me había vestido", "te habías vestido", "se había vestido", "nos habíamos vestido", "os habíais vestido", "se habían vestido"],
+      "Future Perfect": ["me habré vestido", "te habrás vestido", "se habrá vestido", "nos habremos vestido", "os habréis vestido", "se habrán vestido"],
+      "Conditional Perfect": ["me habría vestido", "te habrías vestido", "se habría vestido", "nos habríamos vestido", "os habríais vestido", "se habrían vestido"]
+    }
+  },
+  {
+    english: ["to die"],
+    spanish: "morir",
+    type: "irregular",
+    memoryTip: "o→ue stem change in present; o→u in preterite; participle muerto.",
+    conjugations: {
+      "Present": ["muero", "mueres", "muere", "morimos", "morís", "mueren"],
+      "Preterite": ["morí", "moriste", "murió", "morimos", "moristeis", "murieron"],
+      "Imperfect": ["moría", "morías", "moría", "moríamos", "moríais", "morían"],
+      "Future": ["moriré", "morirás", "morirá", "moriremos", "moriréis", "morirán"],
+      "Conditional": ["moriría", "morirías", "moriría", "moriríamos", "moriríais", "morirían"],
+      "Present Perfect": ["he muerto", "has muerto", "ha muerto", "hemos muerto", "habéis muerto", "han muerto"],
+      "Past Perfect": ["había muerto", "habías muerto", "había muerto", "habíamos muerto", "habíais muerto", "habían muerto"],
+      "Future Perfect": ["habré muerto", "habrás muerto", "habrá muerto", "habremos muerto", "habréis muerto", "habrán muerto"],
+      "Conditional Perfect": ["habría muerto", "habrías muerto", "habría muerto", "habríamos muerto", "habríais muerto", "habrían muerto"]
+    }
+  },
+  {
+    english: ["to fall asleep"],
+    spanish: "dormirse",
+    type: "irregular",
+    memoryTip: "Reflexive of dormir: me duermo, me durmió.",
+    conjugations: {
+      "Present": ["me duermo", "te duermes", "se duerme", "nos dormimos", "os dormís", "se duermen"],
+      "Preterite": ["me dormí", "te dormiste", "se durmió", "nos dormimos", "os dormisteis", "se durmieron"],
+      "Imperfect": ["me dormía", "te dormías", "se dormía", "nos dormíamos", "os dormíais", "se dormían"],
+      "Future": ["me dormiré", "te dormirás", "se dormirá", "nos dormiremos", "os dormiréis", "se dormirán"],
+      "Conditional": ["me dormiría", "te dormirías", "se dormiría", "nos dormiríamos", "os dormiríais", "se dormirían"],
+      "Present Perfect": ["me he dormido", "te has dormido", "se ha dormido", "nos hemos dormido", "os habéis dormido", "se han dormido"],
+      "Past Perfect": ["me había dormido", "te habías dormido", "se había dormido", "nos habíamos dormido", "os habíais dormido", "se habían dormido"],
+      "Future Perfect": ["me habré dormido", "te habrás dormido", "se habrá dormido", "nos habremos dormido", "os habréis dormido", "se habrán dormido"],
+      "Conditional Perfect": ["me habría dormido", "te habrías dormido", "se habría dormido", "nos habríamos dormido", "os habríais dormido", "se habrían dormido"]
+    }
+  },
+  {
+    english: ["to include"],
+    spanish: "incluir",
+    type: "regular",
+    memoryTip: "-uir verb: y in most forms (incluyo, incluyó).",
+    conjugations: {
+      "Present": ["incluyo", "incluyes", "incluye", "incluimos", "incluís", "incluyen"],
+      "Preterite": ["incluí", "incluíste", "incluyó", "incluímos", "incluísteis", "incluyeron"],
+      "Imperfect": ["incluía", "incluías", "incluía", "incluíamos", "incluíais", "incluían"],
+      "Future": ["incluiré", "incluirás", "incluirá", "incluiremos", "incluiréis", "incluirán"],
+      "Conditional": ["incluiría", "incluirías", "incluiría", "incluiríamos", "incluiríais", "incluirían"],
+      "Present Perfect": ["he incluido", "has incluido", "ha incluido", "hemos incluido", "habéis incluido", "han incluido"],
+      "Past Perfect": ["había incluido", "habías incluido", "había incluido", "habíamos incluido", "habíais incluido", "habían incluido"],
+      "Future Perfect": ["habré incluido", "habrás incluido", "habrá incluido", "habremos incluido", "habréis incluido", "habrán incluido"],
+      "Conditional Perfect": ["habría incluido", "habrías incluido", "habría incluido", "habríamos incluido", "habríais incluido", "habrían incluido"]
+    }
+  },
+  {
+    english: ["to contribute"],
+    spanish: "contribuir",
+    type: "regular",
+    memoryTip: "-uir verb (contribuyo, contribuyó).",
+    conjugations: {
+      "Present": ["contribuyo", "contribuyes", "contribuye", "contribuimos", "contribuís", "contribuyen"],
+      "Preterite": ["contribuí", "contribuíste", "contribuyó", "contribuímos", "contribuísteis", "contribuyeron"],
+      "Imperfect": ["contribuía", "contribuías", "contribuía", "contribuíamos", "contribuíais", "contribuían"],
+      "Future": ["contribuiré", "contribuirás", "contribuirá", "contribuiremos", "contribuiréis", "contribuirán"],
+      "Conditional": ["contribuiría", "contribuirías", "contribuiría", "contribuiríamos", "contribuiríais", "contribuirían"],
+      "Present Perfect": ["he contribuido", "has contribuido", "ha contribuido", "hemos contribuido", "habéis contribuido", "han contribuido"],
+      "Past Perfect": ["había contribuido", "habías contribuido", "había contribuido", "habíamos contribuido", "habíais contribuido", "habían contribuido"],
+      "Future Perfect": ["habré contribuido", "habrás contribuido", "habrá contribuido", "habremos contribuido", "habréis contribuido", "habrán contribuido"],
+      "Conditional Perfect": ["habría contribuido", "habrías contribuido", "habría contribuido", "habríamos contribuido", "habríais contribuido", "habrían contribuido"]
+    }
+  },
+  {
+    english: ["to distribute"],
+    spanish: "distribuir",
+    type: "regular",
+    memoryTip: "-uir verb (distribuyo, distribuyó).",
+    conjugations: {
+      "Present": ["distribuyo", "distribuyes", "distribuye", "distribuimos", "distribuís", "distribuyen"],
+      "Preterite": ["distribuí", "distribuíste", "distribuyó", "distribuímos", "distribuísteis", "distribuyeron"],
+      "Imperfect": ["distribuía", "distribuías", "distribuía", "distribuíamos", "distribuíais", "distribuían"],
+      "Future": ["distribuiré", "distribuirás", "distribuirá", "distribuiremos", "distribuiréis", "distribuirán"],
+      "Conditional": ["distribuiría", "distribuirías", "distribuiría", "distribuiríamos", "distribuiríais", "distribuirían"],
+      "Present Perfect": ["he distribuido", "has distribuido", "ha distribuido", "hemos distribuido", "habéis distribuido", "han distribuido"],
+      "Past Perfect": ["había distribuido", "habías distribuido", "había distribuido", "habíamos distribuido", "habíais distribuido", "habían distribuido"],
+      "Future Perfect": ["habré distribuido", "habrás distribuido", "habrá distribuido", "habremos distribuido", "habréis distribuido", "habrán distribuido"],
+      "Conditional Perfect": ["habría distribuido", "habrías distribuido", "habría distribuido", "habríamos distribuido", "habríais distribuido", "habrían distribuido"]
+    }
+  },
+  {
+    english: ["to substitute", "to replace"],
+    spanish: "sustituir",
+    type: "regular",
+    memoryTip: "-uir verb (sustituyo, sustituyó).",
+    conjugations: {
+      "Present": ["sustituyo", "sustituyes", "sustituye", "sustituimos", "sustituís", "sustituyen"],
+      "Preterite": ["sustituí", "sustituíste", "sustituyó", "sustituímos", "sustituísteis", "sustituyeron"],
+      "Imperfect": ["sustituía", "sustituías", "sustituía", "sustituíamos", "sustituíais", "sustituían"],
+      "Future": ["sustituiré", "sustituirás", "sustituirá", "sustituiremos", "sustituiréis", "sustituirán"],
+      "Conditional": ["sustituiría", "sustituirías", "sustituiría", "sustituiríamos", "sustituiríais", "sustituirían"],
+      "Present Perfect": ["he sustituido", "has sustituido", "ha sustituido", "hemos sustituido", "habéis sustituido", "han sustituido"],
+      "Past Perfect": ["había sustituido", "habías sustituido", "había sustituido", "habíamos sustituido", "habíais sustituido", "habían sustituido"],
+      "Future Perfect": ["habré sustituido", "habrás sustituido", "habrá sustituido", "habremos sustituido", "habréis sustituido", "habrán sustituido"],
+      "Conditional Perfect": ["habría sustituido", "habrías sustituido", "habría sustituido", "habríamos sustituido", "habríais sustituido", "habrían sustituido"]
+    }
+  },
+  {
+    english: ["to constitute"],
+    spanish: "constituir",
+    type: "regular",
+    memoryTip: "-uir verb (constituyo, constituyó).",
+    conjugations: {
+      "Present": ["constituyo", "constituyes", "constituye", "constituimos", "constituís", "constituyen"],
+      "Preterite": ["constituí", "constituíste", "constituyó", "constituímos", "constituísteis", "constituyeron"],
+      "Imperfect": ["constituía", "constituías", "constituía", "constituíamos", "constituíais", "constituían"],
+      "Future": ["constituiré", "constituirás", "constituirá", "constituiremos", "constituiréis", "constituirán"],
+      "Conditional": ["constituiría", "constituirías", "constituiría", "constituiríamos", "constituiríais", "constituirían"],
+      "Present Perfect": ["he constituido", "has constituido", "ha constituido", "hemos constituido", "habéis constituido", "han constituido"],
+      "Past Perfect": ["había constituido", "habías constituido", "había constituido", "habíamos constituido", "habíais constituido", "habían constituido"],
+      "Future Perfect": ["habré constituido", "habrás constituido", "habrá constituido", "habremos constituido", "habréis constituido", "habrán constituido"],
+      "Conditional Perfect": ["habría constituido", "habrías constituido", "habría constituido", "habríamos constituido", "habríais constituido", "habrían constituido"]
+    }
+  },
+  {
+    english: ["to flee", "to escape"],
+    spanish: "huir",
+    type: "regular",
+    memoryTip: "-uir verb (huyo, huyó).",
+    conjugations: {
+      "Present": ["huyo", "huyes", "huye", "huimos", "huís", "huyen"],
+      "Preterite": ["huí", "huíste", "huyó", "huímos", "huísteis", "huyeron"],
+      "Imperfect": ["huía", "huías", "huía", "huíamos", "huíais", "huían"],
+      "Future": ["huiré", "huirás", "huirá", "huiremos", "huiréis", "huirán"],
+      "Conditional": ["huiría", "huirías", "huiría", "huiríamos", "huiríais", "huirían"],
+      "Present Perfect": ["he huido", "has huido", "ha huido", "hemos huido", "habéis huido", "han huido"],
+      "Past Perfect": ["había huido", "habías huido", "había huido", "habíamos huido", "habíais huido", "habían huido"],
+      "Future Perfect": ["habré huido", "habrás huido", "habrá huido", "habremos huido", "habréis huido", "habrán huido"],
+      "Conditional Perfect": ["habría huido", "habrías huido", "habría huido", "habríamos huido", "habríais huido", "habrían huido"]
+    }
+  },
+  {
+    english: ["to destroy"],
+    spanish: "destruir",
+    type: "regular",
+    memoryTip: "-uir verb (destruyo, destruyó).",
+    conjugations: {
+      "Present": ["destruyo", "destruyes", "destruye", "destruimos", "destruís", "destruyen"],
+      "Preterite": ["destruí", "destruíste", "destruyó", "destruímos", "destruísteis", "destruyeron"],
+      "Imperfect": ["destruía", "destruías", "destruía", "destruíamos", "destruíais", "destruían"],
+      "Future": ["destruiré", "destruirás", "destruirá", "destruiremos", "destruiréis", "destruirán"],
+      "Conditional": ["destruiría", "destruirías", "destruiría", "destruiríamos", "destruiríais", "destruirían"],
+      "Present Perfect": ["he destruido", "has destruido", "ha destruido", "hemos destruido", "habéis destruido", "han destruido"],
+      "Past Perfect": ["había destruido", "habías destruido", "había destruido", "habíamos destruido", "habíais destruido", "habían destruido"],
+      "Future Perfect": ["habré destruido", "habrás destruido", "habrá destruido", "habremos destruido", "habréis destruido", "habrán destruido"],
+      "Conditional Perfect": ["habría destruido", "habrías destruido", "habría destruido", "habríamos destruido", "habríais destruido", "habrían destruido"]
+    }
+  },
+  {
+    english: ["to provide"],
+    spanish: "proveer",
+    type: "regular",
+    memoryTip: "-eer verb like leer (proveo, proveyó, proveído).",
+    conjugations: {
+      "Present": ["proveo", "provees", "provee", "proveemos", "proveéis", "proveen"],
+      "Preterite": ["proveí", "proveíste", "proveyó", "proveímos", "proveísteis", "proveyeron"],
+      "Imperfect": ["proveía", "proveías", "proveía", "proveíamos", "proveíais", "proveían"],
+      "Future": ["proveeré", "proveerás", "proveerá", "proveeremos", "proveeréis", "proveerán"],
+      "Conditional": ["proveería", "proveerías", "proveería", "proveeríamos", "proveeríais", "proveerían"],
+      "Present Perfect": ["he proveído", "has proveído", "ha proveído", "hemos proveído", "habéis proveído", "han proveído"],
+      "Past Perfect": ["había proveído", "habías proveído", "había proveído", "habíamos proveído", "habíais proveído", "habían proveído"],
+      "Future Perfect": ["habré proveído", "habrás proveído", "habrá proveído", "habremos proveído", "habréis proveído", "habrán proveído"],
+      "Conditional Perfect": ["habría proveído", "habrías proveído", "habría proveído", "habríamos proveído", "habríais proveído", "habrían proveído"]
+    }
+  },
+  {
+    english: ["to possess", "to own"],
+    spanish: "poseer",
+    type: "regular",
+    memoryTip: "-eer verb like leer (poseo, poseyó, poseído).",
+    conjugations: {
+      "Present": ["poseo", "posees", "posee", "poseemos", "poseéis", "poseen"],
+      "Preterite": ["poseí", "poseíste", "poseyó", "poseímos", "poseísteis", "poseyeron"],
+      "Imperfect": ["poseía", "poseías", "poseía", "poseíamos", "poseíais", "poseían"],
+      "Future": ["poseeré", "poseerás", "poseerá", "poseeremos", "poseeréis", "poseerán"],
+      "Conditional": ["poseería", "poseerías", "poseería", "poseeríamos", "poseeríais", "poseerían"],
+      "Present Perfect": ["he poseído", "has poseído", "ha poseído", "hemos poseído", "habéis poseído", "han poseído"],
+      "Past Perfect": ["había poseído", "habías poseído", "había poseído", "habíamos poseído", "habíais poseído", "habían poseído"],
+      "Future Perfect": ["habré poseído", "habrás poseído", "habrá poseído", "habremos poseído", "habréis poseído", "habrán poseído"],
+      "Conditional Perfect": ["habría poseído", "habrías poseído", "habría poseído", "habríamos poseído", "habríais poseído", "habrían poseído"]
+    }
+  },
+  {
+    english: ["to reduce"],
+    spanish: "reducir",
+    type: "irregular",
+    memoryTip: "-ducir verb: duzco, -duje preterite (reduzco, reduje).",
+    conjugations: {
+      "Present": ["reduzco", "reduces", "reduce", "reducimos", "reducís", "reducen"],
+      "Preterite": ["reduje", "redujiste", "redujo", "redujimos", "redujisteis", "redujeron"],
+      "Imperfect": ["reducía", "reducías", "reducía", "reducíamos", "reducíais", "reducían"],
+      "Future": ["reduciré", "reducirás", "reducirá", "reduciremos", "reduciréis", "reducirán"],
+      "Conditional": ["reduciría", "reducirías", "reduciría", "reduciríamos", "reduciríais", "reducirían"],
+      "Present Perfect": ["he reducido", "has reducido", "ha reducido", "hemos reducido", "habéis reducido", "han reducido"],
+      "Past Perfect": ["había reducido", "habías reducido", "había reducido", "habíamos reducido", "habíais reducido", "habían reducido"],
+      "Future Perfect": ["habré reducido", "habrás reducido", "habrá reducido", "habremos reducido", "habréis reducido", "habrán reducido"],
+      "Conditional Perfect": ["habría reducido", "habrías reducido", "habría reducido", "habríamos reducido", "habríais reducido", "habrían reducido"]
+    }
+  },
+  {
+    english: ["to produce"],
+    spanish: "producir",
+    type: "irregular",
+    memoryTip: "-ducir verb (produzco, produje).",
+    conjugations: {
+      "Present": ["produzco", "produces", "produce", "producimos", "producís", "producen"],
+      "Preterite": ["produje", "produjiste", "produjo", "produjimos", "produjisteis", "produjeron"],
+      "Imperfect": ["producía", "producías", "producía", "producíamos", "producíais", "producían"],
+      "Future": ["produciré", "producirás", "producirá", "produciremos", "produciréis", "producirán"],
+      "Conditional": ["produciría", "producirías", "produciría", "produciríamos", "produciríais", "producirían"],
+      "Present Perfect": ["he producido", "has producido", "ha producido", "hemos producido", "habéis producido", "han producido"],
+      "Past Perfect": ["había producido", "habías producido", "había producido", "habíamos producido", "habíais producido", "habían producido"],
+      "Future Perfect": ["habré producido", "habrás producido", "habrá producido", "habremos producido", "habréis producido", "habrán producido"],
+      "Conditional Perfect": ["habría producido", "habrías producido", "habría producido", "habríamos producido", "habríais producido", "habrían producido"]
+    }
+  },
+  {
+    english: ["to introduce"],
+    spanish: "introducir",
+    type: "irregular",
+    memoryTip: "-ducir verb (introduzco, introduje).",
+    conjugations: {
+      "Present": ["introduzco", "introduces", "introduce", "introducimos", "introducís", "introducen"],
+      "Preterite": ["introduje", "introdujiste", "introdujo", "introdujimos", "introdujisteis", "introdujeron"],
+      "Imperfect": ["introducía", "introducías", "introducía", "introducíamos", "introducíais", "introducían"],
+      "Future": ["introduciré", "introducirás", "introducirá", "introduciremos", "introduciréis", "introducirán"],
+      "Conditional": ["introduciría", "introducirías", "introduciría", "introduciríamos", "introduciríais", "introducirían"],
+      "Present Perfect": ["he introducido", "has introducido", "ha introducido", "hemos introducido", "habéis introducido", "han introducido"],
+      "Past Perfect": ["había introducido", "habías introducido", "había introducido", "habíamos introducido", "habíais introducido", "habían introducido"],
+      "Future Perfect": ["habré introducido", "habrás introducido", "habrá introducido", "habremos introducido", "habréis introducido", "habrán introducido"],
+      "Conditional Perfect": ["habría introducido", "habrías introducido", "habría introducido", "habríamos introducido", "habríais introducido", "habrían introducido"]
+    }
+  },
+  {
+    english: ["to deduce"],
+    spanish: "deducir",
+    type: "irregular",
+    memoryTip: "-ducir verb (deduzco, deduje).",
+    conjugations: {
+      "Present": ["deduzco", "deduces", "deduce", "deducimos", "deducís", "deducen"],
+      "Preterite": ["deduje", "dedujiste", "dedujo", "dedujimos", "dedujisteis", "dedujeron"],
+      "Imperfect": ["deducía", "deducías", "deducía", "deducíamos", "deducíais", "deducían"],
+      "Future": ["deduciré", "deducirás", "deducirá", "deduciremos", "deduciréis", "deducirán"],
+      "Conditional": ["deduciría", "deducirías", "deduciría", "deduciríamos", "deduciríais", "deducirían"],
+      "Present Perfect": ["he deducido", "has deducido", "ha deducido", "hemos deducido", "habéis deducido", "han deducido"],
+      "Past Perfect": ["había deducido", "habías deducido", "había deducido", "habíamos deducido", "habíais deducido", "habían deducido"],
+      "Future Perfect": ["habré deducido", "habrás deducido", "habrá deducido", "habremos deducido", "habréis deducido", "habrán deducido"],
+      "Conditional Perfect": ["habría deducido", "habrías deducido", "habría deducido", "habríamos deducido", "habríais deducido", "habrían deducido"]
+    }
+  },
+  {
+    english: ["to induce"],
+    spanish: "inducir",
+    type: "irregular",
+    memoryTip: "-ducir verb (induzco, induje).",
+    conjugations: {
+      "Present": ["induzco", "induces", "induce", "inducimos", "inducís", "inducen"],
+      "Preterite": ["induje", "indujiste", "indujo", "indujimos", "indujisteis", "indujeron"],
+      "Imperfect": ["inducía", "inducías", "inducía", "inducíamos", "inducíais", "inducían"],
+      "Future": ["induciré", "inducirás", "inducirá", "induciremos", "induciréis", "inducirán"],
+      "Conditional": ["induciría", "inducirías", "induciría", "induciríamos", "induciríais", "inducirían"],
+      "Present Perfect": ["he inducido", "has inducido", "ha inducido", "hemos inducido", "habéis inducido", "han inducido"],
+      "Past Perfect": ["había inducido", "habías inducido", "había inducido", "habíamos inducido", "habíais inducido", "habían inducido"],
+      "Future Perfect": ["habré inducido", "habrás inducido", "habrá inducido", "habremos inducido", "habréis inducido", "habrán inducido"],
+      "Conditional Perfect": ["habría inducido", "habrías inducido", "habría inducido", "habríamos inducido", "habríais inducido", "habrían inducido"]
+    }
+  },
+  {
+    english: ["to seduce"],
+    spanish: "seducir",
+    type: "irregular",
+    memoryTip: "-ducir verb (seduzco, seduje).",
+    conjugations: {
+      "Present": ["seduzco", "seduces", "seduce", "seducimos", "seducís", "seducen"],
+      "Preterite": ["seduje", "sedujiste", "sedujo", "sedujimos", "sedujisteis", "sedujeron"],
+      "Imperfect": ["seducía", "seducías", "seducía", "seducíamos", "seducíais", "seducían"],
+      "Future": ["seduciré", "seducirás", "seducirá", "seduciremos", "seduciréis", "seducirán"],
+      "Conditional": ["seduciría", "seducirías", "seduciría", "seduciríamos", "seduciríais", "seducirían"],
+      "Present Perfect": ["he seducido", "has seducido", "ha seducido", "hemos seducido", "habéis seducido", "han seducido"],
+      "Past Perfect": ["había seducido", "habías seducido", "había seducido", "habíamos seducido", "habíais seducido", "habían seducido"],
+      "Future Perfect": ["habré seducido", "habrás seducido", "habrá seducido", "habremos seducido", "habréis seducido", "habrán seducido"],
+      "Conditional Perfect": ["habría seducido", "habrías seducido", "habría seducido", "habríamos seducido", "habríais seducido", "habrían seducido"]
+    }
+  },
+  {
+    english: ["to offer"],
+    spanish: "ofrecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (ofrezco).",
+    conjugations: {
+      "Present": ["ofrezco", "ofreces", "ofrece", "ofrecemos", "ofrecéis", "ofrecen"],
+      "Preterite": ["ofrecí", "ofreciste", "ofreció", "ofrecimos", "ofrecisteis", "ofrecieron"],
+      "Imperfect": ["ofrecía", "ofrecías", "ofrecía", "ofrecíamos", "ofrecíais", "ofrecían"],
+      "Future": ["ofreceré", "ofrecerás", "ofrecerá", "ofreceremos", "ofreceréis", "ofrecerán"],
+      "Conditional": ["ofrecería", "ofrecerías", "ofrecería", "ofreceríamos", "ofreceríais", "ofrecerían"],
+      "Present Perfect": ["he ofrecido", "has ofrecido", "ha ofrecido", "hemos ofrecido", "habéis ofrecido", "han ofrecido"],
+      "Past Perfect": ["había ofrecido", "habías ofrecido", "había ofrecido", "habíamos ofrecido", "habíais ofrecido", "habían ofrecido"],
+      "Future Perfect": ["habré ofrecido", "habrás ofrecido", "habrá ofrecido", "habremos ofrecido", "habréis ofrecido", "habrán ofrecido"],
+      "Conditional Perfect": ["habría ofrecido", "habrías ofrecido", "habría ofrecido", "habríamos ofrecido", "habríais ofrecido", "habrían ofrecido"]
+    }
+  },
+  {
+    english: ["to establish", "to set"],
+    spanish: "establecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (establezco).",
+    conjugations: {
+      "Present": ["establezco", "estableces", "establece", "establecemos", "establecéis", "establecen"],
+      "Preterite": ["establecí", "estableciste", "estableció", "establecimos", "establecisteis", "establecieron"],
+      "Imperfect": ["establecía", "establecías", "establecía", "establecíamos", "establecíais", "establecían"],
+      "Future": ["estableceré", "establecerás", "establecerá", "estableceremos", "estableceréis", "establecerán"],
+      "Conditional": ["establecería", "establecerías", "establecería", "estableceríamos", "estableceríais", "establecerían"],
+      "Present Perfect": ["he establecido", "has establecido", "ha establecido", "hemos establecido", "habéis establecido", "han establecido"],
+      "Past Perfect": ["había establecido", "habías establecido", "había establecido", "habíamos establecido", "habíais establecido", "habían establecido"],
+      "Future Perfect": ["habré establecido", "habrás establecido", "habrá establecido", "habremos establecido", "habréis establecido", "habrán establecido"],
+      "Conditional Perfect": ["habría establecido", "habrías establecido", "habría establecido", "habríamos establecido", "habríais establecido", "habrían establecido"]
+    }
+  },
+  {
+    english: ["to obey"],
+    spanish: "obedecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (obedezco).",
+    conjugations: {
+      "Present": ["obedezco", "obedeces", "obedece", "obedecemos", "obedecéis", "obedecen"],
+      "Preterite": ["obedecí", "obedeciste", "obedeció", "obedecimos", "obedecisteis", "obedecieron"],
+      "Imperfect": ["obedecía", "obedecías", "obedecía", "obedecíamos", "obedecíais", "obedecían"],
+      "Future": ["obedeceré", "obedecerás", "obedecerá", "obedeceremos", "obedeceréis", "obedecerán"],
+      "Conditional": ["obedecería", "obedecerías", "obedecería", "obedeceríamos", "obedeceríais", "obedecerían"],
+      "Present Perfect": ["he obedecido", "has obedecido", "ha obedecido", "hemos obedecido", "habéis obedecido", "han obedecido"],
+      "Past Perfect": ["había obedecido", "habías obedecido", "había obedecido", "habíamos obedecido", "habíais obedecido", "habían obedecido"],
+      "Future Perfect": ["habré obedecido", "habrás obedecido", "habrá obedecido", "habremos obedecido", "habréis obedecido", "habrán obedecido"],
+      "Conditional Perfect": ["habría obedecido", "habrías obedecido", "habría obedecido", "habríamos obedecido", "habríais obedecido", "habrían obedecido"]
+    }
+  },
+  {
+    english: ["to thank"],
+    spanish: "agradecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (agradezco).",
+    conjugations: {
+      "Present": ["agradezco", "agradeces", "agradece", "agradecemos", "agradecéis", "agradecen"],
+      "Preterite": ["agradecí", "agradeciste", "agradeció", "agradecimos", "agradecisteis", "agradecieron"],
+      "Imperfect": ["agradecía", "agradecías", "agradecía", "agradecíamos", "agradecíais", "agradecían"],
+      "Future": ["agradeceré", "agradecerás", "agradecerá", "agradeceremos", "agradeceréis", "agradecerán"],
+      "Conditional": ["agradecería", "agradecerías", "agradecería", "agradeceríamos", "agradeceríais", "agradecerían"],
+      "Present Perfect": ["he agradecido", "has agradecido", "ha agradecido", "hemos agradecido", "habéis agradecido", "han agradecido"],
+      "Past Perfect": ["había agradecido", "habías agradecido", "había agradecido", "habíamos agradecido", "habíais agradecido", "habían agradecido"],
+      "Future Perfect": ["habré agradecido", "habrás agradecido", "habrá agradecido", "habremos agradecido", "habréis agradecido", "habrán agradecido"],
+      "Conditional Perfect": ["habría agradecido", "habrías agradecido", "habría agradecido", "habríamos agradecido", "habríais agradecido", "habrían agradecido"]
+    }
+  },
+  {
+    english: ["to appear"],
+    spanish: "aparecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (aparezco).",
+    conjugations: {
+      "Present": ["aparezco", "apareces", "aparece", "aparecemos", "aparecéis", "aparecen"],
+      "Preterite": ["aparecí", "apareciste", "apareció", "aparecimos", "aparecisteis", "aparecieron"],
+      "Imperfect": ["aparecía", "aparecías", "aparecía", "aparecíamos", "aparecíais", "aparecían"],
+      "Future": ["apareceré", "aparecerás", "aparecerá", "apareceremos", "apareceréis", "aparecerán"],
+      "Conditional": ["aparecería", "aparecerías", "aparecería", "apareceríamos", "apareceríais", "aparecerían"],
+      "Present Perfect": ["he aparecido", "has aparecido", "ha aparecido", "hemos aparecido", "habéis aparecido", "han aparecido"],
+      "Past Perfect": ["había aparecido", "habías aparecido", "había aparecido", "habíamos aparecido", "habíais aparecido", "habían aparecido"],
+      "Future Perfect": ["habré aparecido", "habrás aparecido", "habrá aparecido", "habremos aparecido", "habréis aparecido", "habrán aparecido"],
+      "Conditional Perfect": ["habría aparecido", "habrías aparecido", "habría aparecido", "habríamos aparecido", "habríais aparecido", "habrían aparecido"]
+    }
+  },
+  {
+    english: ["to lack"],
+    spanish: "carecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (carezco).",
+    conjugations: {
+      "Present": ["carezco", "careces", "carece", "carecemos", "carecéis", "carecen"],
+      "Preterite": ["carecí", "careciste", "careció", "carecimos", "carecisteis", "carecieron"],
+      "Imperfect": ["carecía", "carecías", "carecía", "carecíamos", "carecíais", "carecían"],
+      "Future": ["careceré", "carecerás", "carecerá", "careceremos", "careceréis", "carecerán"],
+      "Conditional": ["carecería", "carecerías", "carecería", "careceríamos", "careceríais", "carecerían"],
+      "Present Perfect": ["he carecido", "has carecido", "ha carecido", "hemos carecido", "habéis carecido", "han carecido"],
+      "Past Perfect": ["había carecido", "habías carecido", "había carecido", "habíamos carecido", "habíais carecido", "habían carecido"],
+      "Future Perfect": ["habré carecido", "habrás carecido", "habrá carecido", "habremos carecido", "habréis carecido", "habrán carecido"],
+      "Conditional Perfect": ["habría carecido", "habrías carecido", "habría carecido", "habríamos carecido", "habríais carecido", "habrían carecido"]
+    }
+  },
+  {
+    english: ["to remain", "to stay"],
+    spanish: "permanecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (permanezco).",
+    conjugations: {
+      "Present": ["permanezco", "permaneces", "permanece", "permanecemos", "permanecéis", "permanecen"],
+      "Preterite": ["permanecí", "permaneciste", "permaneció", "permanecimos", "permanecisteis", "permanecieron"],
+      "Imperfect": ["permanecía", "permanecías", "permanecía", "permanecíamos", "permanecíais", "permanecían"],
+      "Future": ["permaneceré", "permanecerás", "permanecerá", "permaneceremos", "permaneceréis", "permanecerán"],
+      "Conditional": ["permanecería", "permanecerías", "permanecería", "permaneceríamos", "permaneceríais", "permanecerían"],
+      "Present Perfect": ["he permanecido", "has permanecido", "ha permanecido", "hemos permanecido", "habéis permanecido", "han permanecido"],
+      "Past Perfect": ["había permanecido", "habías permanecido", "había permanecido", "habíamos permanecido", "habíais permanecido", "habían permanecido"],
+      "Future Perfect": ["habré permanecido", "habrás permanecido", "habrá permanecido", "habremos permanecido", "habréis permanecido", "habrán permanecido"],
+      "Conditional Perfect": ["habría permanecido", "habrías permanecido", "habría permanecido", "habríamos permanecido", "habríais permanecido", "habrían permanecido"]
+    }
+  },
+  {
+    english: ["to belong"],
+    spanish: "pertenecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (pertenezco).",
+    conjugations: {
+      "Present": ["pertenezco", "perteneces", "pertenece", "pertenecemos", "pertenecéis", "pertenecen"],
+      "Preterite": ["pertenecí", "perteneciste", "perteneció", "pertenecimos", "pertenecisteis", "pertenecieron"],
+      "Imperfect": ["pertenecía", "pertenecías", "pertenecía", "pertenecíamos", "pertenecíais", "pertenecían"],
+      "Future": ["perteneceré", "pertenecerás", "pertenecerá", "perteneceremos", "perteneceréis", "pertenecerán"],
+      "Conditional": ["pertenecería", "pertenecerías", "pertenecería", "perteneceríamos", "perteneceríais", "pertenecerían"],
+      "Present Perfect": ["he pertenecido", "has pertenecido", "ha pertenecido", "hemos pertenecido", "habéis pertenecido", "han pertenecido"],
+      "Past Perfect": ["había pertenecido", "habías pertenecido", "había pertenecido", "habíamos pertenecido", "habíais pertenecido", "habían pertenecido"],
+      "Future Perfect": ["habré pertenecido", "habrás pertenecido", "habrá pertenecido", "habremos pertenecido", "habréis pertenecido", "habrán pertenecido"],
+      "Conditional Perfect": ["habría pertenecido", "habrías pertenecido", "habría pertenecido", "habríamos pertenecido", "habríais pertenecido", "habrían pertenecido"]
+    }
+  },
+  {
+    english: ["to grow old"],
+    spanish: "envejecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (envejezco).",
+    conjugations: {
+      "Present": ["envejezco", "envejeces", "envejece", "envejecemos", "envejecéis", "envejecen"],
+      "Preterite": ["envejecí", "envejeciste", "envejeció", "envejecimos", "envejecisteis", "envejecieron"],
+      "Imperfect": ["envejecía", "envejecías", "envejecía", "envejecíamos", "envejecíais", "envejecían"],
+      "Future": ["envejeceré", "envejecerás", "envejecerá", "envejeceremos", "envejeceréis", "envejecerán"],
+      "Conditional": ["envejecería", "envejecerías", "envejecería", "envejeceríamos", "envejeceríais", "envejecerían"],
+      "Present Perfect": ["he envejecido", "has envejecido", "ha envejecido", "hemos envejecido", "habéis envejecido", "han envejecido"],
+      "Past Perfect": ["había envejecido", "habías envejecido", "había envejecido", "habíamos envejecido", "habíais envejecido", "habían envejecido"],
+      "Future Perfect": ["habré envejecido", "habrás envejecido", "habrá envejecido", "habremos envejecido", "habréis envejecido", "habrán envejecido"],
+      "Conditional Perfect": ["habría envejecido", "habrías envejecido", "habría envejecido", "habríamos envejecido", "habríais envejecido", "habrían envejecido"]
+    }
+  },
+  {
+    english: ["to suffer"],
+    spanish: "padecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (padezco).",
+    conjugations: {
+      "Present": ["padezco", "padeces", "padece", "padecemos", "padecéis", "padecen"],
+      "Preterite": ["padecí", "padeciste", "padeció", "padecimos", "padecisteis", "padecieron"],
+      "Imperfect": ["padecía", "padecías", "padecía", "padecíamos", "padecíais", "padecían"],
+      "Future": ["padeceré", "padecerás", "padecerá", "padeceremos", "padeceréis", "padecerán"],
+      "Conditional": ["padecería", "padecerías", "padecería", "padeceríamos", "padeceríais", "padecerían"],
+      "Present Perfect": ["he padecido", "has padecido", "ha padecido", "hemos padecido", "habéis padecido", "han padecido"],
+      "Past Perfect": ["había padecido", "habías padecido", "había padecido", "habíamos padecido", "habíais padecido", "habían padecido"],
+      "Future Perfect": ["habré padecido", "habrás padecido", "habrá padecido", "habremos padecido", "habréis padecido", "habrán padecido"],
+      "Conditional Perfect": ["habría padecido", "habrías padecido", "habría padecido", "habríamos padecido", "habríais padecido", "habrían padecido"]
+    }
+  },
+  {
+    english: ["to recognize", "to acknowledge"],
+    spanish: "reconocer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (reconozco).",
+    conjugations: {
+      "Present": ["reconozco", "reconoces", "reconoce", "reconocemos", "reconocéis", "reconocen"],
+      "Preterite": ["reconocí", "reconociste", "reconoció", "reconocimos", "reconocisteis", "reconocieron"],
+      "Imperfect": ["reconocía", "reconocías", "reconocía", "reconocíamos", "reconocíais", "reconocían"],
+      "Future": ["reconoceré", "reconocerás", "reconocerá", "reconoceremos", "reconoceréis", "reconocerán"],
+      "Conditional": ["reconocería", "reconocerías", "reconocería", "reconoceríamos", "reconoceríais", "reconocerían"],
+      "Present Perfect": ["he reconocido", "has reconocido", "ha reconocido", "hemos reconocido", "habéis reconocido", "han reconocido"],
+      "Past Perfect": ["había reconocido", "habías reconocido", "había reconocido", "habíamos reconocido", "habíais reconocido", "habían reconocido"],
+      "Future Perfect": ["habré reconocido", "habrás reconocido", "habrá reconocido", "habremos reconocido", "habréis reconocido", "habrán reconocido"],
+      "Conditional Perfect": ["habría reconocido", "habrías reconocido", "habría reconocido", "habríamos reconocido", "habríais reconocido", "habrían reconocido"]
+    }
+  },
+  {
+    english: ["to get dark"],
+    spanish: "oscurecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (oscurezco).",
+    conjugations: {
+      "Present": ["oscurezco", "oscureces", "oscurece", "oscurecemos", "oscurecéis", "oscurecen"],
+      "Preterite": ["oscurecí", "oscureciste", "oscureció", "oscurecimos", "oscurecisteis", "oscurecieron"],
+      "Imperfect": ["oscurecía", "oscurecías", "oscurecía", "oscurecíamos", "oscurecíais", "oscurecían"],
+      "Future": ["oscureceré", "oscurecerás", "oscurecerá", "oscureceremos", "oscureceréis", "oscurecerán"],
+      "Conditional": ["oscurecería", "oscurecerías", "oscurecería", "oscureceríamos", "oscureceríais", "oscurecerían"],
+      "Present Perfect": ["he oscurecido", "has oscurecido", "ha oscurecido", "hemos oscurecido", "habéis oscurecido", "han oscurecido"],
+      "Past Perfect": ["había oscurecido", "habías oscurecido", "había oscurecido", "habíamos oscurecido", "habíais oscurecido", "habían oscurecido"],
+      "Future Perfect": ["habré oscurecido", "habrás oscurecido", "habrá oscurecido", "habremos oscurecido", "habréis oscurecido", "habrán oscurecido"],
+      "Conditional Perfect": ["habría oscurecido", "habrías oscurecido", "habría oscurecido", "habríamos oscurecido", "habríais oscurecido", "habrían oscurecido"]
+    }
+  },
+  {
+    english: ["to favor", "to help"],
+    spanish: "favorecer",
+    type: "irregular",
+    memoryTip: "-cer verb: zco in yo (favorezco).",
+    conjugations: {
+      "Present": ["favorezco", "favoreces", "favorece", "favorecemos", "favorecéis", "favorecen"],
+      "Preterite": ["favorecí", "favoreciste", "favoreció", "favorecimos", "favorecisteis", "favorecieron"],
+      "Imperfect": ["favorecía", "favorecías", "favorecía", "favorecíamos", "favorecíais", "favorecían"],
+      "Future": ["favoreceré", "favorecerás", "favorecerá", "favoreceremos", "favoreceréis", "favorecerán"],
+      "Conditional": ["favorecería", "favorecerías", "favorecería", "favoreceríamos", "favoreceríais", "favorecerían"],
+      "Present Perfect": ["he favorecido", "has favorecido", "ha favorecido", "hemos favorecido", "habéis favorecido", "han favorecido"],
+      "Past Perfect": ["había favorecido", "habías favorecido", "había favorecido", "habíamos favorecido", "habíais favorecido", "habían favorecido"],
+      "Future Perfect": ["habré favorecido", "habrás favorecido", "habrá favorecido", "habremos favorecido", "habréis favorecido", "habrán favorecido"],
+      "Conditional Perfect": ["habría favorecido", "habrías favorecido", "habría favorecido", "habríamos favorecido", "habríais favorecido", "habrían favorecido"]
+    }
+  },
+  {
+    english: ["to exercise", "to practice"],
+    spanish: "ejercer",
+    type: "irregular",
+    memoryTip: "-cer verb: zo in yo (ejerzo).",
+    conjugations: {
+      "Present": ["ejerzo", "ejerces", "ejerce", "ejercemos", "ejercéis", "ejercen"],
+      "Preterite": ["ejercí", "ejerciste", "ejerció", "ejercimos", "ejercisteis", "ejercieron"],
+      "Imperfect": ["ejercía", "ejercías", "ejercía", "ejercíamos", "ejercíais", "ejercían"],
+      "Future": ["ejerceré", "ejercerás", "ejercerá", "ejerceremos", "ejerceréis", "ejercerán"],
+      "Conditional": ["ejercería", "ejercerías", "ejercería", "ejerceríamos", "ejerceríais", "ejercerían"],
+      "Present Perfect": ["he ejercido", "has ejercido", "ha ejercido", "hemos ejercido", "habéis ejercido", "han ejercido"],
+      "Past Perfect": ["había ejercido", "habías ejercido", "había ejercido", "habíamos ejercido", "habíais ejercido", "habían ejercido"],
+      "Future Perfect": ["habré ejercido", "habrás ejercido", "habrá ejercido", "habremos ejercido", "habréis ejercido", "habrán ejercido"],
+      "Conditional Perfect": ["habría ejercido", "habrías ejercido", "habría ejercido", "habríamos ejercido", "habríais ejercido", "habrían ejercido"]
+    }
+  },
+  {
+    english: ["to defeat", "to win"],
+    spanish: "vencer",
+    type: "irregular",
+    memoryTip: "-cer verb: zo in yo (venzo).",
+    conjugations: {
+      "Present": ["venzo", "vences", "vence", "vencemos", "vencéis", "vencen"],
+      "Preterite": ["vencí", "venciste", "venció", "vencimos", "vencisteis", "vencieron"],
+      "Imperfect": ["vencía", "vencías", "vencía", "vencíamos", "vencíais", "vencían"],
+      "Future": ["venceré", "vencerás", "vencerá", "venceremos", "venceréis", "vencerán"],
+      "Conditional": ["vencería", "vencerías", "vencería", "venceríamos", "venceríais", "vencerían"],
+      "Present Perfect": ["he vencido", "has vencido", "ha vencido", "hemos vencido", "habéis vencido", "han vencido"],
+      "Past Perfect": ["había vencido", "habías vencido", "había vencido", "habíamos vencido", "habíais vencido", "habían vencido"],
+      "Future Perfect": ["habré vencido", "habrás vencido", "habrá vencido", "habremos vencido", "habréis vencido", "habrán vencido"],
+      "Conditional Perfect": ["habría vencido", "habrías vencido", "habría vencido", "habríamos vencido", "habríais vencido", "habrían vencido"]
+    }
+  },
+  {
+    english: ["to protect"],
+    spanish: "proteger",
+    type: "irregular",
+    memoryTip: "g→j before o (protejo).",
+    conjugations: {
+      "Present": ["protejo", "proteges", "protege", "protegemos", "protegéis", "protegen"],
+      "Preterite": ["protegí", "protegiste", "protegió", "protegimos", "protegisteis", "protegieron"],
+      "Imperfect": ["protegía", "protegías", "protegía", "protegíamos", "protegíais", "protegían"],
+      "Future": ["protegeré", "protegerás", "protegerá", "protegeremos", "protegeréis", "protegerán"],
+      "Conditional": ["protegería", "protegerías", "protegería", "protegeríamos", "protegeríais", "protegerían"],
+      "Present Perfect": ["he protegido", "has protegido", "ha protegido", "hemos protegido", "habéis protegido", "han protegido"],
+      "Past Perfect": ["había protegido", "habías protegido", "había protegido", "habíamos protegido", "habíais protegido", "habían protegido"],
+      "Future Perfect": ["habré protegido", "habrás protegido", "habrá protegido", "habremos protegido", "habréis protegido", "habrán protegido"],
+      "Conditional Perfect": ["habría protegido", "habrías protegido", "habría protegido", "habríamos protegido", "habríais protegido", "habrían protegido"]
+    }
+  },
+  {
+    english: ["to pick up", "to collect"],
+    spanish: "recoger",
+    type: "irregular",
+    memoryTip: "g→j before o (recojo).",
+    conjugations: {
+      "Present": ["recojo", "recoges", "recoge", "recogemos", "recogéis", "recogen"],
+      "Preterite": ["recogí", "recogiste", "recogió", "recogimos", "recogisteis", "recogieron"],
+      "Imperfect": ["recogía", "recogías", "recogía", "recogíamos", "recogíais", "recogían"],
+      "Future": ["recogeré", "recogerás", "recogerá", "recogeremos", "recogeréis", "recogerán"],
+      "Conditional": ["recogería", "recogerías", "recogería", "recogeríamos", "recogeríais", "recogerían"],
+      "Present Perfect": ["he recogido", "has recogido", "ha recogido", "hemos recogido", "habéis recogido", "han recogido"],
+      "Past Perfect": ["había recogido", "habías recogido", "había recogido", "habíamos recogido", "habíais recogido", "habían recogido"],
+      "Future Perfect": ["habré recogido", "habrás recogido", "habrá recogido", "habremos recogido", "habréis recogido", "habrán recogido"],
+      "Conditional Perfect": ["habría recogido", "habrías recogido", "habría recogido", "habríamos recogido", "habríais recogido", "habrían recogido"]
+    }
+  },
+  {
+    english: ["to choose"],
+    spanish: "escoger",
+    type: "irregular",
+    memoryTip: "g→j before o (escojo).",
+    conjugations: {
+      "Present": ["escojo", "escoges", "escoge", "escogemos", "escogéis", "escogen"],
+      "Preterite": ["escogí", "escogiste", "escogió", "escogimos", "escogisteis", "escogieron"],
+      "Imperfect": ["escogía", "escogías", "escogía", "escogíamos", "escogíais", "escogían"],
+      "Future": ["escogeré", "escogerás", "escogerá", "escogeremos", "escogeréis", "escogerán"],
+      "Conditional": ["escogería", "escogerías", "escogería", "escogeríamos", "escogeríais", "escogerían"],
+      "Present Perfect": ["he escogido", "has escogido", "ha escogido", "hemos escogido", "habéis escogido", "han escogido"],
+      "Past Perfect": ["había escogido", "habías escogido", "había escogido", "habíamos escogido", "habíais escogido", "habían escogido"],
+      "Future Perfect": ["habré escogido", "habrás escogido", "habrá escogido", "habremos escogido", "habréis escogido", "habrán escogido"],
+      "Conditional Perfect": ["habría escogido", "habrías escogido", "habría escogido", "habríamos escogido", "habríais escogido", "habrían escogido"]
+    }
+  },
+  {
+    english: ["to take", "to catch"],
+    spanish: "coger",
+    type: "irregular",
+    memoryTip: "g→j before o (cojo).",
+    conjugations: {
+      "Present": ["cojo", "coges", "coge", "cogemos", "cogéis", "cogen"],
+      "Preterite": ["cogí", "cogiste", "cogió", "cogimos", "cogisteis", "cogieron"],
+      "Imperfect": ["cogía", "cogías", "cogía", "cogíamos", "cogíais", "cogían"],
+      "Future": ["cogeré", "cogerás", "cogerá", "cogeremos", "cogeréis", "cogerán"],
+      "Conditional": ["cogería", "cogerías", "cogería", "cogeríamos", "cogeríais", "cogerían"],
+      "Present Perfect": ["he cogido", "has cogido", "ha cogido", "hemos cogido", "habéis cogido", "han cogido"],
+      "Past Perfect": ["había cogido", "habías cogido", "había cogido", "habíamos cogido", "habíais cogido", "habían cogido"],
+      "Future Perfect": ["habré cogido", "habrás cogido", "habrá cogido", "habremos cogido", "habréis cogido", "habrán cogido"],
+      "Conditional Perfect": ["habría cogido", "habrías cogido", "habría cogido", "habríamos cogido", "habríais cogido", "habrían cogido"]
+    }
+  },
+  {
+    english: ["to arise", "to emerge"],
+    spanish: "surgir",
+    type: "irregular",
+    memoryTip: "g→j before o (surjo).",
+    conjugations: {
+      "Present": ["surjo", "surges", "surge", "surgimos", "surgís", "surgen"],
+      "Preterite": ["surgí", "surgiste", "surgió", "surgimos", "surgisteis", "surgieron"],
+      "Imperfect": ["surgía", "surgías", "surgía", "surgíamos", "surgíais", "surgían"],
+      "Future": ["surgiré", "surgirás", "surgirá", "surgiremos", "surgiréis", "surgirán"],
+      "Conditional": ["surgiría", "surgirías", "surgiría", "surgiríamos", "surgiríais", "surgirían"],
+      "Present Perfect": ["he surgido", "has surgido", "ha surgido", "hemos surgido", "habéis surgido", "han surgido"],
+      "Past Perfect": ["había surgido", "habías surgido", "había surgido", "habíamos surgido", "habíais surgido", "habían surgido"],
+      "Future Perfect": ["habré surgido", "habrás surgido", "habrá surgido", "habremos surgido", "habréis surgido", "habrán surgido"],
+      "Conditional Perfect": ["habría surgido", "habrías surgido", "habría surgido", "habríamos surgido", "habríais surgido", "habrían surgido"]
+    }
+  },
+  {
+    english: ["to afflict", "to distress"],
+    spanish: "afligir",
+    type: "irregular",
+    memoryTip: "g→j before o (aflijo).",
+    conjugations: {
+      "Present": ["aflijo", "afliges", "aflige", "afligimos", "afligís", "afligen"],
+      "Preterite": ["afligí", "afligiste", "afligió", "afligimos", "afligisteis", "afligieron"],
+      "Imperfect": ["afligía", "afligías", "afligía", "afligíamos", "afligíais", "afligían"],
+      "Future": ["afligiré", "afligirás", "afligirá", "afligiremos", "afligiréis", "afligirán"],
+      "Conditional": ["afligiría", "afligirías", "afligiría", "afligiríamos", "afligiríais", "afligirían"],
+      "Present Perfect": ["he afligido", "has afligido", "ha afligido", "hemos afligido", "habéis afligido", "han afligido"],
+      "Past Perfect": ["había afligido", "habías afligido", "había afligido", "habíamos afligido", "habíais afligido", "habían afligido"],
+      "Future Perfect": ["habré afligido", "habrás afligido", "habrá afligido", "habremos afligido", "habréis afligido", "habrán afligido"],
+      "Conditional Perfect": ["habría afligido", "habrías afligido", "habría afligido", "habríamos afligido", "habríais afligido", "habrían afligido"]
+    }
+  },
+  {
+    english: ["to submerge"],
+    spanish: "sumergir",
+    type: "irregular",
+    memoryTip: "g→j before o (sumerjo).",
+    conjugations: {
+      "Present": ["sumerjo", "sumerges", "sumerge", "sumergimos", "sumergís", "sumergen"],
+      "Preterite": ["sumergí", "sumergiste", "sumergió", "sumergimos", "sumergisteis", "sumergieron"],
+      "Imperfect": ["sumergía", "sumergías", "sumergía", "sumergíamos", "sumergíais", "sumergían"],
+      "Future": ["sumergiré", "sumergirás", "sumergirá", "sumergiremos", "sumergiréis", "sumergirán"],
+      "Conditional": ["sumergiría", "sumergirías", "sumergiría", "sumergiríamos", "sumergiríais", "sumergirían"],
+      "Present Perfect": ["he sumergido", "has sumergido", "ha sumergido", "hemos sumergido", "habéis sumergido", "han sumergido"],
+      "Past Perfect": ["había sumergido", "habías sumergido", "había sumergido", "habíamos sumergido", "habíais sumergido", "habían sumergido"],
+      "Future Perfect": ["habré sumergido", "habrás sumergido", "habrá sumergido", "habremos sumergido", "habréis sumergido", "habrán sumergido"],
+      "Conditional Perfect": ["habría sumergido", "habrías sumergido", "habría sumergido", "habríamos sumergido", "habríais sumergido", "habrían sumergido"]
+    }
+  },
+  {
+    english: ["to pretend", "to feign"],
+    spanish: "fingir",
+    type: "irregular",
+    memoryTip: "g→j before o (finjo).",
+    conjugations: {
+      "Present": ["finjo", "finges", "finge", "fingimos", "fingís", "fingen"],
+      "Preterite": ["fingí", "fingiste", "fingió", "fingimos", "fingisteis", "fingieron"],
+      "Imperfect": ["fingía", "fingías", "fingía", "fingíamos", "fingíais", "fingían"],
+      "Future": ["fingiré", "fingirás", "fingirá", "fingiremos", "fingiréis", "fingirán"],
+      "Conditional": ["fingiría", "fingirías", "fingiría", "fingiríamos", "fingiríais", "fingirían"],
+      "Present Perfect": ["he fingido", "has fingido", "ha fingido", "hemos fingido", "habéis fingido", "han fingido"],
+      "Past Perfect": ["había fingido", "habías fingido", "había fingido", "habíamos fingido", "habíais fingido", "habían fingido"],
+      "Future Perfect": ["habré fingido", "habrás fingido", "habrá fingido", "habremos fingido", "habréis fingido", "habrán fingido"],
+      "Conditional Perfect": ["habría fingido", "habrías fingido", "habría fingido", "habríamos fingido", "habríais fingido", "habrían fingido"]
+    }
+  },
+  {
+    english: ["to knit", "to weave"],
+    spanish: "tejer",
+    type: "irregular",
+    memoryTip: "g→j before o (tejo).",
+    conjugations: {
+      "Present": ["tejo", "tejes", "teje", "tejemos", "tejéis", "tejen"],
+      "Preterite": ["tejí", "tejiste", "tejió", "tejimos", "tejisteis", "tejieron"],
+      "Imperfect": ["tejía", "tejías", "tejía", "tejíamos", "tejíais", "tejían"],
+      "Future": ["tejeré", "tejerás", "tejerá", "tejeremos", "tejeréis", "tejerán"],
+      "Conditional": ["tejería", "tejerías", "tejería", "tejeríamos", "tejeríais", "tejerían"],
+      "Present Perfect": ["he tejido", "has tejido", "ha tejido", "hemos tejido", "habéis tejido", "han tejido"],
+      "Past Perfect": ["había tejido", "habías tejido", "había tejido", "habíamos tejido", "habíais tejido", "habían tejido"],
+      "Future Perfect": ["habré tejido", "habrás tejido", "habrá tejido", "habremos tejido", "habréis tejido", "habrán tejido"],
+      "Conditional Perfect": ["habría tejido", "habrías tejido", "habría tejido", "habríamos tejido", "habríais tejido", "habrían tejido"]
+    }
+  },
+  {
+    english: ["to go to bed", "to lie down"],
+    spanish: "acostarse",
+    type: "irregular",
+    memoryTip: "Reflexive; o→ue stem change (me acuesto).",
+    conjugations: {
+      "Present": ["me acuesto", "te acuestas", "se acuesta", "nos acostamos", "os acostáis", "se acuestan"],
+      "Preterite": ["me acosté", "te acostaste", "se acostó", "nos acostamos", "os acostasteis", "se acostaron"],
+      "Imperfect": ["me acostaba", "te acostabas", "se acostaba", "nos acostábamos", "os acostabais", "se acostaban"],
+      "Future": ["me acostaré", "te acostarás", "se acostará", "nos acostaremos", "os acostaréis", "se acostarán"],
+      "Conditional": ["me acostaría", "te acostarías", "se acostaría", "nos acostaríamos", "os acostaríais", "se acostarían"],
+      "Present Perfect": ["me he acostado", "te has acostado", "se ha acostado", "nos hemos acostado", "os habéis acostado", "se han acostado"],
+      "Past Perfect": ["me había acostado", "te habías acostado", "se había acostado", "nos habíamos acostado", "os habíais acostado", "se habían acostado"],
+      "Future Perfect": ["me habré acostado", "te habrás acostado", "se habrá acostado", "nos habremos acostado", "os habréis acostado", "se habrán acostado"],
+      "Conditional Perfect": ["me habría acostado", "te habrías acostado", "se habría acostado", "nos habríamos acostado", "os habríais acostado", "se habrían acostado"]
+    }
+  },
+  {
+    english: ["to get married", "to marry"],
+    spanish: "casarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me caso).",
+    conjugations: {
+      "Present": ["me caso", "te casas", "se casa", "nos casamos", "os casáis", "se casan"],
+      "Preterite": ["me casé", "te casaste", "se casó", "nos casamos", "os casasteis", "se casaron"],
+      "Imperfect": ["me casaba", "te casabas", "se casaba", "nos casábamos", "os casabais", "se casaban"],
+      "Future": ["me casaré", "te casarás", "se casará", "nos casaremos", "os casaréis", "se casarán"],
+      "Conditional": ["me casaría", "te casarías", "se casaría", "nos casaríamos", "os casaríais", "se casarían"],
+      "Present Perfect": ["me he casado", "te has casado", "se ha casado", "nos hemos casado", "os habéis casado", "se han casado"],
+      "Past Perfect": ["me había casado", "te habías casado", "se había casado", "nos habíamos casado", "os habíais casado", "se habían casado"],
+      "Future Perfect": ["me habré casado", "te habrás casado", "se habrá casado", "nos habremos casado", "os habréis casado", "se habrán casado"],
+      "Conditional Perfect": ["me habría casado", "te habrías casado", "se habría casado", "nos habríamos casado", "os habríais casado", "se habrían casado"]
+    }
+  },
+  {
+    english: ["to fall in love"],
+    spanish: "enamorarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me enamoro).",
+    conjugations: {
+      "Present": ["me enamoro", "te enamoras", "se enamora", "nos enamoramos", "os enamoráis", "se enamoran"],
+      "Preterite": ["me enamoré", "te enamoraste", "se enamoró", "nos enamoramos", "os enamorasteis", "se enamoraron"],
+      "Imperfect": ["me enamoraba", "te enamorabas", "se enamoraba", "nos enamorábamos", "os enamorabais", "se enamoraban"],
+      "Future": ["me enamoraré", "te enamorarás", "se enamorará", "nos enamoraremos", "os enamoraréis", "se enamorarán"],
+      "Conditional": ["me enamoraría", "te enamorarías", "se enamoraría", "nos enamoraríamos", "os enamoraríais", "se enamorarían"],
+      "Present Perfect": ["me he enamorado", "te has enamorado", "se ha enamorado", "nos hemos enamorado", "os habéis enamorado", "se han enamorado"],
+      "Past Perfect": ["me había enamorado", "te habías enamorado", "se había enamorado", "nos habíamos enamorado", "os habíais enamorado", "se habían enamorado"],
+      "Future Perfect": ["me habré enamorado", "te habrás enamorado", "se habrá enamorado", "nos habremos enamorado", "os habréis enamorado", "se habrán enamorado"],
+      "Conditional Perfect": ["me habría enamorado", "te habrías enamorado", "se habría enamorado", "nos habríamos enamorado", "os habríais enamorado", "se habrían enamorado"]
+    }
+  },
+  {
+    english: ["to complain"],
+    spanish: "quejarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me quejo).",
+    conjugations: {
+      "Present": ["me quejo", "te quejas", "se queja", "nos quejamos", "os quejáis", "se quejan"],
+      "Preterite": ["me quejé", "te quejaste", "se quejó", "nos quejamos", "os quejasteis", "se quejaron"],
+      "Imperfect": ["me quejaba", "te quejabas", "se quejaba", "nos quejábamos", "os quejabais", "se quejaban"],
+      "Future": ["me quejaré", "te quejarás", "se quejará", "nos quejaremos", "os quejaréis", "se quejarán"],
+      "Conditional": ["me quejaría", "te quejarías", "se quejaría", "nos quejaríamos", "os quejaríais", "se quejarían"],
+      "Present Perfect": ["me he quejado", "te has quejado", "se ha quejado", "nos hemos quejado", "os habéis quejado", "se han quejado"],
+      "Past Perfect": ["me había quejado", "te habías quejado", "se había quejado", "nos habíamos quejado", "os habíais quejado", "se habían quejado"],
+      "Future Perfect": ["me habré quejado", "te habrás quejado", "se habrá quejado", "nos habremos quejado", "os habréis quejado", "se habrán quejado"],
+      "Conditional Perfect": ["me habría quejado", "te habrías quejado", "se habría quejado", "nos habríamos quejado", "os habríais quejado", "se habrían quejado"]
+    }
+  },
+  {
+    english: ["to worry"],
+    spanish: "preocuparse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me preocupo).",
+    conjugations: {
+      "Present": ["me preocupo", "te preocupas", "se preocupa", "nos preocupamos", "os preocupáis", "se preocupan"],
+      "Preterite": ["me preocupé", "te preocupaste", "se preocupó", "nos preocupamos", "os preocupasteis", "se preocuparon"],
+      "Imperfect": ["me preocupaba", "te preocupabas", "se preocupaba", "nos preocupábamos", "os preocupabais", "se preocupaban"],
+      "Future": ["me preocuparé", "te preocuparás", "se preocupará", "nos preocuparemos", "os preocuparéis", "se preocuparán"],
+      "Conditional": ["me preocuparía", "te preocuparías", "se preocuparía", "nos preocuparíamos", "os preocuparíais", "se preocuparían"],
+      "Present Perfect": ["me he preocupado", "te has preocupado", "se ha preocupado", "nos hemos preocupado", "os habéis preocupado", "se han preocupado"],
+      "Past Perfect": ["me había preocupado", "te habías preocupado", "se había preocupado", "nos habíamos preocupado", "os habíais preocupado", "se habían preocupado"],
+      "Future Perfect": ["me habré preocupado", "te habrás preocupado", "se habrá preocupado", "nos habremos preocupado", "os habréis preocupado", "se habrán preocupado"],
+      "Conditional Perfect": ["me habría preocupado", "te habrías preocupado", "se habría preocupado", "nos habríamos preocupado", "os habríais preocupado", "se habrían preocupado"]
+    }
+  },
+  {
+    english: ["to get used to"],
+    spanish: "acostumbrarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me acostumbro).",
+    conjugations: {
+      "Present": ["me acostumbro", "te acostumbras", "se acostumbra", "nos acostumbramos", "os acostumbráis", "se acostumbran"],
+      "Preterite": ["me acostumbré", "te acostumbraste", "se acostumbró", "nos acostumbramos", "os acostumbrasteis", "se acostumbraron"],
+      "Imperfect": ["me acostumbraba", "te acostumbrabas", "se acostumbraba", "nos acostumbrábamos", "os acostumbrabais", "se acostumbraban"],
+      "Future": ["me acostumbraré", "te acostumbrarás", "se acostumbrará", "nos acostumbraremos", "os acostumbraréis", "se acostumbrarán"],
+      "Conditional": ["me acostumbraría", "te acostumbrarías", "se acostumbraría", "nos acostumbraríamos", "os acostumbraríais", "se acostumbrarían"],
+      "Present Perfect": ["me he acostumbrado", "te has acostumbrado", "se ha acostumbrado", "nos hemos acostumbrado", "os habéis acostumbrado", "se han acostumbrado"],
+      "Past Perfect": ["me había acostumbrado", "te habías acostumbrado", "se había acostumbrado", "nos habíamos acostumbrado", "os habíais acostumbrado", "se habían acostumbrado"],
+      "Future Perfect": ["me habré acostumbrado", "te habrás acostumbrado", "se habrá acostumbrado", "nos habremos acostumbrado", "os habréis acostumbrado", "se habrán acostumbrado"],
+      "Conditional Perfect": ["me habría acostumbrado", "te habrías acostumbrado", "se habría acostumbrado", "nos habríamos acostumbrado", "os habríais acostumbrado", "se habrían acostumbrado"]
+    }
+  },
+  {
+    english: ["to notice", "to pay attention"],
+    spanish: "fijarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me fijo).",
+    conjugations: {
+      "Present": ["me fijo", "te fijas", "se fija", "nos fijamos", "os fijáis", "se fijan"],
+      "Preterite": ["me fijé", "te fijaste", "se fijó", "nos fijamos", "os fijasteis", "se fijaron"],
+      "Imperfect": ["me fijaba", "te fijabas", "se fijaba", "nos fijábamos", "os fijabais", "se fijaban"],
+      "Future": ["me fijaré", "te fijarás", "se fijará", "nos fijaremos", "os fijaréis", "se fijarán"],
+      "Conditional": ["me fijaría", "te fijarías", "se fijaría", "nos fijaríamos", "os fijaríais", "se fijarían"],
+      "Present Perfect": ["me he fijado", "te has fijado", "se ha fijado", "nos hemos fijado", "os habéis fijado", "se han fijado"],
+      "Past Perfect": ["me había fijado", "te habías fijado", "se había fijado", "nos habíamos fijado", "os habíais fijado", "se habían fijado"],
+      "Future Perfect": ["me habré fijado", "te habrás fijado", "se habrá fijado", "nos habremos fijado", "os habréis fijado", "se habrán fijado"],
+      "Conditional Perfect": ["me habría fijado", "te habrías fijado", "se habría fijado", "nos habríamos fijado", "os habríais fijado", "se habrían fijado"]
+    }
+  },
+  {
+    english: ["to dedicate oneself"],
+    spanish: "dedicarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me dedico).",
+    conjugations: {
+      "Present": ["me dedico", "te dedicas", "se dedica", "nos dedicamos", "os dedicáis", "se dedican"],
+      "Preterite": ["me dedicé", "te dedicaste", "se dedicó", "nos dedicamos", "os dedicasteis", "se dedicaron"],
+      "Imperfect": ["me dedicaba", "te dedicabas", "se dedicaba", "nos dedicábamos", "os dedicabais", "se dedicaban"],
+      "Future": ["me dedicaré", "te dedicarás", "se dedicará", "nos dedicaremos", "os dedicaréis", "se dedicarán"],
+      "Conditional": ["me dedicaría", "te dedicarías", "se dedicaría", "nos dedicaríamos", "os dedicaríais", "se dedicarían"],
+      "Present Perfect": ["me he dedicado", "te has dedicado", "se ha dedicado", "nos hemos dedicado", "os habéis dedicado", "se han dedicado"],
+      "Past Perfect": ["me había dedicado", "te habías dedicado", "se había dedicado", "nos habíamos dedicado", "os habíais dedicado", "se habían dedicado"],
+      "Future Perfect": ["me habré dedicado", "te habrás dedicado", "se habrá dedicado", "nos habremos dedicado", "os habréis dedicado", "se habrán dedicado"],
+      "Conditional Perfect": ["me habría dedicado", "te habrías dedicado", "se habría dedicado", "nos habríamos dedicado", "os habríais dedicado", "se habrían dedicado"]
+    }
+  },
+  {
+    english: ["to behave"],
+    spanish: "portarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me porto).",
+    conjugations: {
+      "Present": ["me porto", "te portas", "se porta", "nos portamos", "os portáis", "se portan"],
+      "Preterite": ["me porté", "te portaste", "se portó", "nos portamos", "os portasteis", "se portaron"],
+      "Imperfect": ["me portaba", "te portabas", "se portaba", "nos portábamos", "os portabais", "se portaban"],
+      "Future": ["me portaré", "te portarás", "se portará", "nos portaremos", "os portaréis", "se portarán"],
+      "Conditional": ["me portaría", "te portarías", "se portaría", "nos portaríamos", "os portaríais", "se portarían"],
+      "Present Perfect": ["me he portado", "te has portado", "se ha portado", "nos hemos portado", "os habéis portado", "se han portado"],
+      "Past Perfect": ["me había portado", "te habías portado", "se había portado", "nos habíamos portado", "os habíais portado", "se habían portado"],
+      "Future Perfect": ["me habré portado", "te habrás portado", "se habrá portado", "nos habremos portado", "os habréis portado", "se habrán portado"],
+      "Conditional Perfect": ["me habría portado", "te habrías portado", "se habría portado", "nos habríamos portado", "os habríais portado", "se habrían portado"]
+    }
+  },
+  {
+    english: ["to put on makeup"],
+    spanish: "maquillarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me maquillo).",
+    conjugations: {
+      "Present": ["me maquillo", "te maquillas", "se maquilla", "nos maquillamos", "os maquilláis", "se maquillan"],
+      "Preterite": ["me maquillé", "te maquillaste", "se maquilló", "nos maquillamos", "os maquillasteis", "se maquillaron"],
+      "Imperfect": ["me maquillaba", "te maquillabas", "se maquillaba", "nos maquillábamos", "os maquillabais", "se maquillaban"],
+      "Future": ["me maquillaré", "te maquillarás", "se maquillará", "nos maquillaremos", "os maquillaréis", "se maquillarán"],
+      "Conditional": ["me maquillaría", "te maquillarías", "se maquillaría", "nos maquillaríamos", "os maquillaríais", "se maquillarían"],
+      "Present Perfect": ["me he maquillado", "te has maquillado", "se ha maquillado", "nos hemos maquillado", "os habéis maquillado", "se han maquillado"],
+      "Past Perfect": ["me había maquillado", "te habías maquillado", "se había maquillado", "nos habíamos maquillado", "os habíais maquillado", "se habían maquillado"],
+      "Future Perfect": ["me habré maquillado", "te habrás maquillado", "se habrá maquillado", "nos habremos maquillado", "os habréis maquillado", "se habrán maquillado"],
+      "Conditional Perfect": ["me habría maquillado", "te habrías maquillado", "se habría maquillado", "nos habríamos maquillado", "os habríais maquillado", "se habrían maquillado"]
+    }
+  },
+  {
+    english: ["to shave"],
+    spanish: "afeitarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me afeito).",
+    conjugations: {
+      "Present": ["me afeito", "te afeitas", "se afeita", "nos afeitamos", "os afeitáis", "se afeitan"],
+      "Preterite": ["me afeité", "te afeitaste", "se afeitó", "nos afeitamos", "os afeitasteis", "se afeitaron"],
+      "Imperfect": ["me afeitaba", "te afeitabas", "se afeitaba", "nos afeitábamos", "os afeitabais", "se afeitaban"],
+      "Future": ["me afeitaré", "te afeitarás", "se afeitará", "nos afeitaremos", "os afeitaréis", "se afeitarán"],
+      "Conditional": ["me afeitaría", "te afeitarías", "se afeitaría", "nos afeitaríamos", "os afeitaríais", "se afeitarían"],
+      "Present Perfect": ["me he afeitado", "te has afeitado", "se ha afeitado", "nos hemos afeitado", "os habéis afeitado", "se han afeitado"],
+      "Past Perfect": ["me había afeitado", "te habías afeitado", "se había afeitado", "nos habíamos afeitado", "os habíais afeitado", "se habían afeitado"],
+      "Future Perfect": ["me habré afeitado", "te habrás afeitado", "se habrá afeitado", "nos habremos afeitado", "os habréis afeitado", "se habrán afeitado"],
+      "Conditional Perfect": ["me habría afeitado", "te habrías afeitado", "se habría afeitado", "nos habríamos afeitado", "os habríais afeitado", "se habrían afeitado"]
+    }
+  },
+  {
+    english: ["to brush (teeth/hair)"],
+    spanish: "cepillarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me cepillo).",
+    conjugations: {
+      "Present": ["me cepillo", "te cepillas", "se cepilla", "nos cepillamos", "os cepilláis", "se cepillan"],
+      "Preterite": ["me cepillé", "te cepillaste", "se cepilló", "nos cepillamos", "os cepillasteis", "se cepillaron"],
+      "Imperfect": ["me cepillaba", "te cepillabas", "se cepillaba", "nos cepillábamos", "os cepillabais", "se cepillaban"],
+      "Future": ["me cepillaré", "te cepillarás", "se cepillará", "nos cepillaremos", "os cepillaréis", "se cepillarán"],
+      "Conditional": ["me cepillaría", "te cepillarías", "se cepillaría", "nos cepillaríamos", "os cepillaríais", "se cepillarían"],
+      "Present Perfect": ["me he cepillado", "te has cepillado", "se ha cepillado", "nos hemos cepillado", "os habéis cepillado", "se han cepillado"],
+      "Past Perfect": ["me había cepillado", "te habías cepillado", "se había cepillado", "nos habíamos cepillado", "os habíais cepillado", "se habían cepillado"],
+      "Future Perfect": ["me habré cepillado", "te habrás cepillado", "se habrá cepillado", "nos habremos cepillado", "os habréis cepillado", "se habrán cepillado"],
+      "Conditional Perfect": ["me habría cepillado", "te habrías cepillado", "se habría cepillado", "nos habríamos cepillado", "os habríais cepillado", "se habrían cepillado"]
+    }
+  },
+  {
+    english: ["to take a bath", "to bathe"],
+    spanish: "bañarse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -ar verb (me baño).",
+    conjugations: {
+      "Present": ["me baño", "te bañas", "se baña", "nos bañamos", "os bañáis", "se bañan"],
+      "Preterite": ["me bañé", "te bañaste", "se bañó", "nos bañamos", "os bañasteis", "se bañaron"],
+      "Imperfect": ["me bañaba", "te bañabas", "se bañaba", "nos bañábamos", "os bañabais", "se bañaban"],
+      "Future": ["me bañaré", "te bañarás", "se bañará", "nos bañaremos", "os bañaréis", "se bañarán"],
+      "Conditional": ["me bañaría", "te bañarías", "se bañaría", "nos bañaríamos", "os bañaríais", "se bañarían"],
+      "Present Perfect": ["me he bañado", "te has bañado", "se ha bañado", "nos hemos bañado", "os habéis bañado", "se han bañado"],
+      "Past Perfect": ["me había bañado", "te habías bañado", "se había bañado", "nos habíamos bañado", "os habíais bañado", "se habían bañado"],
+      "Future Perfect": ["me habré bañado", "te habrás bañado", "se habrá bañado", "nos habremos bañado", "os habréis bañado", "se habrán bañado"],
+      "Conditional Perfect": ["me habría bañado", "te habrías bañado", "se habría bañado", "nos habríamos bañado", "os habríais bañado", "se habrían bañado"]
+    }
+  },
+  {
+    english: ["to dry oneself"],
+    spanish: "secarse",
+    type: "regular",
+    memoryTip: "Reflexive; c→qu before e (me sequé).",
+    conjugations: {
+      "Present": ["me seco", "te secas", "se seca", "nos secamos", "os secáis", "se secan"],
+      "Preterite": ["me sequé", "te secaste", "se secó", "nos secamos", "os secasteis", "se secaron"],
+      "Imperfect": ["me secaba", "te secabas", "se secaba", "nos secábamos", "os secabais", "se secaban"],
+      "Future": ["me secaré", "te secarás", "se secará", "nos secaremos", "os secaréis", "se secarán"],
+      "Conditional": ["me secaría", "te secarías", "se secaría", "nos secaríamos", "os secaríais", "se secarían"],
+      "Present Perfect": ["me he secado", "te has secado", "se ha secado", "nos hemos secado", "os habéis secado", "se han secado"],
+      "Past Perfect": ["me había secado", "te habías secado", "se había secado", "nos habíamos secado", "os habíais secado", "se habían secado"],
+      "Future Perfect": ["me habré secado", "te habrás secado", "se habrá secado", "nos habremos secado", "os habréis secado", "se habrán secado"],
+      "Conditional Perfect": ["me habría secado", "te habrías secado", "se habría secado", "nos habríamos secado", "os habríais secado", "se habrían secado"]
+    }
+  },
+  {
+    english: ["to dare"],
+    spanish: "atreverse",
+    type: "regular",
+    memoryTip: "Reflexive; regular -er verb (me atrevo).",
+    conjugations: {
+      "Present": ["me atrevo", "te atreves", "se atreve", "nos atrevemos", "os atrevéis", "se atreven"],
+      "Preterite": ["me atreví", "te atreviste", "se atrevió", "nos atrevimos", "os atrevisteis", "se atrevieron"],
+      "Imperfect": ["me atrevía", "te atrevías", "se atrevía", "nos atrevíamos", "os atrevíais", "se atrevían"],
+      "Future": ["me atreveré", "te atreverás", "se atreverá", "nos atreveremos", "os atreveréis", "se atreverán"],
+      "Conditional": ["me atrevería", "te atreverías", "se atrevería", "nos atreveríamos", "os atreveríais", "se atreverían"],
+      "Present Perfect": ["me he atrevido", "te has atrevido", "se ha atrevido", "nos hemos atrevido", "os habéis atrevido", "se han atrevido"],
+      "Past Perfect": ["me había atrevido", "te habías atrevido", "se había atrevido", "nos habíamos atrevido", "os habíais atrevido", "se habían atrevido"],
+      "Future Perfect": ["me habré atrevido", "te habrás atrevido", "se habrá atrevido", "nos habremos atrevido", "os habréis atrevido", "se habrán atrevido"],
+      "Conditional Perfect": ["me habría atrevido", "te habrías atrevido", "se habría atrevido", "nos habríamos atrevido", "os habríais atrevido", "se habrían atrevido"]
+    }
+  },
+  {
+    english: ["to lift", "to raise", "to get up"],
+    spanish: "levantar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["levanto", "levantas", "levanta", "levantamos", "levantáis", "levantan"],
+      "Preterite": ["levanté", "levantaste", "levantó", "levantamos", "levantasteis", "levantaron"],
+      "Imperfect": ["levantaba", "levantabas", "levantaba", "levantábamos", "levantabais", "levantaban"],
+      "Future": ["levantaré", "levantarás", "levantará", "levantaremos", "levantaréis", "levantarán"],
+      "Conditional": ["levantaría", "levantarías", "levantaría", "levantaríamos", "levantaríais", "levantarían"],
+      "Present Perfect": ["he levantado", "has levantado", "ha levantado", "hemos levantado", "habéis levantado", "han levantado"],
+      "Past Perfect": ["había levantado", "habías levantado", "había levantado", "habíamos levantado", "habíais levantado", "habían levantado"],
+      "Future Perfect": ["habré levantado", "habrás levantado", "habrá levantado", "habremos levantado", "habréis levantado", "habrán levantado"],
+      "Conditional Perfect": ["habría levantado", "habrías levantado", "habría levantado", "habríamos levantado", "habríais levantado", "habrían levantado"]
+    }
+  },
+  {
+    english: ["to wish", "to desire"],
+    spanish: "desear",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["deseo", "deseas", "desea", "deseamos", "deseáis", "desean"],
+      "Preterite": ["deseé", "deseaste", "deseó", "deseamos", "deseasteis", "desearon"],
+      "Imperfect": ["deseaba", "deseabas", "deseaba", "deseábamos", "deseabais", "deseaban"],
+      "Future": ["desearé", "desearás", "deseará", "desearemos", "desearéis", "desearán"],
+      "Conditional": ["desearía", "desearías", "desearía", "desearíamos", "desearíais", "desearían"],
+      "Present Perfect": ["he deseado", "has deseado", "ha deseado", "hemos deseado", "habéis deseado", "han deseado"],
+      "Past Perfect": ["había deseado", "habías deseado", "había deseado", "habíamos deseado", "habíais deseado", "habían deseado"],
+      "Future Perfect": ["habré deseado", "habrás deseado", "habrá deseado", "habremos deseado", "habréis deseado", "habrán deseado"],
+      "Conditional Perfect": ["habría deseado", "habrías deseado", "habría deseado", "habríamos deseado", "habríais deseado", "habrían deseado"]
+    }
+  },
+  {
+    english: ["to hate"],
+    spanish: "odiar",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["odio", "odias", "odia", "odiamos", "odiáis", "odian"],
+      "Preterite": ["odié", "odiaste", "odió", "odiamos", "odiasteis", "odiaron"],
+      "Imperfect": ["odiaba", "odiabas", "odiaba", "odiábamos", "odiabais", "odiaban"],
+      "Future": ["odiaré", "odiarás", "odiará", "odiaremos", "odiaréis", "odiarán"],
+      "Conditional": ["odiaría", "odiarías", "odiaría", "odiaríamos", "odiaríais", "odiarían"],
+      "Present Perfect": ["he odiado", "has odiado", "ha odiado", "hemos odiado", "habéis odiado", "han odiado"],
+      "Past Perfect": ["había odiado", "habías odiado", "había odiado", "habíamos odiado", "habíais odiado", "habían odiado"],
+      "Future Perfect": ["habré odiado", "habrás odiado", "habrá odiado", "habremos odiado", "habréis odiado", "habrán odiado"],
+      "Conditional Perfect": ["habría odiado", "habrías odiado", "habría odiado", "habríamos odiado", "habríais odiado", "habrían odiado"]
+    }
+  },
+  {
+    english: ["to love (a lot)", "to delight"],
+    spanish: "encantar",
+    type: "regular",
+    memoryTip: "Regular -ar verb used like gustar (me encanta).",
+    conjugations: {
+      "Present": ["encanto", "encantas", "encanta", "encantamos", "encantáis", "encantan"],
+      "Preterite": ["encanté", "encantaste", "encantó", "encantamos", "encantasteis", "encantaron"],
+      "Imperfect": ["encantaba", "encantabas", "encantaba", "encantábamos", "encantabais", "encantaban"],
+      "Future": ["encantaré", "encantarás", "encantará", "encantaremos", "encantaréis", "encantarán"],
+      "Conditional": ["encantaría", "encantarías", "encantaría", "encantaríamos", "encantaríais", "encantarían"],
+      "Present Perfect": ["he encantado", "has encantado", "ha encantado", "hemos encantado", "habéis encantado", "han encantado"],
+      "Past Perfect": ["había encantado", "habías encantado", "había encantado", "habíamos encantado", "habíais encantado", "habían encantado"],
+      "Future Perfect": ["habré encantado", "habrás encantado", "habrá encantado", "habremos encantado", "habréis encantado", "habrán encantado"],
+      "Conditional Perfect": ["habría encantado", "habrías encantado", "habría encantado", "habríamos encantado", "habríais encantado", "habrían encantado"]
+    }
+  },
+  {
+    english: ["to achieve", "to manage"],
+    spanish: "lograr",
+    type: "regular",
+    memoryTip: "Regular -ar verb.",
+    conjugations: {
+      "Present": ["logro", "logras", "logra", "logramos", "lográis", "logran"],
+      "Preterite": ["logré", "lograste", "logró", "logramos", "lograsteis", "lograron"],
+      "Imperfect": ["lograba", "lograbas", "lograba", "lográbamos", "lograbais", "lograban"],
+      "Future": ["lograré", "lograrás", "logrará", "lograremos", "lograréis", "lograrán"],
+      "Conditional": ["lograría", "lograrías", "lograría", "lograríamos", "lograríais", "lograrían"],
+      "Present Perfect": ["he logrado", "has logrado", "ha logrado", "hemos logrado", "habéis logrado", "han logrado"],
+      "Past Perfect": ["había logrado", "habías logrado", "había logrado", "habíamos logrado", "habíais logrado", "habían logrado"],
+      "Future Perfect": ["habré logrado", "habrás logrado", "habrá logrado", "habremos logrado", "habréis logrado", "habrán logrado"],
+      "Conditional Perfect": ["habría logrado", "habrías logrado", "habría logrado", "habríamos logrado", "habríais logrado", "habrían logrado"]
+    }
+  },
+  {
+    english: ["to obtain", "to get"],
+    spanish: "obtener",
+    type: "irregular",
+    memoryTip: "Compound of tener: obtengo, obtuve, tendré.",
+    conjugations: {
+      "Present": ["obtengo", "obtienes", "obtiene", "obtenemos", "obtenéis", "obtienen"],
+      "Preterite": ["obtuve", "obtuviste", "obtuvo", "obtuvimos", "obtuvisteis", "obtuvieron"],
+      "Imperfect": ["obtenía", "obtenías", "obtenía", "obteníamos", "obteníais", "obtenían"],
+      "Future": ["obtendré", "obtendrás", "obtendrá", "obtendremos", "obtendréis", "obtendrán"],
+      "Conditional": ["obtendría", "obtendrías", "obtendría", "obtendríamos", "obtendríais", "obtendrían"],
+      "Present Perfect": ["he obtenido", "has obtenido", "ha obtenido", "hemos obtenido", "habéis obtenido", "han obtenido"],
+      "Past Perfect": ["había obtenido", "habías obtenido", "había obtenido", "habíamos obtenido", "habíais obtenido", "habían obtenido"],
+      "Future Perfect": ["habré obtenido", "habrás obtenido", "habrá obtenido", "habremos obtenido", "habréis obtenido", "habrán obtenido"],
+      "Conditional Perfect": ["habría obtenido", "habrías obtenido", "habría obtenido", "habríamos obtenido", "habríais obtenido", "habrían obtenido"]
+    }
+  },
+  {
+    english: ["to contain", "to hold"],
+    spanish: "contener",
+    type: "irregular",
+    memoryTip: "Compound of tener: contengo, contuve.",
+    conjugations: {
+      "Present": ["contengo", "contienes", "contiene", "contenemos", "contenéis", "contienen"],
+      "Preterite": ["contuve", "contuviste", "contuvo", "contuvimos", "contuvisteis", "contuvieron"],
+      "Imperfect": ["contenía", "contenías", "contenía", "conteníamos", "conteníais", "contenían"],
+      "Future": ["contendré", "contendrás", "contendrá", "contendremos", "contendréis", "contendrán"],
+      "Conditional": ["contendría", "contendrías", "contendría", "contendríamos", "contendríais", "contendrían"],
+      "Present Perfect": ["he contenido", "has contenido", "ha contenido", "hemos contenido", "habéis contenido", "han contenido"],
+      "Past Perfect": ["había contenido", "habías contenido", "había contenido", "habíamos contenido", "habíais contenido", "habían contenido"],
+      "Future Perfect": ["habré contenido", "habrás contenido", "habrá contenido", "habremos contenido", "habréis contenido", "habrán contenido"],
+      "Conditional Perfect": ["habría contenido", "habrías contenido", "habría contenido", "habríamos contenido", "habríais contenido", "habrían contenido"]
+    }
+  },
+  {
+    english: ["to sustain", "to support", "to hold"],
+    spanish: "sostener",
+    type: "irregular",
+    memoryTip: "Compound of tener: sostengo, sostuve.",
+    conjugations: {
+      "Present": ["sostengo", "sostienes", "sostiene", "sostenemos", "sostenéis", "sostienen"],
+      "Preterite": ["sostuve", "sostuviste", "sostuvo", "sostuvimos", "sostuvisteis", "sostuvieron"],
+      "Imperfect": ["sostenía", "sostenías", "sostenía", "sosteníamos", "sosteníais", "sostenían"],
+      "Future": ["sostendré", "sostendrás", "sostendrá", "sostendremos", "sostendréis", "sostendrán"],
+      "Conditional": ["sostendría", "sostendrías", "sostendría", "sostendríamos", "sostendríais", "sostendrían"],
+      "Present Perfect": ["he sostenido", "has sostenido", "ha sostenido", "hemos sostenido", "habéis sostenido", "han sostenido"],
+      "Past Perfect": ["había sostenido", "habías sostenido", "había sostenido", "habíamos sostenido", "habíais sostenido", "habían sostenido"],
+      "Future Perfect": ["habré sostenido", "habrás sostenido", "habrá sostenido", "habremos sostenido", "habréis sostenido", "habrán sostenido"],
+      "Conditional Perfect": ["habría sostenido", "habrías sostenido", "habría sostenido", "habríamos sostenido", "habríais sostenido", "habrían sostenido"]
+    }
+  },
+  {
+    english: ["to retain", "to withhold"],
+    spanish: "retener",
+    type: "irregular",
+    memoryTip: "Compound of tener: retengo, retuve.",
+    conjugations: {
+      "Present": ["retengo", "retienes", "retiene", "retenemos", "retenéis", "retienen"],
+      "Preterite": ["retuve", "retuviste", "retuvo", "retuvimos", "retuvisteis", "retuvieron"],
+      "Imperfect": ["retenía", "retenías", "retenía", "reteníamos", "reteníais", "retenían"],
+      "Future": ["retendré", "retendrás", "retendrá", "retendremos", "retendréis", "retendrán"],
+      "Conditional": ["retendría", "retendrías", "retendría", "retendríamos", "retendríais", "retendrían"],
+      "Present Perfect": ["he retenido", "has retenido", "ha retenido", "hemos retenido", "habéis retenido", "han retenido"],
+      "Past Perfect": ["había retenido", "habías retenido", "había retenido", "habíamos retenido", "habíais retenido", "habían retenido"],
+      "Future Perfect": ["habré retenido", "habrás retenido", "habrá retenido", "habremos retenido", "habréis retenido", "habrán retenido"],
+      "Conditional Perfect": ["habría retenido", "habrías retenido", "habría retenido", "habríamos retenido", "habríais retenido", "habrían retenido"]
+    }
+  },
+  {
+    english: ["to stop", "to detain"],
+    spanish: "detener",
+    type: "irregular",
+    memoryTip: "Compound of tener: detengo, detuve.",
+    conjugations: {
+      "Present": ["detengo", "detienes", "detiene", "detenemos", "detenéis", "detienen"],
+      "Preterite": ["detuve", "detuviste", "detuvo", "detuvimos", "detuvisteis", "detuvieron"],
+      "Imperfect": ["detenía", "detenías", "detenía", "deteníamos", "deteníais", "detenían"],
+      "Future": ["detendré", "detendrás", "detendrá", "detendremos", "detendréis", "detendrán"],
+      "Conditional": ["detendría", "detendrías", "detendría", "detendríamos", "detendríais", "detendrían"],
+      "Present Perfect": ["he detenido", "has detenido", "ha detenido", "hemos detenido", "habéis detenido", "han detenido"],
+      "Past Perfect": ["había detenido", "habías detenido", "había detenido", "habíamos detenido", "habíais detenido", "habían detenido"],
+      "Future Perfect": ["habré detenido", "habrás detenido", "habrá detenido", "habremos detenido", "habréis detenido", "habrán detenido"],
+      "Conditional Perfect": ["habría detenido", "habrías detenido", "habría detenido", "habríamos detenido", "habríais detenido", "habrían detenido"]
+    }
+  },
+  {
+    english: ["to entertain"],
+    spanish: "entretener",
+    type: "irregular",
+    memoryTip: "Compound of tener: entretengo, entretuve.",
+    conjugations: {
+      "Present": ["entretengo", "entretienes", "entretiene", "entretenemos", "entretenéis", "entretienen"],
+      "Preterite": ["entretuve", "entretuviste", "entretuvo", "entretuvimos", "entretuvisteis", "entretuvieron"],
+      "Imperfect": ["entretenía", "entretenías", "entretenía", "entreteníamos", "entreteníais", "entretenían"],
+      "Future": ["entretendré", "entretendrás", "entretendrá", "entretendremos", "entretendréis", "entretendrán"],
+      "Conditional": ["entretendría", "entretendrías", "entretendría", "entretendríamos", "entretendríais", "entretendrían"],
+      "Present Perfect": ["he entretenido", "has entretenido", "ha entretenido", "hemos entretenido", "habéis entretenido", "han entretenido"],
+      "Past Perfect": ["había entretenido", "habías entretenido", "había entretenido", "habíamos entretenido", "habíais entretenido", "habían entretenido"],
+      "Future Perfect": ["habré entretenido", "habrás entretenido", "habrá entretenido", "habremos entretenido", "habréis entretenido", "habrán entretenido"],
+      "Conditional Perfect": ["habría entretenido", "habrías entretenido", "habría entretenido", "habríamos entretenido", "habríais entretenido", "habrían entretenido"]
+    }
+  },
+  {
+    english: ["to abstain"],
+    spanish: "abstenerse",
+    type: "irregular",
+    memoryTip: "Reflexive compound of tener: me abstengo, me abstuve.",
+    conjugations: {
+      "Present": ["me abstengo", "te abstienes", "se abstiene", "nos abstenemos", "os abstenéis", "se abstienen"],
+      "Preterite": ["me abstuve", "te abstuviste", "se abstuvo", "nos abstuvimos", "os abstuvisteis", "se abstuvieron"],
+      "Imperfect": ["me abstenía", "te abstenías", "se abstenía", "nos absteníamos", "os absteníais", "se abstenían"],
+      "Future": ["me abstendré", "te abstendrás", "se abstendrá", "nos abstendremos", "os abstendréis", "se abstendrán"],
+      "Conditional": ["me abstendría", "te abstendrías", "se abstendría", "nos abstendríamos", "os abstendríais", "se abstendrían"],
+      "Present Perfect": ["me he abstenido", "te has abstenido", "se ha abstenido", "nos hemos abstenido", "os habéis abstenido", "se han abstenido"],
+      "Past Perfect": ["me había abstenido", "te habías abstenido", "se había abstenido", "nos habíamos abstenido", "os habíais abstenido", "se habían abstenido"],
+      "Future Perfect": ["me habré abstenido", "te habrás abstenido", "se habrá abstenido", "nos habremos abstenido", "os habréis abstenido", "se habrán abstenido"],
+      "Conditional Perfect": ["me habría abstenido", "te habrías abstenido", "se habría abstenido", "nos habríamos abstenido", "os habríais abstenido", "se habrían abstenido"]
+    }
+  },
+  {
+    english: ["to propose", "to suggest"],
+    spanish: "proponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: propongo, propuse, pondré.",
+    conjugations: {
+      "Present": ["propongo", "propones", "propone", "proponemos", "proponéis", "proponen"],
+      "Preterite": ["propuse", "propusiste", "propuso", "propusimos", "propusisteis", "propusieron"],
+      "Imperfect": ["proponía", "proponías", "proponía", "proponíamos", "proponíais", "proponían"],
+      "Future": ["propondré", "propondrás", "propondrá", "propondremos", "propondréis", "propondrán"],
+      "Conditional": ["propondría", "propondrías", "propondría", "propondríamos", "propondríais", "propondrían"],
+      "Present Perfect": ["he propuesto", "has propuesto", "ha propuesto", "hemos propuesto", "habéis propuesto", "han propuesto"],
+      "Past Perfect": ["había propuesto", "habías propuesto", "había propuesto", "habíamos propuesto", "habíais propuesto", "habían propuesto"],
+      "Future Perfect": ["habré propuesto", "habrás propuesto", "habrá propuesto", "habremos propuesto", "habréis propuesto", "habrán propuesto"],
+      "Conditional Perfect": ["habría propuesto", "habrías propuesto", "habría propuesto", "habríamos propuesto", "habríais propuesto", "habrían propuesto"]
+    }
+  },
+  {
+    english: ["to suppose", "to assume"],
+    spanish: "suponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: supongo, supuse.",
+    conjugations: {
+      "Present": ["supongo", "supones", "supone", "suponemos", "suponéis", "suponen"],
+      "Preterite": ["supuse", "supusiste", "supuso", "supusimos", "supusisteis", "supusieron"],
+      "Imperfect": ["suponía", "suponías", "suponía", "suponíamos", "suponíais", "suponían"],
+      "Future": ["supondré", "supondrás", "supondrá", "supondremos", "supondréis", "supondrán"],
+      "Conditional": ["supondría", "supondrías", "supondría", "supondríamos", "supondríais", "supondrían"],
+      "Present Perfect": ["he supuesto", "has supuesto", "ha supuesto", "hemos supuesto", "habéis supuesto", "han supuesto"],
+      "Past Perfect": ["había supuesto", "habías supuesto", "había supuesto", "habíamos supuesto", "habíais supuesto", "habían supuesto"],
+      "Future Perfect": ["habré supuesto", "habrás supuesto", "habrá supuesto", "habremos supuesto", "habréis supuesto", "habrán supuesto"],
+      "Conditional Perfect": ["habría supuesto", "habrías supuesto", "habría supuesto", "habríamos supuesto", "habríais supuesto", "habrían supuesto"]
+    }
+  },
+  {
+    english: ["to exhibit", "to expose"],
+    spanish: "exponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: expongo, expuse.",
+    conjugations: {
+      "Present": ["expongo", "expones", "expone", "exponemos", "exponéis", "exponen"],
+      "Preterite": ["expuse", "expusiste", "expuso", "expusimos", "expusisteis", "expusieron"],
+      "Imperfect": ["exponía", "exponías", "exponía", "exponíamos", "exponíais", "exponían"],
+      "Future": ["expondré", "expondrás", "expondrá", "expondremos", "expondréis", "expondrán"],
+      "Conditional": ["expondría", "expondrías", "expondría", "expondríamos", "expondríais", "expondrían"],
+      "Present Perfect": ["he expuesto", "has expuesto", "ha expuesto", "hemos expuesto", "habéis expuesto", "han expuesto"],
+      "Past Perfect": ["había expuesto", "habías expuesto", "había expuesto", "habíamos expuesto", "habíais expuesto", "habían expuesto"],
+      "Future Perfect": ["habré expuesto", "habrás expuesto", "habrá expuesto", "habremos expuesto", "habréis expuesto", "habrán expuesto"],
+      "Conditional Perfect": ["habría expuesto", "habrías expuesto", "habría expuesto", "habríamos expuesto", "habríais expuesto", "habrían expuesto"]
+    }
+  },
+  {
+    english: ["to impose", "to enforce"],
+    spanish: "imponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: impongo, impuse.",
+    conjugations: {
+      "Present": ["impongo", "impones", "impone", "imponemos", "imponéis", "imponen"],
+      "Preterite": ["impuse", "impusiste", "impuso", "impusimos", "impusisteis", "impusieron"],
+      "Imperfect": ["imponía", "imponías", "imponía", "imponíamos", "imponíais", "imponían"],
+      "Future": ["impondré", "impondrás", "impondrá", "impondremos", "impondréis", "impondrán"],
+      "Conditional": ["impondría", "impondrías", "impondría", "impondríamos", "impondríais", "impondrían"],
+      "Present Perfect": ["he impuesto", "has impuesto", "ha impuesto", "hemos impuesto", "habéis impuesto", "han impuesto"],
+      "Past Perfect": ["había impuesto", "habías impuesto", "había impuesto", "habíamos impuesto", "habíais impuesto", "habían impuesto"],
+      "Future Perfect": ["habré impuesto", "habrás impuesto", "habrá impuesto", "habremos impuesto", "habréis impuesto", "habrán impuesto"],
+      "Conditional Perfect": ["habría impuesto", "habrías impuesto", "habría impuesto", "habríamos impuesto", "habríais impuesto", "habrían impuesto"]
+    }
+  },
+  {
+    english: ["to compose", "to make up"],
+    spanish: "componer",
+    type: "irregular",
+    memoryTip: "Compound of poner: compongo, compuse.",
+    conjugations: {
+      "Present": ["compongo", "compones", "compone", "componemos", "componéis", "componen"],
+      "Preterite": ["compuse", "compusiste", "compuso", "compusimos", "compusisteis", "compusieron"],
+      "Imperfect": ["componía", "componías", "componía", "componíamos", "componíais", "componían"],
+      "Future": ["compondré", "compondrás", "compondrá", "compondremos", "compondréis", "compondrán"],
+      "Conditional": ["compondría", "compondrías", "compondría", "compondríamos", "compondríais", "compondrían"],
+      "Present Perfect": ["he compuesto", "has compuesto", "ha compuesto", "hemos compuesto", "habéis compuesto", "han compuesto"],
+      "Past Perfect": ["había compuesto", "habías compuesto", "había compuesto", "habíamos compuesto", "habíais compuesto", "habían compuesto"],
+      "Future Perfect": ["habré compuesto", "habrás compuesto", "habrá compuesto", "habremos compuesto", "habréis compuesto", "habrán compuesto"],
+      "Conditional Perfect": ["habría compuesto", "habrías compuesto", "habría compuesto", "habríamos compuesto", "habríais compuesto", "habrían compuesto"]
+    }
+  },
+  {
+    english: ["to decompose", "to break down"],
+    spanish: "descomponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: descompongo, descompuse.",
+    conjugations: {
+      "Present": ["descompongo", "descompones", "descompone", "descomponemos", "descomponéis", "descomponen"],
+      "Preterite": ["descompuse", "descompusiste", "descompuso", "descompusimos", "descompusisteis", "descompusieron"],
+      "Imperfect": ["descomponía", "descomponías", "descomponía", "descomponíamos", "descomponíais", "descomponían"],
+      "Future": ["descompondré", "descompondrás", "descompondrá", "descompondremos", "descompondréis", "descompondrán"],
+      "Conditional": ["descompondría", "descompondrías", "descompondría", "descompondríamos", "descompondríais", "descompondrían"],
+      "Present Perfect": ["he descompuesto", "has descompuesto", "ha descompuesto", "hemos descompuesto", "habéis descompuesto", "han descompuesto"],
+      "Past Perfect": ["había descompuesto", "habías descompuesto", "había descompuesto", "habíamos descompuesto", "habíais descompuesto", "habían descompuesto"],
+      "Future Perfect": ["habré descompuesto", "habrás descompuesto", "habrá descompuesto", "habremos descompuesto", "habréis descompuesto", "habrán descompuesto"],
+      "Conditional Perfect": ["habría descompuesto", "habrías descompuesto", "habría descompuesto", "habríamos descompuesto", "habríais descompuesto", "habrían descompuesto"]
+    }
+  },
+  {
+    english: ["to oppose"],
+    spanish: "oponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: opongo, opuse.",
+    conjugations: {
+      "Present": ["opongo", "opones", "opone", "oponemos", "oponéis", "oponen"],
+      "Preterite": ["opuse", "opusiste", "opuso", "opusimos", "opusisteis", "opusieron"],
+      "Imperfect": ["oponía", "oponías", "oponía", "oponíamos", "oponíais", "oponían"],
+      "Future": ["opondré", "opondrás", "opondrá", "opondremos", "opondréis", "opondrán"],
+      "Conditional": ["opondría", "opondrías", "opondría", "opondríamos", "opondríais", "opondrían"],
+      "Present Perfect": ["he opuesto", "has opuesto", "ha opuesto", "hemos opuesto", "habéis opuesto", "han opuesto"],
+      "Past Perfect": ["había opuesto", "habías opuesto", "había opuesto", "habíamos opuesto", "habíais opuesto", "habían opuesto"],
+      "Future Perfect": ["habré opuesto", "habrás opuesto", "habrá opuesto", "habremos opuesto", "habréis opuesto", "habrán opuesto"],
+      "Conditional Perfect": ["habría opuesto", "habrías opuesto", "habría opuesto", "habríamos opuesto", "habríais opuesto", "habrían opuesto"]
+    }
+  },
+  {
+    english: ["to dispose", "to arrange"],
+    spanish: "disponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: dispongo, dispuse.",
+    conjugations: {
+      "Present": ["dispongo", "dispones", "dispone", "disponemos", "disponéis", "disponen"],
+      "Preterite": ["dispuse", "dispusiste", "dispuso", "dispusimos", "dispusisteis", "dispusieron"],
+      "Imperfect": ["disponía", "disponías", "disponía", "disponíamos", "disponíais", "disponían"],
+      "Future": ["dispondré", "dispondrás", "dispondrá", "dispondremos", "dispondréis", "dispondrán"],
+      "Conditional": ["dispondría", "dispondrías", "dispondría", "dispondríamos", "dispondríais", "dispondrían"],
+      "Present Perfect": ["he dispuesto", "has dispuesto", "ha dispuesto", "hemos dispuesto", "habéis dispuesto", "han dispuesto"],
+      "Past Perfect": ["había dispuesto", "habías dispuesto", "había dispuesto", "habíamos dispuesto", "habíais dispuesto", "habían dispuesto"],
+      "Future Perfect": ["habré dispuesto", "habrás dispuesto", "habrá dispuesto", "habremos dispuesto", "habréis dispuesto", "habrán dispuesto"],
+      "Conditional Perfect": ["habría dispuesto", "habrías dispuesto", "habría dispuesto", "habríamos dispuesto", "habríais dispuesto", "habrían dispuesto"]
+    }
+  },
+  {
+    english: ["to postpone"],
+    spanish: "posponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: pospongo, pospuse.",
+    conjugations: {
+      "Present": ["pospongo", "pospones", "pospone", "posponemos", "posponéis", "posponen"],
+      "Preterite": ["pospuse", "pospusiste", "pospuso", "pospusimos", "pospusisteis", "pospusieron"],
+      "Imperfect": ["posponía", "posponías", "posponía", "posponíamos", "posponíais", "posponían"],
+      "Future": ["pospondré", "pospondrás", "pospondrá", "pospondremos", "pospondréis", "pospondrán"],
+      "Conditional": ["pospondría", "pospondrías", "pospondría", "pospondríamos", "pospondríais", "pospondrían"],
+      "Present Perfect": ["he pospuesto", "has pospuesto", "ha pospuesto", "hemos pospuesto", "habéis pospuesto", "han pospuesto"],
+      "Past Perfect": ["había pospuesto", "habías pospuesto", "había pospuesto", "habíamos pospuesto", "habíais pospuesto", "habían pospuesto"],
+      "Future Perfect": ["habré pospuesto", "habrás pospuesto", "habrá pospuesto", "habremos pospuesto", "habréis pospuesto", "habrán pospuesto"],
+      "Conditional Perfect": ["habría pospuesto", "habrías pospuesto", "habría pospuesto", "habríamos pospuesto", "habríais pospuesto", "habrían pospuesto"]
+    }
+  },
+  {
+    english: ["to put before", "to prioritize"],
+    spanish: "anteponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: antepongo, antepuse.",
+    conjugations: {
+      "Present": ["antepongo", "antepones", "antepone", "anteponemos", "anteponéis", "anteponen"],
+      "Preterite": ["antepuse", "antepusiste", "antepuso", "antepusimos", "antepusisteis", "antepusieron"],
+      "Imperfect": ["anteponía", "anteponías", "anteponía", "anteponíamos", "anteponíais", "anteponían"],
+      "Future": ["antepondré", "antepondrás", "antepondrá", "antepondremos", "antepondréis", "antepondrán"],
+      "Conditional": ["antepondría", "antepondrías", "antepondría", "antepondríamos", "antepondríais", "antepondrían"],
+      "Present Perfect": ["he antepuesto", "has antepuesto", "ha antepuesto", "hemos antepuesto", "habéis antepuesto", "han antepuesto"],
+      "Past Perfect": ["había antepuesto", "habías antepuesto", "había antepuesto", "habíamos antepuesto", "habíais antepuesto", "habían antepuesto"],
+      "Future Perfect": ["habré antepuesto", "habrás antepuesto", "habrá antepuesto", "habremos antepuesto", "habréis antepuesto", "habrán antepuesto"],
+      "Conditional Perfect": ["habría antepuesto", "habrías antepuesto", "habría antepuesto", "habríamos antepuesto", "habríais antepuesto", "habrían antepuesto"]
+    }
+  },
+  {
+    english: ["to superimpose", "to overlay"],
+    spanish: "sobreponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: sobrepongo, sobrepuse.",
+    conjugations: {
+      "Present": ["sobrepongo", "sobrepones", "sobrepone", "sobreponemos", "sobreponéis", "sobreponen"],
+      "Preterite": ["sobrepuse", "sobrepusiste", "sobrepuso", "sobrepusimos", "sobrepusisteis", "sobrepusieron"],
+      "Imperfect": ["sobreponía", "sobreponías", "sobreponía", "sobreponíamos", "sobreponíais", "sobreponían"],
+      "Future": ["sobrepondré", "sobrepondrás", "sobrepondrá", "sobrepondremos", "sobrepondréis", "sobrepondrán"],
+      "Conditional": ["sobrepondría", "sobrepondrías", "sobrepondría", "sobrepondríamos", "sobrepondríais", "sobrepondrían"],
+      "Present Perfect": ["he sobrepuesto", "has sobrepuesto", "ha sobrepuesto", "hemos sobrepuesto", "habéis sobrepuesto", "han sobrepuesto"],
+      "Past Perfect": ["había sobrepuesto", "habías sobrepuesto", "había sobrepuesto", "habíamos sobrepuesto", "habíais sobrepuesto", "habían sobrepuesto"],
+      "Future Perfect": ["habré sobrepuesto", "habrás sobrepuesto", "habrá sobrepuesto", "habremos sobrepuesto", "habréis sobrepuesto", "habrán sobrepuesto"],
+      "Conditional Perfect": ["habría sobrepuesto", "habrías sobrepuesto", "habría sobrepuesto", "habríamos sobrepuesto", "habríais sobrepuesto", "habrían sobrepuesto"]
+    }
+  },
+  {
+    english: ["to interpose", "to mediate"],
+    spanish: "interponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: interpongo, interpuse.",
+    conjugations: {
+      "Present": ["interpongo", "interpones", "interpone", "interponemos", "interponéis", "interponen"],
+      "Preterite": ["interpuse", "interpusiste", "interpuso", "interpusimos", "interpusisteis", "interpusieron"],
+      "Imperfect": ["interponía", "interponías", "interponía", "interponíamos", "interponíais", "interponían"],
+      "Future": ["interpondré", "interpondrás", "interpondrá", "interpondremos", "interpondréis", "interpondrán"],
+      "Conditional": ["interpondría", "interpondrías", "interpondría", "interpondríamos", "interpondríais", "interpondrían"],
+      "Present Perfect": ["he interpuesto", "has interpuesto", "ha interpuesto", "hemos interpuesto", "habéis interpuesto", "han interpuesto"],
+      "Past Perfect": ["había interpuesto", "habías interpuesto", "había interpuesto", "habíamos interpuesto", "habíais interpuesto", "habían interpuesto"],
+      "Future Perfect": ["habré interpuesto", "habrás interpuesto", "habrá interpuesto", "habremos interpuesto", "habréis interpuesto", "habrán interpuesto"],
+      "Conditional Perfect": ["habría interpuesto", "habrías interpuesto", "habría interpuesto", "habríamos interpuesto", "habríais interpuesto", "habrían interpuesto"]
+    }
+  },
+  {
+    english: ["to replace", "to restore"],
+    spanish: "reponer",
+    type: "irregular",
+    memoryTip: "Compound of poner: repongo, repuse.",
+    conjugations: {
+      "Present": ["repongo", "repones", "repone", "reponemos", "reponéis", "reponen"],
+      "Preterite": ["repuse", "repusiste", "repuso", "repusimos", "repusisteis", "repusieron"],
+      "Imperfect": ["reponía", "reponías", "reponía", "reponíamos", "reponíais", "reponían"],
+      "Future": ["repondré", "repondrás", "repondrá", "repondremos", "repondréis", "repondrán"],
+      "Conditional": ["repondría", "repondrías", "repondría", "repondríamos", "repondríais", "repondrían"],
+      "Present Perfect": ["he repuesto", "has repuesto", "ha repuesto", "hemos repuesto", "habéis repuesto", "han repuesto"],
+      "Past Perfect": ["había repuesto", "habías repuesto", "había repuesto", "habíamos repuesto", "habíais repuesto", "habían repuesto"],
+      "Future Perfect": ["habré repuesto", "habrás repuesto", "habrá repuesto", "habremos repuesto", "habréis repuesto", "habrán repuesto"],
+      "Conditional Perfect": ["habría repuesto", "habrías repuesto", "habría repuesto", "habríamos repuesto", "habríais repuesto", "habrían repuesto"]
+    }
+  },
+  {
+    english: ["to agree", "to suit", "to be convenient"],
+    spanish: "convenir",
+    type: "irregular",
+    memoryTip: "Compound of venir: convengo, convine, vendré.",
+    conjugations: {
+      "Present": ["convengo", "convienes", "conviene", "convenimos", "convenís", "convienen"],
+      "Preterite": ["convine", "conviniste", "convino", "convinimos", "convinisteis", "convinieron"],
+      "Imperfect": ["convenía", "convenías", "convenía", "conveníamos", "conveníais", "convenían"],
+      "Future": ["convendré", "convendrás", "convendrá", "convendremos", "convendréis", "convendrán"],
+      "Conditional": ["convendría", "convendrías", "convendría", "convendríamos", "convendríais", "convendrían"],
+      "Present Perfect": ["he convenido", "has convenido", "ha convenido", "hemos convenido", "habéis convenido", "han convenido"],
+      "Past Perfect": ["había convenido", "habías convenido", "había convenido", "habíamos convenido", "habíais convenido", "habían convenido"],
+      "Future Perfect": ["habré convenido", "habrás convenido", "habrá convenido", "habremos convenido", "habréis convenido", "habrán convenido"],
+      "Conditional Perfect": ["habría convenido", "habrías convenido", "habría convenido", "habríamos convenido", "habríais convenido", "habrían convenido"]
+    }
+  },
+  {
+    english: ["to intervene", "to take part"],
+    spanish: "intervenir",
+    type: "irregular",
+    memoryTip: "Compound of venir: intervengo, intervine.",
+    conjugations: {
+      "Present": ["intervengo", "intervienes", "interviene", "intervenimos", "intervenís", "intervienen"],
+      "Preterite": ["intervine", "interviniste", "intervino", "intervinimos", "intervinisteis", "intervinieron"],
+      "Imperfect": ["intervenía", "intervenías", "intervenía", "interveníamos", "interveníais", "intervenían"],
+      "Future": ["intervendré", "intervendrás", "intervendrá", "intervendremos", "intervendréis", "intervendrán"],
+      "Conditional": ["intervendría", "intervendrías", "intervendría", "intervendríamos", "intervendríais", "intervendrían"],
+      "Present Perfect": ["he intervenido", "has intervenido", "ha intervenido", "hemos intervenido", "habéis intervenido", "han intervenido"],
+      "Past Perfect": ["había intervenido", "habías intervenido", "había intervenido", "habíamos intervenido", "habíais intervenido", "habían intervenido"],
+      "Future Perfect": ["habré intervenido", "habrás intervenido", "habrá intervenido", "habremos intervenido", "habréis intervenido", "habrán intervenido"],
+      "Conditional Perfect": ["habría intervenido", "habrías intervenido", "habría intervenido", "habríamos intervenido", "habríais intervenido", "habrían intervenido"]
+    }
+  },
+  {
+    english: ["to prevent", "to foresee"],
+    spanish: "prevenir",
+    type: "irregular",
+    memoryTip: "Compound of venir: prevengo, previne.",
+    conjugations: {
+      "Present": ["prevengo", "previenes", "previene", "prevenimos", "prevenís", "previenen"],
+      "Preterite": ["previne", "previniste", "previno", "previnimos", "previnisteis", "previnieron"],
+      "Imperfect": ["prevenía", "prevenías", "prevenía", "preveníamos", "preveníais", "prevenían"],
+      "Future": ["prevendré", "prevendrás", "prevendrá", "prevendremos", "prevendréis", "prevendrán"],
+      "Conditional": ["prevendría", "prevendrías", "prevendría", "prevendríamos", "prevendríais", "prevendrían"],
+      "Present Perfect": ["he prevenido", "has prevenido", "ha prevenido", "hemos prevenido", "habéis prevenido", "han prevenido"],
+      "Past Perfect": ["había prevenido", "habías prevenido", "había prevenido", "habíamos prevenido", "habíais prevenido", "habían prevenido"],
+      "Future Perfect": ["habré prevenido", "habrás prevenido", "habrá prevenido", "habremos prevenido", "habréis prevenido", "habrán prevenido"],
+      "Conditional Perfect": ["habría prevenido", "habrías prevenido", "habría prevenido", "habríamos prevenido", "habríais prevenido", "habrían prevenido"]
+    }
+  },
+  {
+    english: ["to come from", "to originate"],
+    spanish: "provenir",
+    type: "irregular",
+    memoryTip: "Compound of venir: provengo, provine.",
+    conjugations: {
+      "Present": ["provengo", "provienes", "proviene", "provenimos", "provenís", "provienen"],
+      "Preterite": ["provine", "proviniste", "provino", "provinimos", "provinisteis", "provinieron"],
+      "Imperfect": ["provenía", "provenías", "provenía", "proveníamos", "proveníais", "provenían"],
+      "Future": ["provendré", "provendrás", "provendrá", "provendremos", "provendréis", "provendrán"],
+      "Conditional": ["provendría", "provendrías", "provendría", "provendríamos", "provendríais", "provendrían"],
+      "Present Perfect": ["he provenido", "has provenido", "ha provenido", "hemos provenido", "habéis provenido", "han provenido"],
+      "Past Perfect": ["había provenido", "habías provenido", "había provenido", "habíamos provenido", "habíais provenido", "habían provenido"],
+      "Future Perfect": ["habré provenido", "habrás provenido", "habrá provenido", "habremos provenido", "habréis provenido", "habrán provenido"],
+      "Conditional Perfect": ["habría provenido", "habrías provenido", "habría provenido", "habríamos provenido", "habríais provenido", "habrían provenido"]
+    }
+  },
+  {
+    english: ["to contravene", "to violate"],
+    spanish: "contravenir",
+    type: "irregular",
+    memoryTip: "Compound of venir: contravengo, contravine.",
+    conjugations: {
+      "Present": ["contravengo", "contravienes", "contraviene", "contravenimos", "contravenís", "contravienen"],
+      "Preterite": ["contravine", "contraviniste", "contravino", "contravinimos", "contravinisteis", "contravinieron"],
+      "Imperfect": ["contravenía", "contravenías", "contravenía", "contraveníamos", "contraveníais", "contravenían"],
+      "Future": ["contravendré", "contravendrás", "contravendrá", "contravendremos", "contravendréis", "contravendrán"],
+      "Conditional": ["contravendría", "contravendrías", "contravendría", "contravendríamos", "contravendríais", "contravendrían"],
+      "Present Perfect": ["he contravenido", "has contravenido", "ha contravenido", "hemos contravenido", "habéis contravenido", "han contravenido"],
+      "Past Perfect": ["había contravenido", "habías contravenido", "había contravenido", "habíamos contravenido", "habíais contravenido", "habían contravenido"],
+      "Future Perfect": ["habré contravenido", "habrás contravenido", "habrá contravenido", "habremos contravenido", "habréis contravenido", "habrán contravenido"],
+      "Conditional Perfect": ["habría contravenido", "habrías contravenido", "habría contravenido", "habríamos contravenido", "habríais contravenido", "habrían contravenido"]
+    }
+  },
+  {
+    english: ["to happen", "to occur (unexpectedly)"],
+    spanish: "sobrevenir",
+    type: "irregular",
+    memoryTip: "Compound of venir: sobrevengo, sobrevine.",
+    conjugations: {
+      "Present": ["sobrevengo", "sobrevienes", "sobreviene", "sobrevenimos", "sobrevenís", "sobrevienen"],
+      "Preterite": ["sobrevine", "sobreviniste", "sobrevino", "sobrevinimos", "sobrevinisteis", "sobrevinieron"],
+      "Imperfect": ["sobrevenía", "sobrevenías", "sobrevenía", "sobreveníamos", "sobreveníais", "sobrevenían"],
+      "Future": ["sobrevendré", "sobrevendrás", "sobrevendrá", "sobrevendremos", "sobrevendréis", "sobrevendrán"],
+      "Conditional": ["sobrevendría", "sobrevendrías", "sobrevendría", "sobrevendríamos", "sobrevendríais", "sobrevendrían"],
+      "Present Perfect": ["he sobrevenido", "has sobrevenido", "ha sobrevenido", "hemos sobrevenido", "habéis sobrevenido", "han sobrevenido"],
+      "Past Perfect": ["había sobrevenido", "habías sobrevenido", "había sobrevenido", "habíamos sobrevenido", "habíais sobrevenido", "habían sobrevenido"],
+      "Future Perfect": ["habré sobrevenido", "habrás sobrevenido", "habrá sobrevenido", "habremos sobrevenido", "habréis sobrevenido", "habrán sobrevenido"],
+      "Conditional Perfect": ["habría sobrevenido", "habrías sobrevenido", "habría sobrevenido", "habríamos sobrevenido", "habríais sobrevenido", "habrían sobrevenido"]
+    }
+  },
+  {
+    english: ["to become", "to turn into (formal)"],
+    spanish: "devenir",
+    type: "irregular",
+    memoryTip: "Compound of venir: devengo, devine.",
+    conjugations: {
+      "Present": ["devengo", "devienes", "deviene", "devenimos", "devenís", "devienen"],
+      "Preterite": ["devine", "deviniste", "devino", "devinimos", "devinisteis", "devinieron"],
+      "Imperfect": ["devenía", "devenías", "devenía", "deveníamos", "deveníais", "devenían"],
+      "Future": ["devendré", "devendrás", "devendrá", "devendremos", "devendréis", "devendrán"],
+      "Conditional": ["devendría", "devendrías", "devendría", "devendríamos", "devendríais", "devendrían"],
+      "Present Perfect": ["he devenido", "has devenido", "ha devenido", "hemos devenido", "habéis devenido", "han devenido"],
+      "Past Perfect": ["había devenido", "habías devenido", "había devenido", "habíamos devenido", "habíais devenido", "habían devenido"],
+      "Future Perfect": ["habré devenido", "habrás devenido", "habrá devenido", "habremos devenido", "habréis devenido", "habrán devenido"],
+      "Conditional Perfect": ["habría devenido", "habrías devenido", "habría devenido", "habríamos devenido", "habríais devenido", "habrían devenido"]
+    }
+  },
+  {
+    english: ["to predict", "to foretell"],
+    spanish: "predecir",
+    type: "irregular",
+    memoryTip: "Compound of decir: predigo, predije, predicho.",
+    conjugations: {
+      "Present": ["predigo", "predices", "predice", "predecimos", "predecís", "predicen"],
+      "Preterite": ["predije", "predijiste", "predijo", "predijimos", "predijisteis", "predijeron"],
+      "Imperfect": ["predecía", "predecías", "predecía", "predecíamos", "predecíais", "predecían"],
+      "Future": ["prediré", "predirás", "predirá", "prediremos", "prediréis", "predirán"],
+      "Conditional": ["prediría", "predirías", "prediría", "prediríamos", "prediríais", "predirían"],
+      "Present Perfect": ["he predicho", "has predicho", "ha predicho", "hemos predicho", "habéis predicho", "han predicho"],
+      "Past Perfect": ["había predicho", "habías predicho", "había predicho", "habíamos predicho", "habíais predicho", "habían predicho"],
+      "Future Perfect": ["habré predicho", "habrás predicho", "habrá predicho", "habremos predicho", "habréis predicho", "habrán predicho"],
+      "Conditional Perfect": ["habría predicho", "habrías predicho", "habría predicho", "habríamos predicho", "habríais predicho", "habrían predicho"]
+    }
+  },
+  {
+    english: ["to bless"],
+    spanish: "bendecir",
+    type: "irregular",
+    memoryTip: "Compound of decir: bendigo, bendije, bendecido.",
+    conjugations: {
+      "Present": ["bendigo", "bendices", "bendice", "bendecimos", "bendecís", "bendicen"],
+      "Preterite": ["bendije", "bendijiste", "bendijo", "bendijimos", "bendijisteis", "bendijeron"],
+      "Imperfect": ["bendecía", "bendecías", "bendecía", "bendecíamos", "bendecíais", "bendecían"],
+      "Future": ["bendiré", "bendirás", "bendirá", "bendiremos", "bendiréis", "bendirán"],
+      "Conditional": ["bendiría", "bendirías", "bendiría", "bendiríamos", "bendiríais", "bendirían"],
+      "Present Perfect": ["he bendecido", "has bendecido", "ha bendecido", "hemos bendecido", "habéis bendecido", "han bendecido"],
+      "Past Perfect": ["había bendecido", "habías bendecido", "había bendecido", "habíamos bendecido", "habíais bendecido", "habían bendecido"],
+      "Future Perfect": ["habré bendecido", "habrás bendecido", "habrá bendecido", "habremos bendecido", "habréis bendecido", "habrán bendecido"],
+      "Conditional Perfect": ["habría bendecido", "habrías bendecido", "habría bendecido", "habríamos bendecido", "habríais bendecido", "habrían bendecido"]
+    }
+  },
+  {
+    english: ["to curse"],
+    spanish: "maldecir",
+    type: "irregular",
+    memoryTip: "Compound of decir: maldigo, maldije, maldecido.",
+    conjugations: {
+      "Present": ["maldigo", "maldices", "maldice", "maldecimos", "maldecís", "maldicen"],
+      "Preterite": ["maldije", "maldijiste", "maldijo", "maldijimos", "maldijisteis", "maldijeron"],
+      "Imperfect": ["maldecía", "maldecías", "maldecía", "maldecíamos", "maldecíais", "maldecían"],
+      "Future": ["maldiré", "maldirás", "maldirá", "maldiremos", "maldiréis", "maldirán"],
+      "Conditional": ["maldiría", "maldirías", "maldiría", "maldiríamos", "maldiríais", "maldirían"],
+      "Present Perfect": ["he maldecido", "has maldecido", "ha maldecido", "hemos maldecido", "habéis maldecido", "han maldecido"],
+      "Past Perfect": ["había maldecido", "habías maldecido", "había maldecido", "habíamos maldecido", "habíais maldecido", "habían maldecido"],
+      "Future Perfect": ["habré maldecido", "habrás maldecido", "habrá maldecido", "habremos maldecido", "habréis maldecido", "habrán maldecido"],
+      "Conditional Perfect": ["habría maldecido", "habrías maldecido", "habría maldecido", "habríamos maldecido", "habríais maldecido", "habrían maldecido"]
+    }
+  },
+  {
+    english: ["to contradict"],
+    spanish: "contradecir",
+    type: "irregular",
+    memoryTip: "Compound of decir: contradigo, contradije, contradicho.",
+    conjugations: {
+      "Present": ["contradigo", "contradices", "contradice", "contradecimos", "contradecís", "contradicen"],
+      "Preterite": ["contradije", "contradijiste", "contradijo", "contradijimos", "contradijisteis", "contradijeron"],
+      "Imperfect": ["contradecía", "contradecías", "contradecía", "contradecíamos", "contradecíais", "contradecían"],
+      "Future": ["contradiré", "contradirás", "contradirá", "contradiremos", "contradiréis", "contradirán"],
+      "Conditional": ["contradiría", "contradirías", "contradiría", "contradiríamos", "contradiríais", "contradirían"],
+      "Present Perfect": ["he contradicho", "has contradicho", "ha contradicho", "hemos contradicho", "habéis contradicho", "han contradicho"],
+      "Past Perfect": ["había contradicho", "habías contradicho", "había contradicho", "habíamos contradicho", "habíais contradicho", "habían contradicho"],
+      "Future Perfect": ["habré contradicho", "habrás contradicho", "habrá contradicho", "habremos contradicho", "habréis contradicho", "habrán contradicho"],
+      "Conditional Perfect": ["habría contradicho", "habrías contradicho", "habría contradicho", "habríamos contradicho", "habríais contradicho", "habrían contradicho"]
+    }
+  },
+  {
+    english: ["to satisfy"],
+    spanish: "satisfacer",
+    type: "irregular",
+    memoryTip: "Compound of hacer: satisfago, satisfice, satisfecho.",
+    conjugations: {
+      "Present": ["satisfago", "satisfaces", "satisface", "satisfacemos", "satisfacéis", "satisfacen"],
+      "Preterite": ["satisfice", "satisficiste", "satisfizo", "satisficimos", "satisficisteis", "satisficieron"],
+      "Imperfect": ["satisfacía", "satisfacías", "satisfacía", "satisfacíamos", "satisfacíais", "satisfacían"],
+      "Future": ["satisfaré", "satisfarás", "satisfará", "satisfaremos", "satisfaréis", "satisfarán"],
+      "Conditional": ["satisfaría", "satisfarías", "satisfaría", "satisfaríamos", "satisfaríais", "satisfarían"],
+      "Present Perfect": ["he satisfecho", "has satisfecho", "ha satisfecho", "hemos satisfecho", "habéis satisfecho", "han satisfecho"],
+      "Past Perfect": ["había satisfecho", "habías satisfecho", "había satisfecho", "habíamos satisfecho", "habíais satisfecho", "habían satisfecho"],
+      "Future Perfect": ["habré satisfecho", "habrás satisfecho", "habrá satisfecho", "habremos satisfecho", "habréis satisfecho", "habrán satisfecho"],
+      "Conditional Perfect": ["habría satisfecho", "habrías satisfecho", "habría satisfecho", "habríamos satisfecho", "habríais satisfecho", "habrían satisfecho"]
+    }
+  },
+  {
+    english: ["to fit", "to be possible"],
+    spanish: "caber",
+    type: "irregular",
+    memoryTip: "Irregular: quepo, cupiste, cabré.",
+    conjugations: {
+      "Present": ["quepo", "cabes", "cabe", "cabemos", "cabéis", "caben"],
+      "Preterite": ["cupe", "cupiste", "cupo", "cupimos", "cupisteis", "cupieron"],
+      "Imperfect": ["cabía", "cabías", "cabía", "cabíamos", "cabíais", "cabían"],
+      "Future": ["cabré", "cabrás", "cabrá", "cabremos", "cabréis", "cabrán"],
+      "Conditional": ["cabría", "cabrías", "cabría", "cabríamos", "cabríais", "cabrían"],
+      "Present Perfect": ["he cabido", "has cabido", "ha cabido", "hemos cabido", "habéis cabido", "han cabido"],
+      "Past Perfect": ["había cabido", "habías cabido", "había cabido", "habíamos cabido", "habíais cabido", "habían cabido"],
+      "Future Perfect": ["habré cabido", "habrás cabido", "habrá cabido", "habremos cabido", "habréis cabido", "habrán cabido"],
+      "Conditional Perfect": ["habría cabido", "habrías cabido", "habría cabido", "habríamos cabido", "habríais cabido", "habrían cabido"]
+    }
+  },
+  {
+    english: ["to be worth", "to cost"],
+    spanish: "valer",
+    type: "irregular",
+    memoryTip: "Irregular: valgo, valdré, valdría.",
+    conjugations: {
+      "Present": ["valgo", "vales", "vale", "valemos", "valéis", "valen"],
+      "Preterite": ["valí", "valiste", "valió", "valimos", "valisteis", "valieron"],
+      "Imperfect": ["valía", "valías", "valía", "valíamos", "valíais", "valían"],
+      "Future": ["valdré", "valdrás", "valdrá", "valdremos", "valdréis", "valdrán"],
+      "Conditional": ["valdría", "valdrías", "valdría", "valdríamos", "valdríais", "valdrían"],
+      "Present Perfect": ["he valido", "has valido", "ha valido", "hemos valido", "habéis valido", "han valido"],
+      "Past Perfect": ["había valido", "habías valido", "había valido", "habíamos valido", "habíais valido", "habían valido"],
+      "Future Perfect": ["habré valido", "habrás valido", "habrá valido", "habremos valido", "habréis valido", "habrán valido"],
+      "Conditional Perfect": ["habría valido", "habrías valido", "habría valido", "habríamos valido", "habríais valido", "habrían valido"]
+    }
+  },
+  {
+    english: ["to smell"],
+    spanish: "oler",
+    type: "irregular",
+    memoryTip: "Irregular: huelo, hueles, huelen.",
+    conjugations: {
+      "Present": ["huelo", "hueles", "huele", "olemos", "oléis", "huelen"],
+      "Preterite": ["olí", "oliste", "olió", "olimos", "olisteis", "olieron"],
+      "Imperfect": ["olía", "olías", "olía", "olíamos", "olíais", "olían"],
+      "Future": ["oleré", "olerás", "olerá", "oleremos", "oleréis", "olerán"],
+      "Conditional": ["olería", "olerías", "olería", "oleríamos", "oleríais", "olerían"],
+      "Present Perfect": ["he olido", "has olido", "ha olido", "hemos olido", "habéis olido", "han olido"],
+      "Past Perfect": ["había olido", "habías olido", "había olido", "habíamos olido", "habíais olido", "habían olido"],
+      "Future Perfect": ["habré olido", "habrás olido", "habrá olido", "habremos olido", "habréis olido", "habrán olido"],
+      "Conditional Perfect": ["habría olido", "habrías olido", "habría olido", "habríamos olido", "habríais olido", "habrían olido"]
+    }
+  },
+  {
+    english: ["to hear"],
+    spanish: "oír",
+    type: "irregular",
+    memoryTip: "Irregular: oigo, oyes, oyó, oído.",
+    conjugations: {
+      "Present": ["oigo", "oyes", "oye", "oímos", "oís", "oyen"],
+      "Preterite": ["oí", "oíste", "oyó", "oímos", "oísteis", "oyeron"],
+      "Imperfect": ["oía", "oías", "oía", "oíamos", "oíais", "oían"],
+      "Future": ["oiré", "oirás", "oirá", "oiremos", "oiréis", "oirán"],
+      "Conditional": ["oiría", "oirías", "oiría", "oiríamos", "oíríais", "oirían"],
+      "Present Perfect": ["he oído", "has oído", "ha oído", "hemos oído", "habéis oído", "han oído"],
+      "Past Perfect": ["había oído", "habías oído", "había oído", "habíamos oído", "habíais oído", "habían oído"],
+      "Future Perfect": ["habré oído", "habrás oído", "habrá oído", "habremos oído", "habréis oído", "habrán oído"],
+      "Conditional Perfect": ["habría oído", "habrías oído", "habría oído", "habríamos oído", "habríais oído", "habrían oído"]
+    }
+  },
+  {
+    english: ["to fry"],
+    spanish: "freír",
+    type: "irregular",
+    memoryTip: "Irregular: frío, freí, part. frito.",
+    conjugations: {
+      "Present": ["frío", "fríes", "fríe", "freímos", "freís", "fríen"],
+      "Preterite": ["freí", "freíste", "frió", "freímos", "freísteis", "frieron"],
+      "Imperfect": ["freía", "freías", "freía", "freíamos", "freíais", "freían"],
+      "Future": ["freiré", "freirás", "freirá", "freiremos", "freiréis", "freirán"],
+      "Conditional": ["freiría", "freirías", "freiría", "freiríamos", "freiríais", "freirían"],
+      "Present Perfect": ["he frito", "has frito", "ha frito", "hemos frito", "habéis frito", "han frito"],
+      "Past Perfect": ["había frito", "habías frito", "había frito", "habíamos frito", "habíais frito", "habían frito"],
+      "Future Perfect": ["habré frito", "habrás frito", "habrá frito", "habremos frito", "habréis frito", "habrán frito"],
+      "Conditional Perfect": ["habría frito", "habrías frito", "habría frito", "habríamos frito", "habríais frito", "habrían frito"]
+    }
+  },
+  {
+    english: ["to leave", "to go away"],
+    spanish: "irse",
+    type: "irregular",
+    memoryTip: "Irregular reflexive of ir: me voy, me fui.",
+    conjugations: {
+      "Present": ["me voy", "te vas", "se va", "nos vamos", "os vais", "se van"],
+      "Preterite": ["me fui", "te fuiste", "se fue", "nos fuimos", "os fuisteis", "se fueron"],
+      "Imperfect": ["me iba", "te ibas", "se iba", "nos íbamos", "os ibais", "se iban"],
+      "Future": ["me iré", "te irás", "se irá", "nos iremos", "os iréis", "se irán"],
+      "Conditional": ["me iría", "te irías", "se iría", "nos iríamos", "os iríais", "se irían"],
+      "Present Perfect": ["me he ido", "te has ido", "se ha ido", "nos hemos ido", "os habéis ido", "se han ido"],
+      "Past Perfect": ["me había ido", "te habías ido", "se había ido", "nos habíamos ido", "os habíais ido", "se habían ido"],
+      "Future Perfect": ["me habré ido", "te habrás ido", "se habrá ido", "nos habremos ido", "os habréis ido", "se habrán ido"],
+      "Conditional Perfect": ["me habría ido", "te habrías ido", "se habría ido", "nos habríamos ido", "os habríais ido", "se habrían ido"]
+    }
   }
 ];

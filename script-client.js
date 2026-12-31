@@ -226,7 +226,16 @@ async function startTranslate() {
             body: JSON.stringify(payload)
         });
 
-        if (!response.ok) throw new Error('HTTP ' + response.status);
+        if (!response.ok) {
+            let serverMsg = 'HTTP ' + response.status;
+            try {
+                const errJson = await response.json();
+                if (errJson && errJson.error) serverMsg = errJson.error;
+            } catch (_) { /* non-JSON error body */ }
+            const err = new Error(serverMsg);
+            err.serverError = serverMsg;
+            throw err;
+        }
         const data = await response.json();
 
         if (data.error) {
@@ -289,7 +298,11 @@ async function startTranslate() {
         }
     } catch (error) {
         const locale = localizeUI();
-        output.textContent = locale.errorServer;
+        if (error && error.serverError) {
+            output.textContent = 'Error: ' + error.serverError;
+        } else {
+            output.textContent = locale.errorServer;
+        }
     } finally {
         setBusy(false);
     }
